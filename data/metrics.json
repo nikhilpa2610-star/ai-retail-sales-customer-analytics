@@ -1,0 +1,22 @@
+{
+  "orders": 14000,
+  "customers": 2241,
+  "revenue": 52868399.20999999,
+  "profit": 11776203.79,
+  "avg_order_value": 3776.3142292857137,
+  "return_rate_pct": 5.978571428571429,
+  "forecast_holdout_mae": 127538.88833333326,
+  "forecast_holdout_mape_pct": 4.756393009215349,
+  "forecast_2026_h1_total": 15244389.317499995,
+  "churn_rate_label_pct": 33.75,
+  "churn_model_roc_auc": 0.663172606568833,
+  "churn_model_accuracy": 0.6375,
+  "top_category": "Electronics",
+  "top_city": "Pune",
+  "segments": {
+    "Occasional Shoppers": 633,
+    "At-Risk / Dormant": 736,
+    "Loyal Regulars": 432,
+    "Champions": 440
+  }
+}

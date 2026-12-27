@@ -1,0 +1,2242 @@
+customer_id,age,gender,city,region,segment,recency,frequency,monetary
+CUST-1016,66,Male,Chennai,South,Occasional Shoppers,65,5,14718.82
+CUST-0001,52,Female,Mumbai,West,Occasional Shoppers,317,5,17870.36
+CUST-1723,59,Female,Bengaluru,South,Champions,2,29,97008.26000000001
+CUST-0325,48,Male,Kolkata,East,Champions,4,10,31612.06
+CUST-2392,46,Female,Pune,West,Loyal Regulars,72,4,6608.09
+CUST-2430,29,Female,Ahmedabad,West,Champions,20,24,129294.3
+CUST-1521,24,Female,Chennai,South,Champions,13,10,65249.19
+CUST-1621,54,Male,Ahmedabad,West,Occasional Shoppers,106,10,45190.22
+CUST-1095,30,Female,Surat,West,Occasional Shoppers,315,21,110102.8
+CUST-2015,63,Female,Bengaluru,South,Loyal Regulars,26,6,7008.77
+CUST-1285,67,Male,Surat,West,Occasional Shoppers,449,3,11536.93
+CUST-1832,31,Male,Kolkata,East,Occasional Shoppers,352,9,15993.400000000001
+CUST-1190,26,Female,Mumbai,West,Champions,2,22,56719.89
+CUST-2388,44,Male,Kolkata,East,Occasional Shoppers,247,5,18994.62
+CUST-1803,24,Male,Delhi,North,Champions,13,9,26960.03
+CUST-2346,56,Female,Ahmedabad,West,Champions,1,7,20476.58
+CUST-1212,67,Male,Hyderabad,South,Occasional Shoppers,286,9,19303.510000000002
+CUST-2500,42,Male,Kolkata,East,At-Risk / Dormant,79,2,2579.8900000000003
+CUST-0176,47,Female,Delhi,North,Champions,32,10,21077.95
+CUST-1590,67,Female,Mumbai,West,Champions,88,16,52902.57
+CUST-1718,35,Female,Surat,West,Champions,10,11,63619.0
+CUST-1551,34,Male,Ahmedabad,West,Champions,1,22,121100.83
+CUST-0250,66,Female,Mumbai,West,Occasional Shoppers,193,7,47156.06
+CUST-0994,55,Male,Delhi,North,Champions,19,18,107173.11
+CUST-1471,41,Male,Chennai,South,Champions,31,9,21393.15
+CUST-1932,22,Male,Delhi,North,Occasional Shoppers,244,10,33284.04
+CUST-2343,22,Female,Jaipur,North,Champions,5,19,90818.91
+CUST-2265,39,Female,Pune,West,At-Risk / Dormant,218,3,5584.5
+CUST-2107,30,Male,Hyderabad,South,Champions,16,19,61075.05
+CUST-2206,29,Female,Hyderabad,South,Occasional Shoppers,309,8,34411.28
+CUST-1533,31,Male,Kolkata,East,Champions,21,13,19672.38
+CUST-2004,56,Female,Delhi,North,Occasional Shoppers,61,8,24174.260000000002
+CUST-1400,64,Female,Ahmedabad,West,Occasional Shoppers,202,16,30656.010000000002
+CUST-1610,34,Female,Pune,West,At-Risk / Dormant,445,4,4812.66
+CUST-2264,29,Female,Jaipur,North,At-Risk / Dormant,199,4,2677.98
+CUST-2278,55,Female,Mumbai,West,Champions,5,27,71271.82
+CUST-1247,40,Female,Chennai,South,Champions,3,43,230480.48
+CUST-2408,57,Female,Hyderabad,South,Champions,53,12,51658.5
+CUST-1073,52,Female,Hyderabad,South,Loyal Regulars,41,6,14131.800000000001
+CUST-1188,65,Male,Jaipur,North,Champions,10,10,14377.17
+CUST-0545,27,Male,Chennai,South,Loyal Regulars,29,5,15491.869999999999
+CUST-1303,58,Female,Bengaluru,South,Champions,41,8,42540.590000000004
+CUST-0010,24,Male,Mumbai,West,Occasional Shoppers,132,8,24507.48
+CUST-1717,42,Male,Bengaluru,South,Champions,61,19,86970.34
+CUST-1546,18,Female,Jaipur,North,Champions,195,39,237261.49
+CUST-1191,38,Female,Delhi,North,Champions,11,7,39813.29
+CUST-1341,61,Male,Jaipur,North,Champions,17,45,329843.21
+CUST-1684,60,Female,Hyderabad,South,Champions,3,30,188321.78
+CUST-1182,19,Female,Kolkata,East,Champions,1,15,49949.66
+CUST-1369,29,Male,Kolkata,East,Occasional Shoppers,193,11,30113.01
+CUST-1236,28,Male,Surat,West,At-Risk / Dormant,262,4,5713.21
+CUST-0303,67,Female,Mumbai,West,Champions,26,16,85593.9
+CUST-2361,20,Female,Bengaluru,South,Champions,34,9,31953.579999999998
+CUST-0579,28,Male,Chennai,South,Occasional Shoppers,66,9,54073.01
+CUST-2057,25,Male,Hyderabad,South,Champions,13,29,172225.05
+CUST-1434,54,Female,Jaipur,North,Occasional Shoppers,118,10,63495.48
+CUST-0009,38,Male,Ahmedabad,West,Champions,16,8,21216.809999999998
+CUST-1693,55,Male,Bengaluru,South,Occasional Shoppers,227,7,20847.38
+CUST-2316,32,Female,Mumbai,West,At-Risk / Dormant,323,3,2664.0
+CUST-2364,53,Male,Pune,West,Loyal Regulars,13,4,28952.899999999998
+CUST-0405,50,Female,Delhi,North,Occasional Shoppers,155,6,34965.93
+CUST-2444,61,Male,Ahmedabad,West,Loyal Regulars,41,4,9756.74
+CUST-2253,58,Female,Ahmedabad,West,Champions,20,20,152736.98
+CUST-2148,22,Female,Kolkata,East,Champions,4,21,68780.91
+CUST-2293,66,Female,Ahmedabad,West,Occasional Shoppers,205,6,40721.2
+CUST-1251,47,Female,Ahmedabad,West,Champions,130,19,107799.47
+CUST-1439,54,Female,Surat,West,Champions,9,18,85593.18
+CUST-2084,53,Male,Bengaluru,South,At-Risk / Dormant,727,1,243.16
+CUST-1885,37,Male,Bengaluru,South,Champions,18,44,251691.4
+CUST-2289,33,Female,Kolkata,East,Champions,92,23,59764.0
+CUST-0107,44,Male,Hyderabad,South,Occasional Shoppers,278,6,10084.17
+CUST-2381,37,Female,Pune,West,Loyal Regulars,10,2,2449.55
+CUST-2220,25,Female,Pune,West,Loyal Regulars,64,5,5408.47
+CUST-0394,63,Male,Jaipur,North,Champions,8,14,26104.170000000002
+CUST-1667,41,Female,Hyderabad,South,Occasional Shoppers,177,3,11674.11
+CUST-0962,65,Male,Delhi,North,Champions,17,13,27495.91
+CUST-1854,38,Female,Pune,West,At-Risk / Dormant,337,3,3718.7200000000003
+CUST-0214,44,Female,Delhi,North,Champions,3,15,71131.81
+CUST-1745,35,Male,Ahmedabad,West,Champions,23,16,20778.68
+CUST-2470,58,Male,Ahmedabad,West,Occasional Shoppers,367,16,46472.52
+CUST-1068,25,Female,Bengaluru,South,At-Risk / Dormant,727,1,2846.66
+CUST-1261,26,Male,Ahmedabad,West,Champions,8,16,91013.51000000001
+CUST-2443,59,Male,Mumbai,West,Champions,14,57,174018.19
+CUST-0883,66,Male,Delhi,North,Loyal Regulars,31,4,6282.3
+CUST-1006,62,Male,Kolkata,East,Occasional Shoppers,402,5,9005.77
+CUST-2201,62,Male,Surat,West,Loyal Regulars,39,3,10360.07
+CUST-2339,60,Female,Mumbai,West,Champions,38,11,35504.58
+CUST-0960,37,Male,Delhi,North,Occasional Shoppers,91,11,20534.22
+CUST-1417,21,Female,Bengaluru,South,Champions,72,12,43003.840000000004
+CUST-1241,29,Female,Jaipur,North,Occasional Shoppers,94,6,38108.15
+CUST-0955,58,Male,Hyderabad,South,Occasional Shoppers,184,5,5958.23
+CUST-0839,60,Female,Mumbai,West,Loyal Regulars,30,4,12770.85
+CUST-0022,20,Male,Surat,West,Champions,107,23,136497.51
+CUST-1607,23,Male,Pune,West,Champions,6,63,306893.2
+CUST-0617,49,Female,Ahmedabad,West,Champions,14,25,79574.61
+CUST-0329,49,Male,Pune,West,Occasional Shoppers,199,7,17845.61
+CUST-2474,56,Male,Ahmedabad,West,Champions,1,29,99744.46
+CUST-2370,52,Male,Pune,West,Champions,32,18,204983.27
+CUST-0458,42,Female,Bengaluru,South,Occasional Shoppers,321,19,58065.02
+CUST-1489,38,Male,Pune,West,At-Risk / Dormant,437,3,6999.860000000001
+CUST-0741,28,Male,Chennai,South,At-Risk / Dormant,384,2,5463.37
+CUST-0898,66,Female,Mumbai,West,Champions,27,43,298827.89
+CUST-2269,23,Female,Pune,West,Champions,12,8,86012.14
+CUST-0995,64,Female,Jaipur,North,At-Risk / Dormant,704,2,3364.75
+CUST-0053,28,Male,Surat,West,Loyal Regulars,79,3,5447.51
+CUST-0653,27,Female,Ahmedabad,West,Champions,13,28,85037.56
+CUST-0650,23,Female,Chennai,South,Champions,8,18,50648.04
+CUST-0577,23,Female,Kolkata,East,Champions,16,77,363659.47000000003
+CUST-1160,42,Female,Surat,West,Champions,13,31,146824.7
+CUST-0623,41,Female,Pune,West,Champions,40,22,60495.840000000004
+CUST-0578,58,Male,Jaipur,North,Champions,1,6,21054.28
+CUST-2284,55,Male,Hyderabad,South,At-Risk / Dormant,122,2,2436.14
+CUST-0265,28,Female,Kolkata,East,Occasional Shoppers,324,8,12723.22
+CUST-1878,31,Female,Chennai,South,At-Risk / Dormant,396,3,2549.58
+CUST-1009,20,Male,Hyderabad,South,Champions,24,24,63058.200000000004
+CUST-1591,54,Female,Hyderabad,South,Champions,26,9,22978.76
+CUST-0663,26,Female,Mumbai,West,Champions,31,18,75358.45
+CUST-0749,25,Male,Surat,West,Occasional Shoppers,143,6,18210.73
+CUST-1993,52,Male,Ahmedabad,West,Occasional Shoppers,55,8,28153.17
+CUST-1101,40,Female,Delhi,North,Champions,9,16,68451.93000000001
+CUST-0353,23,Male,Ahmedabad,West,Champions,24,11,42504.65
+CUST-1541,34,Female,Delhi,North,Champions,22,19,72486.32
+CUST-1511,35,Female,Surat,West,Occasional Shoppers,118,8,18478.0
+CUST-0280,20,Female,Mumbai,West,Occasional Shoppers,87,6,11999.76
+CUST-0076,34,Male,Delhi,North,Occasional Shoppers,321,5,14009.269999999999
+CUST-1549,34,Female,Delhi,North,Occasional Shoppers,146,14,76477.23
+CUST-2328,44,Female,Pune,West,Champions,40,27,95019.49
+CUST-1825,66,Female,Hyderabad,South,Occasional Shoppers,110,6,24472.74
+CUST-2254,61,Female,Jaipur,North,Occasional Shoppers,277,5,14378.529999999999
+CUST-0066,39,Female,Surat,West,At-Risk / Dormant,548,2,4583.7
+CUST-1459,22,Female,Ahmedabad,West,Occasional Shoppers,427,3,14844.77
+CUST-0150,34,Male,Mumbai,West,Champions,44,18,68583.15000000001
+CUST-0849,24,Male,Chennai,South,At-Risk / Dormant,506,3,6728.9800000000005
+CUST-1983,59,Male,Mumbai,West,Champions,10,17,55787.81
+CUST-1567,60,Female,Kolkata,East,Occasional Shoppers,361,9,16686.14
+CUST-2428,47,Female,Surat,West,Loyal Regulars,8,6,14782.720000000001
+CUST-2281,60,Female,Hyderabad,South,Occasional Shoppers,64,6,20329.43
+CUST-2171,22,Female,Mumbai,West,Occasional Shoppers,405,5,20978.04
+CUST-1558,44,Male,Hyderabad,South,Occasional Shoppers,116,9,15037.15
+CUST-2324,66,Male,Bengaluru,South,Occasional Shoppers,75,5,12441.27
+CUST-0002,22,Male,Hyderabad,South,Occasional Shoppers,56,6,13494.050000000001
+CUST-1860,66,Male,Hyderabad,South,Occasional Shoppers,81,6,15533.74
+CUST-1580,56,Female,Bengaluru,South,Champions,22,19,93983.47
+CUST-2415,56,Female,Surat,West,Champions,30,14,37830.02
+CUST-0512,43,Male,Hyderabad,South,Champions,9,22,64197.57
+CUST-1004,28,Male,Chennai,South,At-Risk / Dormant,77,3,2769.33
+CUST-0790,27,Female,Mumbai,West,Occasional Shoppers,53,6,14253.34
+CUST-2011,32,Male,Delhi,North,Occasional Shoppers,352,6,25978.47
+CUST-1372,23,Female,Surat,West,At-Risk / Dormant,721,1,2636.38
+CUST-2145,19,Female,Surat,West,Champions,44,12,45275.41
+CUST-0222,51,Male,Delhi,North,Loyal Regulars,41,5,22667.53
+CUST-2198,22,Female,Chennai,South,Occasional Shoppers,321,15,71844.23
+CUST-1164,66,Male,Jaipur,North,Champions,1,29,82968.32
+CUST-1184,46,Female,Delhi,North,Occasional Shoppers,154,14,61657.15
+CUST-0174,27,Female,Hyderabad,South,Champions,22,10,17273.04
+CUST-0640,42,Female,Kolkata,East,Loyal Regulars,3,3,7402.38
+CUST-0372,66,Female,Bengaluru,South,Champions,3,15,69754.41
+CUST-0231,66,Female,Delhi,North,Occasional Shoppers,358,15,44934.55
+CUST-1834,62,Female,Mumbai,West,Champions,18,9,55809.93
+CUST-1407,53,Male,Surat,West,Champions,2,14,94254.09
+CUST-2038,54,Male,Mumbai,West,Champions,37,9,34791.1
+CUST-0934,34,Female,Bengaluru,South,Champions,24,13,17086.81
+CUST-2204,60,Female,Surat,West,Occasional Shoppers,321,7,64366.14
+CUST-0744,43,Female,Ahmedabad,West,Champions,5,20,122741.72
+CUST-1389,24,Male,Chennai,South,Occasional Shoppers,510,2,24655.77
+CUST-0291,64,Male,Chennai,South,Occasional Shoppers,216,7,15633.349999999999
+CUST-1497,19,Female,Jaipur,North,Occasional Shoppers,364,8,24292.42
+CUST-2006,36,Female,Pune,West,At-Risk / Dormant,720,1,5313.45
+CUST-1140,48,Male,Jaipur,North,Champions,18,8,52372.67
+CUST-1186,25,Female,Surat,West,Loyal Regulars,12,4,25230.85
+CUST-1132,45,Male,Bengaluru,South,At-Risk / Dormant,128,3,5649.92
+CUST-1323,45,Male,Jaipur,North,Loyal Regulars,22,6,25452.030000000002
+CUST-0885,57,Female,Chennai,South,Occasional Shoppers,107,7,20514.829999999998
+CUST-0708,58,Female,Jaipur,North,Occasional Shoppers,103,10,70736.83
+CUST-1912,47,Female,Chennai,South,Champions,31,9,28428.18
+CUST-1801,31,Female,Mumbai,West,Champions,47,14,45174.49
+CUST-1971,38,Male,Chennai,South,Champions,1,36,136816.53
+CUST-1171,25,Female,Bengaluru,South,Champions,14,18,98568.54000000001
+CUST-0947,34,Male,Kolkata,East,Occasional Shoppers,315,8,8359.52
+CUST-1493,25,Female,Mumbai,West,Occasional Shoppers,214,6,18959.91
+CUST-1837,55,Female,Kolkata,East,Champions,17,17,47399.9
+CUST-1689,20,Female,Kolkata,East,At-Risk / Dormant,719,1,379.08
+CUST-1946,38,Female,Pune,West,Occasional Shoppers,222,4,7516.93
+CUST-0064,38,Female,Kolkata,East,Champions,25,16,43865.67
+CUST-0699,66,Female,Mumbai,West,At-Risk / Dormant,279,3,7603.43
+CUST-0049,41,Female,Bengaluru,South,Loyal Regulars,32,4,5455.59
+CUST-0598,33,Female,Hyderabad,South,Champions,6,27,58763.08
+CUST-2353,23,Male,Hyderabad,South,Occasional Shoppers,65,6,37976.869999999995
+CUST-1376,48,Female,Kolkata,East,Occasional Shoppers,196,5,5306.85
+CUST-0798,63,Female,Delhi,North,Occasional Shoppers,254,5,20779.75
+CUST-1503,19,Male,Ahmedabad,West,Occasional Shoppers,210,4,20642.12
+CUST-0356,21,Male,Kolkata,East,Champions,6,11,63741.64
+CUST-0652,29,Male,Bengaluru,South,At-Risk / Dormant,443,2,6641.68
+CUST-0330,24,Male,Jaipur,North,Loyal Regulars,15,4,4570.94
+CUST-0355,54,Male,Kolkata,East,Champions,13,21,86352.82
+CUST-1810,48,Male,Kolkata,East,At-Risk / Dormant,152,3,5526.76
+CUST-0843,22,Female,Kolkata,East,Loyal Regulars,12,6,11994.49
+CUST-1645,24,Female,Pune,West,Champions,13,15,41924.7
+CUST-0346,40,Male,Ahmedabad,West,At-Risk / Dormant,67,2,1608.2
+CUST-0007,40,Male,Mumbai,West,Occasional Shoppers,205,17,48943.17
+CUST-0721,52,Female,Pune,West,Occasional Shoppers,143,6,15401.779999999999
+CUST-2008,47,Female,Pune,West,Loyal Regulars,32,4,9109.39
+CUST-0048,47,Female,Chennai,South,Champions,6,15,90453.29
+CUST-0754,36,Female,Kolkata,East,Champions,38,28,52137.24
+CUST-1530,38,Male,Kolkata,East,At-Risk / Dormant,224,2,6594.65
+CUST-0629,43,Male,Jaipur,North,Champions,6,9,14023.48
+CUST-1473,24,Male,Delhi,North,Champions,15,40,274120.38
+CUST-1202,29,Female,Delhi,North,Occasional Shoppers,487,4,32711.82
+CUST-0915,47,Female,Jaipur,North,At-Risk / Dormant,351,4,6365.21
+CUST-0638,41,Female,Ahmedabad,West,Champions,3,17,66573.44
+CUST-1705,32,Male,Kolkata,East,Champions,22,7,28179.81
+CUST-1982,32,Male,Bengaluru,South,Occasional Shoppers,369,17,121647.40000000001
+CUST-2085,47,Male,Pune,West,Occasional Shoppers,243,7,22161.26
+CUST-0559,37,Female,Hyderabad,South,Occasional Shoppers,191,10,45159.73
+CUST-0057,57,Female,Jaipur,North,Occasional Shoppers,115,3,34480.76
+CUST-0016,58,Male,Hyderabad,South,Loyal Regulars,5,5,13740.58
+CUST-2030,46,Male,Surat,West,Champions,11,30,146624.13
+CUST-2166,59,Female,Kolkata,East,At-Risk / Dormant,185,2,4151.139999999999
+CUST-0889,32,Female,Mumbai,West,Champions,46,8,73423.56999999999
+CUST-1169,39,Female,Kolkata,East,Occasional Shoppers,186,6,13439.01
+CUST-0835,21,Female,Chennai,South,Occasional Shoppers,246,3,16166.080000000002
+CUST-0804,31,Male,Kolkata,East,Champions,9,13,32043.17
+CUST-1520,52,Male,Delhi,North,At-Risk / Dormant,623,2,1205.51
+CUST-2135,23,Male,Delhi,North,At-Risk / Dormant,715,1,1682.46
+CUST-0998,41,Male,Surat,West,Champions,4,22,101597.29
+CUST-0524,27,Male,Chennai,South,Occasional Shoppers,400,5,12957.09
+CUST-0337,66,Male,Kolkata,East,Champions,52,26,100152.59
+CUST-1954,53,Male,Delhi,North,Occasional Shoppers,146,9,24273.6
+CUST-2017,35,Female,Delhi,North,Occasional Shoppers,314,6,8472.9
+CUST-0461,64,Male,Hyderabad,South,At-Risk / Dormant,714,1,2318.66
+CUST-1597,44,Male,Bengaluru,South,At-Risk / Dormant,173,4,3737.32
+CUST-0071,58,Female,Hyderabad,South,Loyal Regulars,65,4,8680.35
+CUST-0095,33,Female,Chennai,South,Champions,9,16,68815.87
+CUST-1356,53,Female,Delhi,North,Champions,5,17,64038.73
+CUST-0135,22,Male,Hyderabad,South,Champions,30,20,135744.43
+CUST-0365,22,Female,Pune,West,Champions,2,19,166769.52
+CUST-1011,66,Male,Ahmedabad,West,Champions,56,16,53603.89
+CUST-2007,32,Female,Delhi,North,Champions,11,14,39648.58
+CUST-0924,37,Female,Pune,West,At-Risk / Dormant,714,1,1241.5
+CUST-0272,20,Male,Mumbai,West,Occasional Shoppers,218,18,93248.03
+CUST-2400,47,Male,Hyderabad,South,Occasional Shoppers,106,10,30745.91
+CUST-0529,29,Male,Kolkata,East,Champions,66,13,150312.87
+CUST-2221,46,Female,Kolkata,East,Occasional Shoppers,394,9,10290.43
+CUST-1320,62,Male,Surat,West,Champions,13,11,25099.379999999997
+CUST-1437,44,Female,Delhi,North,Loyal Regulars,18,6,16459.75
+CUST-2319,44,Male,Chennai,South,Loyal Regulars,8,5,11493.06
+CUST-1576,19,Female,Surat,West,Occasional Shoppers,189,7,31741.96
+CUST-0521,35,Female,Surat,West,Loyal Regulars,25,4,7599.63
+CUST-2480,48,Male,Pune,West,Champions,2,46,254884.68
+CUST-0834,60,Female,Pune,West,Occasional Shoppers,105,12,20469.42
+CUST-0429,27,Female,Mumbai,West,Champions,61,28,159843.92
+CUST-1702,55,Male,Pune,West,Occasional Shoppers,123,11,38646.61
+CUST-0264,19,Female,Kolkata,East,Occasional Shoppers,344,5,34911.99
+CUST-1889,34,Male,Mumbai,West,Occasional Shoppers,62,6,24018.57
+CUST-0292,25,Female,Ahmedabad,West,Champions,35,11,22298.56
+CUST-1866,59,Female,Delhi,North,Occasional Shoppers,121,12,28952.0
+CUST-0378,64,Female,Hyderabad,South,Champions,7,26,99943.89
+CUST-1373,61,Female,Delhi,North,Champions,22,27,119153.67
+CUST-2424,51,Male,Chennai,South,Champions,15,18,59401.97
+CUST-0747,56,Female,Jaipur,North,At-Risk / Dormant,301,3,7263.86
+CUST-0101,61,Female,Chennai,South,Champions,1,14,46874.25
+CUST-1397,44,Female,Bengaluru,South,Champions,28,11,43281.67
+CUST-0449,44,Male,Jaipur,North,At-Risk / Dormant,488,2,9255.75
+CUST-2022,52,Female,Bengaluru,South,Occasional Shoppers,80,11,34558.67
+CUST-1770,43,Male,Pune,West,Occasional Shoppers,401,5,5850.95
+CUST-2054,45,Male,Kolkata,East,Loyal Regulars,39,3,5634.84
+CUST-0168,66,Female,Pune,West,Champions,13,12,40862.75
+CUST-1034,67,Female,Surat,West,Champions,2,17,39623.79
+CUST-1365,49,Male,Jaipur,North,Champions,31,32,171483.56
+CUST-1280,40,Male,Chennai,South,Occasional Shoppers,340,5,6150.23
+CUST-0983,57,Male,Jaipur,North,Champions,49,12,66352.3
+CUST-0047,57,Male,Delhi,North,Occasional Shoppers,142,5,14289.619999999999
+CUST-0781,22,Male,Chennai,South,Occasional Shoppers,103,8,34393.18
+CUST-2244,34,Female,Pune,West,Champions,5,36,175933.05
+CUST-0144,41,Male,Delhi,North,Champions,21,28,133707.18
+CUST-1300,20,Female,Mumbai,West,Champions,39,14,88987.85
+CUST-1077,50,Male,Hyderabad,South,Occasional Shoppers,196,5,13529.65
+CUST-1913,34,Male,Mumbai,West,Occasional Shoppers,322,11,37768.89
+CUST-1589,67,Female,Chennai,South,Champions,2,11,59695.59
+CUST-1670,51,Female,Hyderabad,South,Champions,38,22,119432.97
+CUST-2087,28,Female,Hyderabad,South,At-Risk / Dormant,333,3,6578.360000000001
+CUST-1294,50,Female,Mumbai,West,Occasional Shoppers,279,9,29974.02
+CUST-2312,30,Male,Mumbai,West,Loyal Regulars,87,6,5296.82
+CUST-1253,66,Female,Mumbai,West,Occasional Shoppers,96,15,30552.91
+CUST-0532,31,Female,Pune,West,Occasional Shoppers,384,11,102170.95999999999
+CUST-2399,55,Male,Ahmedabad,West,At-Risk / Dormant,653,2,9642.5
+CUST-1039,44,Female,Delhi,North,Occasional Shoppers,232,5,7949.58
+CUST-2477,46,Female,Jaipur,North,Occasional Shoppers,186,18,56363.93
+CUST-1815,55,Female,Chennai,South,Champions,14,28,72609.24
+CUST-1173,47,Female,Surat,West,Occasional Shoppers,107,5,11013.02
+CUST-1386,38,Female,Ahmedabad,West,Champions,41,13,73819.39
+CUST-1059,26,Male,Delhi,North,Loyal Regulars,8,7,10848.55
+CUST-2282,47,Male,Surat,West,At-Risk / Dormant,204,3,8192.42
+CUST-2423,45,Female,Pune,West,Loyal Regulars,63,5,9983.99
+CUST-1295,62,Male,Kolkata,East,Occasional Shoppers,209,7,18226.22
+CUST-1172,22,Male,Bengaluru,South,Champions,40,12,34203.93
+CUST-1916,40,Male,Jaipur,North,Loyal Regulars,16,5,12714.89
+CUST-2002,44,Female,Mumbai,West,Champions,6,30,188812.99
+CUST-0388,21,Male,Chennai,South,Occasional Shoppers,118,12,26249.59
+CUST-2359,31,Female,Bengaluru,South,At-Risk / Dormant,296,2,3736.92
+CUST-0724,56,Male,Pune,West,Occasional Shoppers,189,12,62819.5
+CUST-2406,50,Male,Chennai,South,Champions,23,15,36584.56
+CUST-2023,44,Male,Bengaluru,South,At-Risk / Dormant,707,1,1780.18
+CUST-0587,27,Female,Bengaluru,South,Champions,9,22,73577.75
+CUST-0989,40,Female,Ahmedabad,West,Champions,2,16,76408.89
+CUST-0689,20,Female,Delhi,North,Occasional Shoppers,57,7,36131.11
+CUST-0369,61,Male,Mumbai,West,Occasional Shoppers,122,9,50243.0
+CUST-0554,35,Male,Surat,West,Champions,3,21,47538.4
+CUST-2161,59,Male,Chennai,South,Champions,37,17,63568.07
+CUST-0477,42,Male,Chennai,South,Occasional Shoppers,198,4,10896.900000000001
+CUST-2111,22,Male,Ahmedabad,West,Champions,55,21,105428.54
+CUST-1458,54,Male,Delhi,North,Champions,30,16,48097.909999999996
+CUST-0189,49,Female,Ahmedabad,West,Occasional Shoppers,127,11,42609.490000000005
+CUST-1194,34,Male,Hyderabad,South,Loyal Regulars,29,7,26448.239999999998
+CUST-1214,29,Male,Chennai,South,Champions,8,20,65116.090000000004
+CUST-1499,54,Female,Delhi,North,At-Risk / Dormant,706,1,2953.74
+CUST-2014,63,Female,Kolkata,East,Occasional Shoppers,196,5,19275.690000000002
+CUST-2274,67,Female,Delhi,North,At-Risk / Dormant,706,1,1252.86
+CUST-2350,63,Male,Jaipur,North,Loyal Regulars,25,5,9001.07
+CUST-2103,33,Male,Pune,West,Champions,7,17,58160.020000000004
+CUST-0806,30,Female,Hyderabad,South,Champions,2,10,32605.82
+CUST-1663,46,Male,Pune,West,Occasional Shoppers,134,6,27642.420000000002
+CUST-0141,29,Male,Kolkata,East,At-Risk / Dormant,351,2,15377.14
+CUST-2313,44,Female,Jaipur,North,Champions,16,25,72735.39
+CUST-2368,34,Female,Pune,West,Champions,2,17,57710.549999999996
+CUST-1485,60,Female,Delhi,North,Occasional Shoppers,112,7,51558.14
+CUST-1618,24,Male,Jaipur,North,Champions,20,20,124297.62
+CUST-0234,28,Female,Hyderabad,South,Champions,16,17,70834.24
+CUST-0297,61,Male,Chennai,South,Champions,95,17,111046.35
+CUST-1466,60,Female,Pune,West,Champions,27,11,40703.43
+CUST-1581,63,Female,Ahmedabad,West,Occasional Shoppers,560,3,11839.6
+CUST-2013,24,Male,Pune,West,Loyal Regulars,61,2,10375.01
+CUST-0714,66,Male,Hyderabad,South,Occasional Shoppers,187,4,16753.86
+CUST-2141,60,Female,Hyderabad,South,Occasional Shoppers,63,5,16336.76
+CUST-0374,28,Female,Surat,West,Champions,10,17,61472.05
+CUST-1409,27,Male,Mumbai,West,Loyal Regulars,1,5,10662.31
+CUST-2299,37,Male,Ahmedabad,West,Champions,12,9,45383.65
+CUST-1179,44,Female,Ahmedabad,West,Occasional Shoppers,461,5,21252.12
+CUST-0605,53,Male,Chennai,South,Champions,10,18,47889.88
+CUST-1381,61,Male,Kolkata,East,Champions,68,17,54753.64
+CUST-0614,64,Male,Surat,West,Champions,5,10,22920.64
+CUST-1561,25,Male,Ahmedabad,West,Loyal Regulars,20,4,15083.720000000001
+CUST-2152,67,Male,Surat,West,Champions,58,18,53107.27
+CUST-0428,34,Male,Chennai,South,At-Risk / Dormant,203,2,12356.76
+CUST-2396,38,Female,Bengaluru,South,Champions,9,7,38907.82
+CUST-0339,28,Female,Ahmedabad,West,Champions,7,9,45914.63
+CUST-0837,44,Male,Chennai,South,Occasional Shoppers,120,6,67758.05
+CUST-1220,31,Female,Delhi,North,Champions,32,8,27972.85
+CUST-1725,57,Female,Jaipur,North,Occasional Shoppers,213,16,52115.58
+CUST-0768,52,Male,Delhi,North,At-Risk / Dormant,703,1,1688.03
+CUST-2491,50,Female,Surat,West,Champions,21,17,104706.91
+CUST-0931,30,Male,Jaipur,North,Champions,3,23,133763.82
+CUST-0615,36,Female,Bengaluru,South,Champions,3,15,39216.23
+CUST-0586,36,Female,Kolkata,East,Occasional Shoppers,165,11,56339.45
+CUST-0797,28,Male,Kolkata,East,Occasional Shoppers,438,6,21006.199999999997
+CUST-1462,60,Female,Surat,West,Occasional Shoppers,133,11,36727.72
+CUST-0509,49,Female,Ahmedabad,West,Occasional Shoppers,161,17,44167.07
+CUST-2045,40,Female,Ahmedabad,West,Occasional Shoppers,122,12,47748.29
+CUST-2342,24,Female,Surat,West,Occasional Shoppers,314,9,39911.51
+CUST-1441,45,Female,Hyderabad,South,At-Risk / Dormant,701,2,8274.24
+CUST-1647,38,Female,Surat,West,Loyal Regulars,9,2,1932.29
+CUST-1058,35,Male,Hyderabad,South,Champions,80,19,54397.21
+CUST-2465,65,Female,Delhi,North,Loyal Regulars,1,2,2625.09
+CUST-2165,33,Male,Kolkata,East,Champions,4,14,93689.87
+CUST-0820,19,Female,Kolkata,East,Occasional Shoppers,60,7,22267.989999999998
+CUST-0556,41,Female,Jaipur,North,Champions,29,22,167346.57
+CUST-1104,49,Female,Pune,West,Occasional Shoppers,363,7,45426.270000000004
+CUST-1266,38,Male,Mumbai,West,Champions,10,12,94118.93
+CUST-1319,49,Male,Delhi,North,Occasional Shoppers,122,5,12288.53
+CUST-0129,48,Female,Jaipur,North,Occasional Shoppers,510,4,21824.71
+CUST-1703,35,Female,Bengaluru,South,Occasional Shoppers,216,6,37531.509999999995
+CUST-1867,26,Female,Pune,West,Loyal Regulars,30,6,14901.45
+CUST-0116,51,Female,Jaipur,North,Occasional Shoppers,270,10,69949.68
+CUST-1794,22,Male,Ahmedabad,West,Occasional Shoppers,86,5,10321.82
+CUST-2182,26,Female,Ahmedabad,West,At-Risk / Dormant,293,2,8598.94
+CUST-2114,44,Female,Kolkata,East,Occasional Shoppers,177,8,15178.24
+CUST-1682,36,Female,Mumbai,West,Occasional Shoppers,321,5,33448.6
+CUST-2475,58,Male,Pune,West,At-Risk / Dormant,329,3,8146.870000000001
+CUST-0690,59,Female,Hyderabad,South,Champions,58,13,51455.61
+CUST-0764,61,Female,Kolkata,East,Champions,15,32,182915.48
+CUST-0588,26,Female,Mumbai,West,Occasional Shoppers,181,9,10408.99
+CUST-0568,53,Female,Ahmedabad,West,Occasional Shoppers,310,7,13449.960000000001
+CUST-1113,48,Male,Pune,West,Occasional Shoppers,187,8,24673.57
+CUST-0130,19,Female,Bengaluru,South,Champions,3,10,60379.33
+CUST-0042,66,Female,Hyderabad,South,At-Risk / Dormant,427,3,1903.05
+CUST-1905,31,Female,Surat,West,At-Risk / Dormant,534,3,6030.4400000000005
+CUST-2371,27,Female,Mumbai,West,Occasional Shoppers,192,6,13134.33
+CUST-2134,26,Female,Surat,West,Champions,40,10,26343.4
+CUST-1758,22,Female,Bengaluru,South,Champions,58,11,66959.45999999999
+CUST-2240,44,Male,Chennai,South,Occasional Shoppers,321,11,46152.65
+CUST-2093,21,Male,Chennai,South,Occasional Shoppers,242,13,53912.72
+CUST-2407,32,Male,Surat,West,Champions,11,9,35346.69
+CUST-1286,45,Male,Mumbai,West,Occasional Shoppers,168,5,10036.39
+CUST-1738,23,Male,Mumbai,West,Champions,29,15,33284.47
+CUST-0894,27,Female,Kolkata,East,Champions,15,17,142065.2
+CUST-2210,39,Female,Pune,West,At-Risk / Dormant,213,2,6921.01
+CUST-0997,23,Male,Jaipur,North,Occasional Shoppers,319,4,12758.960000000001
+CUST-0493,27,Female,Hyderabad,South,Occasional Shoppers,219,17,37795.01
+CUST-0145,40,Female,Kolkata,East,Occasional Shoppers,102,10,15611.400000000001
+CUST-2041,47,Female,Ahmedabad,West,Loyal Regulars,36,4,22960.94
+CUST-0819,30,Female,Bengaluru,South,Loyal Regulars,81,3,4841.29
+CUST-1630,39,Male,Pune,West,Occasional Shoppers,161,6,23636.2
+CUST-0985,38,Male,Jaipur,North,Occasional Shoppers,63,6,16107.599999999999
+CUST-2338,21,Female,Chennai,South,Loyal Regulars,28,4,7391.62
+CUST-0255,67,Male,Bengaluru,South,Occasional Shoppers,67,11,36613.64
+CUST-0973,54,Male,Delhi,North,Occasional Shoppers,234,5,16570.45
+CUST-0991,23,Male,Surat,West,At-Risk / Dormant,697,1,5998.08
+CUST-1495,43,Female,Delhi,North,Occasional Shoppers,298,9,37031.71
+CUST-0084,50,Female,Chennai,South,Champions,21,10,14630.82
+CUST-0778,30,Male,Pune,West,Champions,5,16,74771.83
+CUST-1338,47,Female,Ahmedabad,West,Occasional Shoppers,230,3,9366.619999999999
+CUST-1955,48,Male,Kolkata,East,Champions,36,11,17213.62
+CUST-2021,67,Female,Surat,West,Champions,8,26,109828.5
+CUST-2170,39,Female,Kolkata,East,At-Risk / Dormant,199,4,3552.54
+CUST-2109,61,Female,Ahmedabad,West,At-Risk / Dormant,181,2,4325.88
+CUST-0396,44,Female,Chennai,South,Occasional Shoppers,214,6,28302.9
+CUST-0137,34,Female,Bengaluru,South,Occasional Shoppers,47,6,24290.03
+CUST-1646,31,Female,Ahmedabad,West,At-Risk / Dormant,129,2,8257.57
+CUST-1914,53,Female,Hyderabad,South,Occasional Shoppers,137,7,19568.42
+CUST-1886,54,Male,Pune,West,Loyal Regulars,7,6,22501.71
+CUST-2460,65,Male,Mumbai,West,Champions,34,11,24346.379999999997
+CUST-0782,55,Female,Bengaluru,South,Occasional Shoppers,191,12,55038.369999999995
+CUST-0425,39,Female,Delhi,North,Champions,88,16,129802.66
+CUST-0196,36,Female,Mumbai,West,Champions,23,19,93557.96
+CUST-1600,34,Male,Hyderabad,South,Occasional Shoppers,156,5,6569.77
+CUST-0271,51,Female,Ahmedabad,West,Loyal Regulars,75,3,14040.5
+CUST-0634,22,Female,Surat,West,At-Risk / Dormant,412,3,2356.1200000000003
+CUST-2213,62,Male,Bengaluru,South,At-Risk / Dormant,390,2,3348.29
+CUST-2375,27,Female,Bengaluru,South,Champions,30,12,29521.079999999998
+CUST-1024,26,Female,Chennai,South,Loyal Regulars,36,4,32747.960000000003
+CUST-0504,66,Male,Chennai,South,Champions,34,18,47699.92
+CUST-1583,56,Male,Jaipur,North,Champions,31,11,57053.95
+CUST-1227,23,Male,Pune,West,Champions,33,8,30253.51
+CUST-1791,21,Female,Jaipur,North,Loyal Regulars,62,3,12676.369999999999
+CUST-0513,20,Male,Chennai,South,Occasional Shoppers,118,9,29417.21
+CUST-1273,44,Male,Kolkata,East,Occasional Shoppers,281,3,14224.41
+CUST-0821,22,Female,Mumbai,West,Champions,36,10,43300.08
+CUST-0314,66,Female,Ahmedabad,West,Occasional Shoppers,323,3,12012.18
+CUST-0606,33,Male,Jaipur,North,Occasional Shoppers,121,7,25261.78
+CUST-0164,42,Female,Delhi,North,Champions,2,12,73266.73
+CUST-0077,31,Male,Surat,West,Champions,9,16,54646.520000000004
+CUST-2070,28,Male,Delhi,North,Occasional Shoppers,41,8,25819.98
+CUST-1524,32,Male,Pune,West,Occasional Shoppers,307,8,26164.78
+CUST-0419,60,Female,Ahmedabad,West,Loyal Regulars,49,3,10157.71
+CUST-2285,60,Male,Bengaluru,South,Champions,191,19,101452.81
+CUST-2363,62,Female,Kolkata,East,Loyal Regulars,30,6,30548.68
+CUST-1827,60,Female,Pune,West,Loyal Regulars,57,3,3251.22
+CUST-2091,52,Female,Chennai,South,Loyal Regulars,31,6,16862.66
+CUST-2012,44,Female,Surat,West,Champions,46,19,68622.97
+CUST-2362,59,Male,Hyderabad,South,Champions,44,11,43131.22
+CUST-1593,36,Male,Surat,West,Occasional Shoppers,326,14,68476.15
+CUST-2177,45,Female,Pune,West,Champions,2,10,30751.72
+CUST-0838,20,Male,Pune,West,At-Risk / Dormant,257,2,3899.2200000000003
+CUST-1763,32,Female,Mumbai,West,Champions,43,13,49833.13
+CUST-2297,43,Female,Pune,West,Loyal Regulars,61,4,6059.23
+CUST-0941,65,Female,Bengaluru,South,Champions,17,7,32623.8
+CUST-1443,64,Female,Kolkata,East,Loyal Regulars,41,5,22687.21
+CUST-1438,41,Male,Bengaluru,South,Loyal Regulars,36,7,18024.28
+CUST-2420,44,Female,Delhi,North,Champions,27,12,27437.98
+CUST-1540,36,Male,Bengaluru,South,Occasional Shoppers,40,7,22909.18
+CUST-0901,58,Female,Mumbai,West,Occasional Shoppers,73,8,27400.14
+CUST-0254,50,Female,Surat,West,Champions,46,13,65148.94
+CUST-1488,21,Female,Mumbai,West,Occasional Shoppers,216,5,7405.87
+CUST-2100,54,Female,Ahmedabad,West,At-Risk / Dormant,518,5,3665.63
+CUST-0739,62,Female,Hyderabad,South,Loyal Regulars,17,4,19655.52
+CUST-1049,33,Female,Bengaluru,South,Occasional Shoppers,125,9,10392.8
+CUST-0557,58,Male,Hyderabad,South,Occasional Shoppers,289,6,11230.91
+CUST-1820,20,Female,Ahmedabad,West,Champions,32,25,151653.43
+CUST-2398,47,Female,Ahmedabad,West,Champions,14,14,40199.770000000004
+CUST-0712,31,Male,Jaipur,North,Champions,3,6,22029.91
+CUST-0117,67,Female,Mumbai,West,At-Risk / Dormant,315,4,6370.0
+CUST-1297,52,Male,Ahmedabad,West,Occasional Shoppers,228,4,6745.35
+CUST-0694,27,Male,Kolkata,East,Champions,22,21,139581.32
+CUST-0211,21,Male,Ahmedabad,West,Loyal Regulars,50,5,16953.05
+CUST-0737,36,Male,Hyderabad,South,At-Risk / Dormant,687,2,12283.82
+CUST-2051,20,Female,Pune,West,Champions,1,16,61142.93
+CUST-1678,53,Male,Delhi,North,Champions,5,12,89129.27
+CUST-2058,61,Male,Hyderabad,South,Loyal Regulars,91,3,6963.92
+CUST-1206,43,Female,Kolkata,East,Occasional Shoppers,98,13,42226.29
+CUST-0692,52,Female,Hyderabad,South,At-Risk / Dormant,247,4,3401.25
+CUST-2040,61,Female,Delhi,North,Occasional Shoppers,388,8,42126.82
+CUST-1096,32,Male,Mumbai,West,Occasional Shoppers,387,3,10871.82
+CUST-0658,67,Female,Bengaluru,South,Occasional Shoppers,82,10,26148.68
+CUST-1743,59,Female,Delhi,North,Loyal Regulars,45,7,12656.470000000001
+CUST-1869,64,Female,Mumbai,West,Occasional Shoppers,184,7,34891.270000000004
+CUST-0162,56,Female,Bengaluru,South,Occasional Shoppers,191,4,20717.75
+CUST-0691,18,Female,Kolkata,East,Champions,28,20,53891.2
+CUST-1659,27,Female,Chennai,South,Champions,6,41,114960.48
+CUST-1131,41,Female,Delhi,North,At-Risk / Dormant,688,1,4597.49
+CUST-2449,31,Male,Hyderabad,South,Champions,16,20,72654.78
+CUST-1766,67,Female,Kolkata,East,Champions,3,20,47678.9
+CUST-2241,31,Female,Ahmedabad,West,Occasional Shoppers,111,5,16272.279999999999
+CUST-2318,34,Female,Delhi,North,Occasional Shoppers,160,6,14379.66
+CUST-1638,30,Male,Bengaluru,South,Occasional Shoppers,48,8,27228.739999999998
+CUST-2205,54,Female,Delhi,North,Occasional Shoppers,426,5,9089.83
+CUST-0748,22,Male,Surat,West,Occasional Shoppers,118,3,16977.780000000002
+CUST-0351,27,Female,Jaipur,North,Occasional Shoppers,198,17,96617.09
+CUST-2286,35,Male,Chennai,South,Occasional Shoppers,191,8,32170.38
+CUST-2052,19,Male,Surat,West,Occasional Shoppers,215,3,14482.210000000001
+CUST-0701,64,Male,Jaipur,North,Occasional Shoppers,188,6,20918.98
+CUST-0335,37,Male,Delhi,North,At-Risk / Dormant,323,3,6425.31
+CUST-0323,24,Female,Bengaluru,South,Champions,5,11,70000.33
+CUST-1664,28,Female,Jaipur,North,Occasional Shoppers,438,5,25687.62
+CUST-1790,33,Male,Hyderabad,South,Occasional Shoppers,469,5,17542.239999999998
+CUST-1740,30,Male,Ahmedabad,West,Occasional Shoppers,77,8,25261.03
+CUST-0390,27,Female,Pune,West,At-Risk / Dormant,320,2,7594.35
+CUST-2249,61,Male,Pune,West,Occasional Shoppers,129,9,20262.3
+CUST-2394,20,Female,Ahmedabad,West,Champions,32,8,25516.64
+CUST-1312,40,Female,Surat,West,Occasional Shoppers,162,13,60203.1
+CUST-0123,23,Female,Bengaluru,South,At-Risk / Dormant,685,1,502.34
+CUST-0091,21,Male,Delhi,North,Champions,5,13,40354.57
+CUST-1396,64,Male,Jaipur,North,Champions,11,10,27171.16
+CUST-2108,42,Female,Pune,West,At-Risk / Dormant,685,1,4817.77
+CUST-0942,19,Female,Delhi,North,Occasional Shoppers,347,5,20053.19
+CUST-1907,30,Male,Ahmedabad,West,At-Risk / Dormant,684,1,2584.0
+CUST-0590,41,Male,Chennai,South,Occasional Shoppers,214,6,20666.49
+CUST-0522,24,Male,Pune,West,Champions,33,12,23366.02
+CUST-2311,28,Female,Ahmedabad,West,Occasional Shoppers,98,5,10121.73
+CUST-1557,60,Female,Chennai,South,Champions,46,9,86521.2
+CUST-2067,53,Male,Hyderabad,South,Occasional Shoppers,113,9,26136.559999999998
+CUST-1657,53,Male,Chennai,South,Champions,19,21,97234.02
+CUST-0322,59,Male,Pune,West,Champions,40,12,33209.49
+CUST-0911,21,Male,Hyderabad,South,Occasional Shoppers,338,5,40598.770000000004
+CUST-0453,64,Female,Delhi,North,At-Risk / Dormant,112,2,1538.23
+CUST-1774,33,Male,Surat,West,Champions,48,13,46188.34
+CUST-1305,19,Female,Bengaluru,South,Champions,22,12,35929.32
+CUST-2435,36,Male,Delhi,North,Loyal Regulars,7,5,14064.25
+CUST-0630,57,Male,Surat,West,Occasional Shoppers,53,8,17486.809999999998
+CUST-1786,56,Female,Ahmedabad,West,Loyal Regulars,26,6,21128.3
+CUST-1514,42,Female,Surat,West,Champions,14,18,57456.29
+CUST-0364,48,Female,Chennai,South,Loyal Regulars,108,3,7116.61
+CUST-0136,19,Female,Surat,West,Loyal Regulars,37,5,19509.02
+CUST-1423,42,Female,Jaipur,North,Occasional Shoppers,129,5,19882.32
+CUST-0729,54,Male,Delhi,North,Champions,26,6,42692.409999999996
+CUST-0980,56,Male,Jaipur,North,Loyal Regulars,30,8,14528.78
+CUST-1237,36,Female,Mumbai,West,At-Risk / Dormant,148,2,2618.3
+CUST-1981,41,Female,Bengaluru,South,Occasional Shoppers,74,5,18270.83
+CUST-0636,18,Male,Bengaluru,South,Champions,57,20,46693.17
+CUST-2032,24,Female,Pune,West,Champions,13,32,68142.47
+CUST-0733,51,Female,Kolkata,East,At-Risk / Dormant,511,2,2045.6
+CUST-2373,20,Male,Mumbai,West,Champions,44,11,45847.51
+CUST-0336,45,Male,Chennai,South,Champions,20,30,108460.58
+CUST-1967,57,Female,Surat,West,Occasional Shoppers,350,6,23803.59
+CUST-2496,28,Female,Ahmedabad,West,Champions,3,12,34031.46
+CUST-0299,53,Male,Ahmedabad,West,Occasional Shoppers,147,6,7160.34
+CUST-1565,55,Female,Jaipur,North,At-Risk / Dormant,335,3,5531.59
+CUST-2236,38,Male,Hyderabad,South,Occasional Shoppers,48,9,28897.27
+CUST-0720,39,Female,Jaipur,North,At-Risk / Dormant,681,1,2607.9
+CUST-1419,21,Male,Chennai,South,Champions,1,18,72731.37
+CUST-1158,64,Female,Chennai,South,Loyal Regulars,39,7,17792.86
+CUST-1687,31,Female,Delhi,North,Champions,1,25,172540.13
+CUST-2291,27,Female,Surat,West,At-Risk / Dormant,551,3,4330.0
+CUST-0437,56,Female,Jaipur,North,Champions,4,8,38230.24
+CUST-0930,33,Male,Jaipur,North,Loyal Regulars,71,5,6512.86
+CUST-2358,49,Male,Ahmedabad,West,At-Risk / Dormant,680,1,1126.47
+CUST-0784,22,Female,Pune,West,Champions,4,29,155375.07
+CUST-1836,39,Female,Pune,West,At-Risk / Dormant,317,3,1867.08
+CUST-2122,67,Male,Kolkata,East,Loyal Regulars,27,7,10659.779999999999
+CUST-0609,63,Female,Kolkata,East,At-Risk / Dormant,680,1,7036.99
+CUST-0062,35,Male,Hyderabad,South,Occasional Shoppers,70,13,12578.74
+CUST-0160,26,Female,Hyderabad,South,At-Risk / Dormant,680,1,2272.68
+CUST-2290,47,Male,Delhi,North,At-Risk / Dormant,462,2,3300.59
+CUST-0302,40,Female,Chennai,South,Occasional Shoppers,198,6,23717.03
+CUST-1543,55,Female,Mumbai,West,Occasional Shoppers,376,5,21187.07
+CUST-2183,52,Male,Bengaluru,South,Champions,57,28,84434.06
+CUST-0065,39,Male,Delhi,North,Loyal Regulars,22,5,33055.08
+CUST-1615,32,Male,Mumbai,West,Loyal Regulars,23,5,11357.69
+CUST-2117,32,Female,Kolkata,East,Champions,32,16,57417.47
+CUST-0269,41,Male,Bengaluru,South,Champions,1,6,25720.15
+CUST-2128,27,Female,Bengaluru,South,Champions,14,13,58804.42
+CUST-1061,21,Male,Hyderabad,South,Loyal Regulars,19,5,9550.36
+CUST-1944,40,Male,Mumbai,West,Loyal Regulars,29,4,16528.68
+CUST-0208,33,Female,Kolkata,East,At-Risk / Dormant,266,2,11084.310000000001
+CUST-0448,42,Male,Kolkata,East,Occasional Shoppers,206,9,18150.43
+CUST-0235,40,Female,Delhi,North,Occasional Shoppers,454,6,28115.92
+CUST-0079,66,Female,Jaipur,North,At-Risk / Dormant,437,2,2189.5299999999997
+CUST-0912,67,Female,Pune,West,Loyal Regulars,22,6,14550.06
+CUST-1573,59,Female,Hyderabad,South,Occasional Shoppers,316,3,17224.26
+CUST-0501,56,Male,Pune,West,Occasional Shoppers,59,7,12840.33
+CUST-2131,25,Female,Hyderabad,South,Occasional Shoppers,383,5,36154.42
+CUST-0846,55,Male,Mumbai,West,At-Risk / Dormant,333,4,5069.0599999999995
+CUST-0693,51,Male,Kolkata,East,Loyal Regulars,27,3,8679.56
+CUST-2376,51,Male,Kolkata,East,At-Risk / Dormant,167,3,3504.21
+CUST-2418,31,Male,Ahmedabad,West,Champions,19,26,118200.98
+CUST-0089,66,Female,Hyderabad,South,At-Risk / Dormant,678,1,7698.49
+CUST-1340,65,Female,Delhi,North,Occasional Shoppers,160,5,8973.1
+CUST-1118,38,Female,Jaipur,North,At-Risk / Dormant,414,3,3771.6899999999996
+CUST-0645,56,Male,Hyderabad,South,Champions,28,14,41187.99
+CUST-1534,31,Male,Pune,West,Occasional Shoppers,171,11,21183.8
+CUST-1575,34,Female,Pune,West,Loyal Regulars,19,6,21451.99
+CUST-0685,49,Female,Pune,West,Champions,34,11,32033.269999999997
+CUST-0486,50,Female,Ahmedabad,West,Champions,17,25,214041.66
+CUST-2439,32,Male,Chennai,South,At-Risk / Dormant,677,1,766.07
+CUST-0518,28,Female,Mumbai,West,At-Risk / Dormant,386,2,5951.47
+CUST-2216,43,Female,Surat,West,Occasional Shoppers,236,6,9895.71
+CUST-2325,42,Female,Hyderabad,South,Occasional Shoppers,219,9,33628.06
+CUST-0401,43,Female,Kolkata,East,Champions,2,20,88317.18
+CUST-0872,29,Female,Ahmedabad,West,Loyal Regulars,98,3,9414.3
+CUST-2432,54,Male,Jaipur,North,Loyal Regulars,5,6,20334.75
+CUST-1987,45,Male,Chennai,South,Champions,8,11,25493.09
+CUST-1928,42,Female,Pune,West,Loyal Regulars,15,3,43698.79
+CUST-0932,56,Male,Bengaluru,South,At-Risk / Dormant,676,1,580.21
+CUST-2374,47,Male,Surat,West,Occasional Shoppers,326,17,100806.46
+CUST-0270,65,Male,Jaipur,North,Champions,20,14,50193.3
+CUST-0887,56,Male,Mumbai,West,Loyal Regulars,40,8,13535.4
+CUST-2348,22,Male,Hyderabad,South,Champions,3,16,59965.21
+CUST-0192,48,Female,Bengaluru,South,Champions,3,21,89443.63
+CUST-0735,46,Female,Ahmedabad,West,Occasional Shoppers,157,5,12475.79
+CUST-2246,33,Female,Chennai,South,Champions,38,10,80459.55
+CUST-1606,40,Female,Chennai,South,Loyal Regulars,36,4,7148.85
+CUST-2119,49,Female,Jaipur,North,Champions,3,18,45096.45
+CUST-1654,66,Female,Jaipur,North,Occasional Shoppers,109,8,16006.98
+CUST-1230,49,Male,Ahmedabad,West,Occasional Shoppers,90,5,11596.07
+CUST-0202,57,Male,Kolkata,East,Champions,23,18,23352.91
+CUST-1327,34,Female,Bengaluru,South,Champions,23,20,101344.63
+CUST-1148,48,Female,Hyderabad,South,At-Risk / Dormant,674,1,884.73
+CUST-2333,37,Male,Ahmedabad,West,Occasional Shoppers,330,4,6997.9400000000005
+CUST-0230,41,Male,Pune,West,Champions,3,12,34956.75
+CUST-1990,37,Male,Kolkata,East,Champions,30,32,61485.5
+CUST-1380,20,Female,Jaipur,North,At-Risk / Dormant,123,2,6455.04
+CUST-0019,25,Male,Chennai,South,Loyal Regulars,14,8,16227.689999999999
+CUST-0676,45,Female,Hyderabad,South,Occasional Shoppers,351,5,16696.620000000003
+CUST-0777,21,Female,Delhi,North,Champions,88,16,59325.58
+CUST-1642,60,Male,Mumbai,West,At-Risk / Dormant,362,2,11505.59
+CUST-1053,64,Female,Jaipur,North,Champions,95,31,178337.22999999998
+CUST-0895,34,Male,Hyderabad,South,Loyal Regulars,86,2,9514.61
+CUST-0332,57,Female,Surat,West,Occasional Shoppers,54,10,32398.93
+CUST-1938,65,Female,Jaipur,North,Occasional Shoppers,213,12,39048.54
+CUST-0734,18,Female,Hyderabad,South,Occasional Shoppers,310,6,55044.32
+CUST-0073,54,Male,Delhi,North,Occasional Shoppers,195,3,11372.83
+CUST-0343,56,Female,Bengaluru,South,At-Risk / Dormant,597,2,4707.35
+CUST-0646,45,Male,Surat,West,Occasional Shoppers,113,5,7025.13
+CUST-1688,28,Female,Delhi,North,Champions,32,8,62096.26
+CUST-0722,30,Male,Kolkata,East,Champions,28,7,31675.15
+CUST-0796,57,Male,Ahmedabad,West,Occasional Shoppers,51,4,24397.86
+CUST-2029,40,Female,Jaipur,North,Champions,13,34,107809.03
+CUST-2225,32,Female,Delhi,North,Champions,6,7,23353.97
+CUST-0384,20,Female,Ahmedabad,West,At-Risk / Dormant,125,4,4005.91
+CUST-1382,29,Male,Ahmedabad,West,Champions,39,19,71134.25
+CUST-0349,31,Male,Pune,West,Loyal Regulars,6,6,9624.25
+CUST-1874,58,Female,Kolkata,East,Champions,92,17,35908.26
+CUST-0083,32,Female,Pune,West,Champions,11,19,55543.0
+CUST-0397,51,Male,Mumbai,West,Loyal Regulars,6,4,6354.9800000000005
+CUST-0787,24,Male,Mumbai,West,Champions,119,29,232804.29
+CUST-2482,65,Female,Chennai,South,Champions,15,16,66754.25
+CUST-0357,46,Male,Pune,West,Occasional Shoppers,330,7,17667.38
+CUST-2153,34,Female,Chennai,South,Champions,4,20,91495.97
+CUST-1326,63,Male,Pune,West,At-Risk / Dormant,670,1,443.18
+CUST-2172,52,Female,Hyderabad,South,Occasional Shoppers,95,7,35886.06
+CUST-2016,57,Female,Surat,West,Occasional Shoppers,113,6,21885.95
+CUST-2391,59,Female,Delhi,North,At-Risk / Dormant,256,2,4214.610000000001
+CUST-1571,22,Female,Mumbai,West,Loyal Regulars,25,6,11750.05
+CUST-0515,42,Female,Kolkata,East,Champions,2,24,44137.12
+CUST-1564,43,Male,Kolkata,East,Occasional Shoppers,217,4,50595.350000000006
+CUST-1747,31,Male,Kolkata,East,Occasional Shoppers,200,4,7200.94
+CUST-1548,30,Female,Chennai,South,Loyal Regulars,90,4,8169.13
+CUST-1045,19,Female,Hyderabad,South,Occasional Shoppers,80,6,20081.29
+CUST-1742,31,Male,Hyderabad,South,Champions,9,9,25696.32
+CUST-1107,34,Female,Ahmedabad,West,Champions,17,12,61447.0
+CUST-0917,48,Male,Jaipur,North,Loyal Regulars,21,8,18487.29
+CUST-0319,24,Female,Kolkata,East,Occasional Shoppers,248,5,31265.58
+CUST-1587,31,Male,Chennai,South,Loyal Regulars,4,4,7084.6
+CUST-0874,43,Female,Pune,West,At-Risk / Dormant,116,3,3597.8700000000003
+CUST-0516,40,Male,Pune,West,Champions,19,10,39485.32
+CUST-0795,27,Female,Delhi,North,Loyal Regulars,43,4,20924.04
+CUST-1947,33,Female,Pune,West,Occasional Shoppers,72,6,9086.64
+CUST-0969,44,Female,Kolkata,East,Champions,11,33,108799.49
+CUST-0281,33,Female,Ahmedabad,West,Champions,7,14,64780.95
+CUST-0500,51,Female,Delhi,North,Occasional Shoppers,299,5,16949.28
+CUST-2309,37,Female,Surat,West,At-Risk / Dormant,550,2,4243.63
+CUST-1712,53,Female,Delhi,North,Champions,26,9,41182.18
+CUST-2259,40,Female,Mumbai,West,Occasional Shoppers,276,9,35239.72
+CUST-2251,20,Female,Jaipur,North,Occasional Shoppers,114,7,26478.02
+CUST-1535,39,Female,Chennai,South,Champions,11,16,46347.93
+CUST-1339,65,Male,Hyderabad,South,Loyal Regulars,32,4,4698.33
+CUST-1276,27,Female,Hyderabad,South,At-Risk / Dormant,340,3,3536.48
+CUST-0916,38,Female,Delhi,North,Occasional Shoppers,85,5,15043.470000000001
+CUST-2242,41,Female,Bengaluru,South,At-Risk / Dormant,667,1,2218.28
+CUST-2275,31,Female,Pune,West,Occasional Shoppers,279,4,51095.75
+CUST-0555,57,Male,Kolkata,East,Champions,1,12,37941.54
+CUST-2404,54,Male,Jaipur,North,Loyal Regulars,29,8,13120.35
+CUST-1841,20,Female,Delhi,North,Occasional Shoppers,468,4,11609.8
+CUST-2102,65,Male,Bengaluru,South,Champions,14,12,28088.58
+CUST-1163,66,Male,Chennai,South,Loyal Regulars,8,5,6520.02
+CUST-1395,48,Male,Ahmedabad,West,Occasional Shoppers,53,6,14425.7
+CUST-2080,32,Female,Pune,West,Occasional Shoppers,184,15,79865.26
+CUST-0197,24,Male,Surat,West,Loyal Regulars,38,4,12451.98
+CUST-0215,43,Male,Hyderabad,South,Occasional Shoppers,87,9,17113.2
+CUST-1559,28,Female,Kolkata,East,Champions,33,8,52516.93
+CUST-0253,47,Male,Pune,West,At-Risk / Dormant,258,2,2361.22
+CUST-1629,45,Male,Surat,West,At-Risk / Dormant,665,1,700.26
+CUST-0810,65,Female,Kolkata,East,Loyal Regulars,31,5,12861.04
+CUST-0342,53,Female,Ahmedabad,West,At-Risk / Dormant,153,2,6508.110000000001
+CUST-1413,27,Male,Ahmedabad,West,Champions,14,12,58485.979999999996
+CUST-0085,35,Female,Bengaluru,South,Occasional Shoppers,324,7,26573.65
+CUST-2120,62,Female,Hyderabad,South,Champions,3,11,33926.979999999996
+CUST-1897,32,Female,Jaipur,North,Champions,18,17,68570.41
+CUST-1463,50,Male,Mumbai,West,Occasional Shoppers,237,3,15885.56
+CUST-0793,29,Male,Hyderabad,South,At-Risk / Dormant,448,2,3210.58
+CUST-2156,27,Male,Delhi,North,Champions,32,31,85897.65
+CUST-1246,67,Male,Kolkata,East,Champions,2,9,15567.51
+CUST-0707,67,Female,Mumbai,West,Occasional Shoppers,408,8,19931.2
+CUST-1956,21,Female,Delhi,North,At-Risk / Dormant,108,2,2054.26
+CUST-1984,21,Female,Hyderabad,South,Champions,3,7,31710.91
+CUST-1492,55,Female,Delhi,North,At-Risk / Dormant,344,3,3406.2
+CUST-2143,65,Female,Kolkata,East,At-Risk / Dormant,663,1,8833.98
+CUST-2437,66,Female,Bengaluru,South,Champions,1,9,23623.84
+CUST-2003,67,Male,Surat,West,Loyal Regulars,5,6,9102.81
+CUST-0604,39,Male,Pune,West,Occasional Shoppers,207,4,22157.79
+CUST-2349,25,Female,Ahmedabad,West,Occasional Shoppers,94,4,11224.91
+CUST-0643,40,Male,Chennai,South,Occasional Shoppers,53,8,55609.92
+CUST-0481,53,Male,Ahmedabad,West,Occasional Shoppers,179,5,20964.46
+CUST-0096,26,Male,Ahmedabad,West,Loyal Regulars,37,3,4591.18
+CUST-1021,59,Male,Mumbai,West,At-Risk / Dormant,575,2,5321.8099999999995
+CUST-0072,64,Male,Pune,West,At-Risk / Dormant,557,2,1268.95
+CUST-0600,31,Female,Bengaluru,South,Champions,42,9,32524.940000000002
+CUST-1071,57,Male,Bengaluru,South,At-Risk / Dormant,662,1,3205.59
+CUST-1863,42,Male,Chennai,South,At-Risk / Dormant,662,1,1304.03
+CUST-1149,67,Female,Bengaluru,South,Occasional Shoppers,53,10,29019.8
+CUST-1650,37,Female,Chennai,South,At-Risk / Dormant,124,4,3125.1800000000003
+CUST-0823,57,Male,Pune,West,Occasional Shoppers,214,7,18409.67
+CUST-2280,21,Male,Bengaluru,South,At-Risk / Dormant,315,3,4354.58
+CUST-0082,41,Male,Delhi,North,Occasional Shoppers,171,13,46622.36
+CUST-0146,18,Male,Chennai,South,Occasional Shoppers,166,12,92709.44
+CUST-0591,35,Male,Chennai,South,At-Risk / Dormant,423,2,5632.219999999999
+CUST-2272,56,Female,Surat,West,Champions,27,6,43752.6
+CUST-0753,25,Female,Mumbai,West,At-Risk / Dormant,458,3,9219.720000000001
+CUST-1200,55,Female,Bengaluru,South,Champions,31,8,59539.659999999996
+CUST-0430,50,Male,Hyderabad,South,Occasional Shoppers,163,5,7598.7
+CUST-0536,65,Male,Pune,West,Occasional Shoppers,234,5,17425.69
+CUST-0774,38,Male,Hyderabad,South,Occasional Shoppers,246,3,9378.44
+CUST-1167,47,Female,Mumbai,West,Occasional Shoppers,195,5,16778.15
+CUST-1542,50,Male,Ahmedabad,West,Loyal Regulars,47,6,6799.04
+CUST-1579,30,Female,Pune,West,Occasional Shoppers,412,2,17332.78
+CUST-0505,53,Female,Ahmedabad,West,Champions,49,12,73543.09
+CUST-0567,59,Female,Ahmedabad,West,Champions,120,19,75213.93
+CUST-0438,54,Female,Kolkata,East,Occasional Shoppers,144,3,16879.16
+CUST-2401,35,Female,Mumbai,West,Champions,4,12,34349.92
+CUST-2139,48,Female,Jaipur,North,Occasional Shoppers,223,5,11320.48
+CUST-0480,41,Male,Pune,West,Occasional Shoppers,64,5,26150.07
+CUST-1358,18,Female,Pune,West,Occasional Shoppers,196,3,13541.44
+CUST-1269,58,Male,Kolkata,East,Loyal Regulars,24,5,10481.05
+CUST-1512,62,Female,Ahmedabad,West,Champions,55,14,49486.07
+CUST-1151,24,Female,Surat,West,Occasional Shoppers,133,4,8253.0
+CUST-1525,40,Male,Bengaluru,South,Loyal Regulars,34,8,10228.06
+CUST-1931,64,Female,Mumbai,West,At-Risk / Dormant,399,3,5304.719999999999
+CUST-1192,49,Male,Ahmedabad,West,Occasional Shoppers,302,6,14401.289999999999
+CUST-1470,48,Female,Mumbai,West,Occasional Shoppers,209,4,18066.22
+CUST-1284,55,Female,Chennai,South,Occasional Shoppers,231,4,20200.51
+CUST-0854,54,Female,Ahmedabad,West,Champions,33,10,27432.550000000003
+CUST-1318,58,Female,Jaipur,North,Occasional Shoppers,316,4,16899.36
+CUST-0833,30,Female,Delhi,North,Occasional Shoppers,195,6,12245.06
+CUST-2354,21,Female,Delhi,North,Loyal Regulars,35,2,15702.89
+CUST-2175,59,Male,Ahmedabad,West,At-Risk / Dormant,539,4,6648.33
+CUST-1233,38,Male,Kolkata,East,At-Risk / Dormant,311,3,6232.88
+CUST-2427,37,Female,Pune,West,Occasional Shoppers,224,3,46193.16
+CUST-0115,23,Female,Jaipur,North,Loyal Regulars,27,3,4933.58
+CUST-1134,56,Female,Hyderabad,South,Occasional Shoppers,215,4,13014.75
+CUST-2262,60,Female,Kolkata,East,Occasional Shoppers,328,7,87700.97
+CUST-1150,54,Male,Chennai,South,Occasional Shoppers,453,3,13858.189999999999
+CUST-2410,49,Female,Mumbai,West,Loyal Regulars,31,5,7830.12
+CUST-1003,33,Female,Jaipur,North,Occasional Shoppers,328,7,21862.15
+CUST-1814,22,Male,Delhi,North,Loyal Regulars,12,6,13290.039999999999
+CUST-2499,51,Female,Mumbai,West,Champions,22,16,28186.27
+CUST-0551,59,Male,Chennai,South,Loyal Regulars,30,6,9289.74
+CUST-1348,35,Male,Hyderabad,South,Occasional Shoppers,151,7,30669.46
+CUST-0822,26,Female,Bengaluru,South,Loyal Regulars,30,6,30835.600000000002
+CUST-1084,33,Male,Jaipur,North,At-Risk / Dormant,403,4,5254.35
+CUST-2302,47,Female,Pune,West,Occasional Shoppers,136,5,10113.210000000001
+CUST-0286,23,Male,Kolkata,East,At-Risk / Dormant,548,3,5701.04
+CUST-1010,35,Female,Jaipur,North,Occasional Shoppers,149,3,24802.82
+CUST-0957,55,Male,Delhi,North,Loyal Regulars,14,5,27810.29
+CUST-1060,41,Female,Surat,West,Champions,53,14,106164.01000000001
+CUST-2158,46,Female,Bengaluru,South,Champions,4,11,79977.83
+CUST-0859,27,Male,Bengaluru,South,Champions,11,12,42426.72
+CUST-2486,20,Female,Surat,West,Occasional Shoppers,417,4,7765.04
+CUST-0209,54,Female,Ahmedabad,West,Loyal Regulars,45,6,9673.83
+CUST-0651,53,Female,Delhi,North,Occasional Shoppers,56,7,49432.94
+CUST-1278,60,Female,Hyderabad,South,Champions,80,15,34886.63
+CUST-2298,24,Female,Delhi,North,At-Risk / Dormant,652,1,2195.38
+CUST-0670,48,Male,Pune,West,Occasional Shoppers,78,5,18652.06
+CUST-0853,23,Female,Kolkata,East,Loyal Regulars,25,7,11759.380000000001
+CUST-1911,24,Female,Mumbai,West,Occasional Shoppers,62,9,28456.98
+CUST-0925,48,Female,Ahmedabad,West,Loyal Regulars,24,6,14240.380000000001
+CUST-2438,47,Male,Bengaluru,South,At-Risk / Dormant,523,2,2550.99
+CUST-1707,63,Female,Kolkata,East,Loyal Regulars,44,3,8332.93
+CUST-1922,67,Female,Jaipur,North,At-Risk / Dormant,328,3,9310.64
+CUST-0418,65,Male,Pune,West,Loyal Regulars,22,5,27837.41
+CUST-2211,32,Male,Bengaluru,South,Occasional Shoppers,340,5,9977.89
+CUST-1082,56,Male,Kolkata,East,Occasional Shoppers,163,4,6446.12
+CUST-0050,24,Female,Hyderabad,South,Occasional Shoppers,209,8,70747.89
+CUST-2098,18,Female,Chennai,South,Loyal Regulars,16,8,11059.39
+CUST-2385,18,Male,Pune,West,Loyal Regulars,43,7,10101.25
+CUST-0328,65,Female,Mumbai,West,Occasional Shoppers,280,6,14897.619999999999
+CUST-0918,61,Male,Hyderabad,South,Champions,39,9,35770.07
+CUST-1908,27,Female,Pune,West,Occasional Shoppers,162,5,7844.14
+CUST-1410,63,Male,Ahmedabad,West,Loyal Regulars,14,6,18567.25
+CUST-0490,39,Male,Bengaluru,South,Occasional Shoppers,201,5,13984.93
+CUST-1098,45,Male,Hyderabad,South,Occasional Shoppers,74,8,46174.39
+CUST-0596,55,Female,Chennai,South,At-Risk / Dormant,606,2,7099.57
+CUST-1018,63,Female,Delhi,North,Occasional Shoppers,81,6,51813.020000000004
+CUST-1153,38,Female,Delhi,North,Loyal Regulars,103,4,5312.23
+CUST-0597,26,Female,Jaipur,North,Occasional Shoppers,113,8,46915.21
+CUST-0672,64,Male,Bengaluru,South,Occasional Shoppers,237,5,61189.15
+CUST-1952,30,Male,Bengaluru,South,At-Risk / Dormant,181,3,7572.9
+CUST-0485,53,Female,Delhi,North,Occasional Shoppers,471,4,9395.42
+CUST-1404,18,Male,Surat,West,Occasional Shoppers,54,6,20061.56
+CUST-1161,45,Female,Jaipur,North,Occasional Shoppers,236,8,31412.62
+CUST-1272,34,Male,Pune,West,Occasional Shoppers,71,8,21638.71
+CUST-0213,65,Female,Hyderabad,South,Champions,7,13,103631.66
+CUST-2138,42,Male,Mumbai,West,Occasional Shoppers,176,5,12966.48
+CUST-0717,18,Female,Jaipur,North,Champions,27,6,38448.39
+CUST-1515,32,Male,Ahmedabad,West,Occasional Shoppers,226,5,9774.43
+CUST-0307,32,Female,Surat,West,Occasional Shoppers,191,15,91084.16
+CUST-1918,25,Female,Delhi,North,Occasional Shoppers,72,7,17358.69
+CUST-1333,58,Female,Delhi,North,Occasional Shoppers,403,4,13347.96
+CUST-0469,53,Male,Pune,West,At-Risk / Dormant,647,1,5325.22
+CUST-0761,39,Female,Pune,West,Loyal Regulars,29,2,6592.98
+CUST-0574,57,Male,Mumbai,West,Occasional Shoppers,421,2,21454.14
+CUST-1623,67,Male,Kolkata,East,Champions,4,17,29754.92
+CUST-0937,32,Female,Pune,West,Occasional Shoppers,80,10,29713.94
+CUST-1008,58,Male,Jaipur,North,At-Risk / Dormant,646,1,19868.76
+CUST-0435,58,Male,Delhi,North,At-Risk / Dormant,235,3,3247.92
+CUST-0124,64,Male,Delhi,North,Occasional Shoppers,186,7,10597.43
+CUST-1710,48,Female,Ahmedabad,West,At-Risk / Dormant,589,3,2446.42
+CUST-1422,48,Male,Kolkata,East,Champions,25,24,67917.03
+CUST-0075,56,Male,Bengaluru,South,Champions,36,8,35296.96
+CUST-2252,25,Male,Jaipur,North,Champions,2,8,37827.880000000005
+CUST-2276,20,Female,Delhi,North,Champions,29,10,23794.75
+CUST-2243,39,Male,Delhi,North,Loyal Regulars,24,4,7666.65
+CUST-1371,20,Female,Chennai,South,Occasional Shoppers,208,14,81927.26
+CUST-1636,66,Female,Jaipur,North,Loyal Regulars,31,6,8862.75
+CUST-0110,59,Female,Hyderabad,South,Champions,4,11,53900.82
+CUST-2118,47,Male,Jaipur,North,Occasional Shoppers,176,10,25233.36
+CUST-1277,44,Male,Bengaluru,South,Loyal Regulars,42,6,8631.05
+CUST-0244,65,Male,Bengaluru,South,Occasional Shoppers,161,6,10504.1
+CUST-2185,43,Male,Bengaluru,South,Occasional Shoppers,145,3,12188.289999999999
+CUST-1624,31,Female,Mumbai,West,Occasional Shoppers,176,3,9784.24
+CUST-0552,26,Female,Surat,West,Occasional Shoppers,329,3,10174.07
+CUST-0981,57,Female,Jaipur,North,At-Risk / Dormant,552,2,8708.1
+CUST-0223,23,Female,Hyderabad,South,At-Risk / Dormant,213,2,2928.26
+CUST-0624,48,Female,Delhi,North,Occasional Shoppers,122,5,17617.86
+CUST-0185,43,Female,Delhi,North,Occasional Shoppers,220,5,10233.62
+CUST-2009,31,Male,Hyderabad,South,Loyal Regulars,12,5,7635.56
+CUST-0523,37,Female,Pune,West,Champions,33,11,20215.44
+CUST-0471,48,Female,Hyderabad,South,Occasional Shoppers,164,4,21823.39
+CUST-1244,39,Female,Delhi,North,Occasional Shoppers,71,10,27592.809999999998
+CUST-1155,51,Female,Surat,West,Champions,7,7,25379.84
+CUST-2104,55,Male,Pune,West,At-Risk / Dormant,447,2,2357.55
+CUST-2179,50,Female,Bengaluru,South,Champions,15,19,123719.22
+CUST-2279,23,Female,Surat,West,Loyal Regulars,89,2,15322.39
+CUST-2064,27,Male,Hyderabad,South,Occasional Shoppers,74,6,14775.21
+CUST-1496,34,Female,Delhi,North,Occasional Shoppers,130,5,6851.469999999999
+CUST-0698,58,Female,Jaipur,North,At-Risk / Dormant,641,1,829.98
+CUST-0274,53,Female,Kolkata,East,Champions,11,16,55445.79
+CUST-1822,40,Male,Hyderabad,South,Champions,78,12,103510.53
+CUST-0387,64,Female,Mumbai,West,At-Risk / Dormant,374,3,8990.77
+CUST-0483,58,Female,Ahmedabad,West,At-Risk / Dormant,329,3,2585.4399999999996
+CUST-1181,53,Male,Bengaluru,South,At-Risk / Dormant,185,2,8895.119999999999
+CUST-1839,55,Female,Ahmedabad,West,Champions,23,17,73593.81
+CUST-0593,53,Male,Ahmedabad,West,Champions,5,10,29196.97
+CUST-0679,28,Female,Jaipur,North,Occasional Shoppers,241,5,13776.58
+CUST-2078,27,Female,Delhi,North,At-Risk / Dormant,238,3,7100.530000000001
+CUST-0896,57,Male,Bengaluru,South,Champions,66,11,42419.35
+CUST-0595,63,Female,Surat,West,Occasional Shoppers,111,6,20181.59
+CUST-0619,19,Female,Mumbai,West,At-Risk / Dormant,413,2,3869.91
+CUST-2334,29,Male,Chennai,South,Champions,1,22,99014.17
+CUST-1066,31,Male,Surat,West,Champions,18,30,163456.36000000002
+CUST-0725,48,Female,Hyderabad,South,Loyal Regulars,43,6,12991.230000000001
+CUST-1828,39,Male,Kolkata,East,Occasional Shoppers,97,4,16180.560000000001
+CUST-1953,41,Male,Mumbai,West,Loyal Regulars,52,2,4569.78
+CUST-1115,55,Male,Pune,West,At-Risk / Dormant,592,3,3021.21
+CUST-0716,31,Male,Hyderabad,South,Occasional Shoppers,261,5,17965.65
+CUST-0770,67,Female,Surat,West,At-Risk / Dormant,414,2,4353.7
+CUST-1279,67,Male,Mumbai,West,At-Risk / Dormant,193,2,2158.62
+CUST-0331,64,Female,Jaipur,North,Loyal Regulars,38,4,7818.93
+CUST-0661,23,Male,Pune,West,Loyal Regulars,14,7,15970.6
+CUST-1748,27,Female,Surat,West,Occasional Shoppers,191,8,25081.66
+CUST-0178,61,Male,Pune,West,Occasional Shoppers,64,10,32241.44
+CUST-2060,50,Male,Delhi,North,At-Risk / Dormant,269,2,3892.7799999999997
+CUST-0626,62,Female,Ahmedabad,West,At-Risk / Dormant,382,3,8851.89
+CUST-1818,38,Male,Ahmedabad,West,Occasional Shoppers,96,9,18319.35
+CUST-2256,48,Male,Bengaluru,South,Occasional Shoppers,193,4,10238.76
+CUST-1440,43,Female,Kolkata,East,Occasional Shoppers,138,6,23492.54
+CUST-1490,41,Male,Jaipur,North,Champions,3,8,35551.22
+CUST-2471,60,Male,Chennai,South,At-Risk / Dormant,272,2,7451.65
+CUST-0813,64,Male,Bengaluru,South,At-Risk / Dormant,637,1,1389.34
+CUST-2195,53,Female,Bengaluru,South,At-Risk / Dormant,548,2,3030.98
+CUST-1141,54,Female,Chennai,South,Occasional Shoppers,48,9,22563.01
+CUST-0666,38,Male,Bengaluru,South,At-Risk / Dormant,636,1,2690.98
+CUST-0548,56,Male,Jaipur,North,Champions,35,13,27740.760000000002
+CUST-1020,64,Male,Pune,West,Occasional Shoppers,292,3,31520.789999999997
+CUST-1778,56,Male,Pune,West,Loyal Regulars,15,2,3387.2799999999997
+CUST-2355,20,Female,Surat,West,Occasional Shoppers,45,8,23637.12
+CUST-0499,39,Male,Kolkata,East,At-Risk / Dormant,83,3,3460.4300000000003
+CUST-0736,46,Female,Bengaluru,South,Champions,41,28,196271.21
+CUST-1649,61,Female,Kolkata,East,Champions,2,12,63297.89
+CUST-1331,62,Female,Delhi,North,Loyal Regulars,34,4,3691.8599999999997
+CUST-2261,66,Female,Mumbai,West,Champions,20,16,75943.29000000001
+CUST-0131,64,Female,Jaipur,North,At-Risk / Dormant,390,3,4331.01
+CUST-0268,67,Male,Surat,West,At-Risk / Dormant,634,1,2541.46
+CUST-0560,31,Female,Chennai,South,Champions,40,15,32667.760000000002
+CUST-2467,29,Female,Surat,West,At-Risk / Dormant,606,2,1589.94
+CUST-1405,61,Female,Pune,West,Occasional Shoppers,128,6,7774.34
+CUST-0585,34,Male,Delhi,North,Occasional Shoppers,77,8,19657.239999999998
+CUST-1144,42,Female,Chennai,South,At-Risk / Dormant,633,1,3645.58
+CUST-2305,52,Male,Kolkata,East,Loyal Regulars,16,6,22127.11
+CUST-2174,61,Female,Hyderabad,South,Loyal Regulars,28,3,14132.939999999999
+CUST-1844,30,Female,Chennai,South,At-Risk / Dormant,633,1,908.43
+CUST-2270,20,Male,Kolkata,East,Champions,30,10,22468.760000000002
+CUST-0779,67,Female,Ahmedabad,West,Loyal Regulars,70,4,12372.05
+CUST-1806,56,Female,Mumbai,West,Champions,4,21,61225.31
+CUST-1001,21,Female,Chennai,South,Occasional Shoppers,115,6,17872.75
+CUST-2365,61,Male,Hyderabad,South,At-Risk / Dormant,424,3,6842.52
+CUST-2217,62,Female,Delhi,North,At-Risk / Dormant,354,3,4031.65
+CUST-0731,60,Female,Hyderabad,South,At-Risk / Dormant,632,1,7128.32
+CUST-1128,29,Male,Bengaluru,South,Occasional Shoppers,400,3,14699.48
+CUST-1777,21,Female,Surat,West,Occasional Shoppers,100,8,15182.18
+CUST-0046,37,Female,Kolkata,East,Champions,2,8,38881.17
+CUST-0395,31,Male,Hyderabad,South,Occasional Shoppers,148,4,7733.38
+CUST-2263,22,Male,Mumbai,West,Champions,10,12,42196.21
+CUST-1632,64,Male,Chennai,South,At-Risk / Dormant,631,1,796.65
+CUST-1711,25,Male,Surat,West,Loyal Regulars,4,5,7384.57
+CUST-1985,41,Male,Bengaluru,South,Loyal Regulars,7,8,14944.63
+CUST-0092,36,Male,Chennai,South,Occasional Shoppers,67,8,15785.380000000001
+CUST-1255,19,Female,Bengaluru,South,At-Risk / Dormant,325,3,8628.35
+CUST-0992,49,Female,Jaipur,North,Champions,4,8,22391.33
+CUST-1613,25,Male,Bengaluru,South,At-Risk / Dormant,629,1,10210.58
+CUST-1999,30,Male,Ahmedabad,West,Occasional Shoppers,324,6,25851.940000000002
+CUST-0487,55,Female,Surat,West,Occasional Shoppers,145,9,59596.78
+CUST-0098,54,Female,Bengaluru,South,Occasional Shoppers,187,3,13752.36
+CUST-0194,39,Male,Surat,West,Champions,1,20,49702.020000000004
+CUST-0923,48,Male,Delhi,North,Occasional Shoppers,363,4,20371.97
+CUST-2317,61,Female,Mumbai,West,Champions,56,11,66349.67
+CUST-2097,62,Female,Kolkata,East,Loyal Regulars,40,7,15825.43
+CUST-0100,37,Male,Pune,West,Occasional Shoppers,262,5,12052.35
+CUST-0612,56,Female,Delhi,North,Occasional Shoppers,309,3,10163.66
+CUST-0977,45,Male,Mumbai,West,Occasional Shoppers,438,2,19707.18
+CUST-1585,43,Male,Bengaluru,South,Occasional Shoppers,190,4,10978.16
+CUST-0426,27,Male,Pune,West,Loyal Regulars,21,4,6660.84
+CUST-1379,26,Female,Jaipur,North,At-Risk / Dormant,189,2,3435.81
+CUST-1945,54,Female,Surat,West,At-Risk / Dormant,611,2,4221.61
+CUST-2053,22,Female,Surat,West,At-Risk / Dormant,627,1,505.81
+CUST-0233,64,Male,Mumbai,West,At-Risk / Dormant,563,3,9614.89
+CUST-2451,34,Female,Chennai,South,At-Risk / Dormant,627,1,6938.98
+CUST-0710,29,Female,Delhi,North,Occasional Shoppers,184,6,56803.600000000006
+CUST-0447,47,Female,Surat,West,Champions,6,18,97314.98
+CUST-2440,34,Female,Mumbai,West,Occasional Shoppers,346,3,18121.55
+CUST-0462,39,Male,Pune,West,Occasional Shoppers,121,5,10609.68
+CUST-1335,25,Female,Jaipur,North,Occasional Shoppers,38,9,17634.75
+CUST-1076,52,Female,Pune,West,Occasional Shoppers,113,4,12127.0
+CUST-0762,41,Male,Jaipur,North,Occasional Shoppers,214,6,23504.62
+CUST-0674,35,Male,Mumbai,West,Champions,5,35,123206.51
+CUST-0159,51,Female,Jaipur,North,Occasional Shoppers,262,4,18135.4
+CUST-1779,54,Female,Surat,West,At-Risk / Dormant,626,1,1324.38
+CUST-1729,35,Male,Delhi,North,Occasional Shoppers,196,4,9828.64
+CUST-0655,21,Female,Jaipur,North,At-Risk / Dormant,429,2,5753.62
+CUST-1997,34,Female,Jaipur,North,Loyal Regulars,48,4,18773.57
+CUST-0494,60,Male,Bengaluru,South,At-Risk / Dormant,591,2,3797.99
+CUST-1166,40,Female,Pune,West,Occasional Shoppers,106,5,20531.64
+CUST-1843,41,Male,Chennai,South,Loyal Regulars,37,3,23927.79
+CUST-1360,39,Female,Surat,West,Champions,4,9,43513.380000000005
+CUST-1653,63,Female,Mumbai,West,Occasional Shoppers,265,7,14415.07
+CUST-1378,30,Male,Hyderabad,South,Champions,15,15,52547.31
+CUST-1808,57,Female,Delhi,North,Champions,40,14,111098.72
+CUST-1805,51,Female,Pune,West,Champions,56,17,121508.55
+CUST-0831,48,Male,Ahmedabad,West,Occasional Shoppers,90,8,15544.49
+CUST-1626,43,Female,Kolkata,East,Champions,12,8,54381.14
+CUST-0432,51,Female,Hyderabad,South,Occasional Shoppers,107,6,31074.990000000005
+CUST-2250,36,Female,Delhi,North,Loyal Regulars,21,4,9228.87
+CUST-1872,26,Female,Ahmedabad,West,Champions,36,14,88701.94
+CUST-1229,35,Male,Pune,West,Occasional Shoppers,165,6,16693.0
+CUST-0851,25,Female,Kolkata,East,Occasional Shoppers,78,8,50254.130000000005
+CUST-1958,19,Male,Jaipur,North,Occasional Shoppers,76,8,58951.99
+CUST-0715,46,Female,Kolkata,East,At-Risk / Dormant,623,1,7269.94
+CUST-2332,23,Female,Chennai,South,Champions,11,16,62172.82
+CUST-1332,28,Male,Hyderabad,South,Champions,6,23,113326.78
+CUST-0856,40,Female,Chennai,South,At-Risk / Dormant,623,1,23462.04
+CUST-0875,51,Female,Bengaluru,South,Loyal Regulars,100,4,4159.45
+CUST-1367,44,Male,Surat,West,Occasional Shoppers,193,5,15519.800000000001
+CUST-1070,30,Female,Mumbai,West,Occasional Shoppers,90,5,11682.19
+CUST-1189,66,Male,Jaipur,North,Champions,12,8,24966.62
+CUST-0520,55,Female,Jaipur,North,Champions,24,7,35812.09
+CUST-1050,49,Male,Pune,West,Champions,24,18,87926.68
+CUST-2191,18,Female,Surat,West,At-Risk / Dormant,621,1,1178.22
+CUST-0187,30,Female,Pune,West,Loyal Regulars,23,7,13223.57
+CUST-0443,56,Male,Pune,West,Champions,20,8,22700.16
+CUST-0410,35,Male,Mumbai,West,Occasional Shoppers,337,5,8176.909999999999
+CUST-2487,66,Male,Ahmedabad,West,Occasional Shoppers,60,5,19528.58
+CUST-0475,18,Female,Bengaluru,South,At-Risk / Dormant,621,1,5038.12
+CUST-1051,39,Male,Jaipur,North,At-Risk / Dormant,136,2,10716.29
+CUST-0229,47,Female,Jaipur,North,At-Risk / Dormant,320,3,5148.38
+CUST-0345,40,Female,Kolkata,East,Occasional Shoppers,266,4,10572.34
+CUST-0940,59,Male,Jaipur,North,Occasional Shoppers,174,7,43992.94
+CUST-0232,44,Female,Chennai,South,Champions,12,23,177185.6
+CUST-1125,59,Male,Chennai,South,At-Risk / Dormant,104,2,2074.06
+CUST-1910,34,Female,Kolkata,East,At-Risk / Dormant,619,1,1092.34
+CUST-1257,49,Female,Ahmedabad,West,Loyal Regulars,19,4,5039.0
+CUST-0023,28,Female,Pune,West,Occasional Shoppers,94,5,35949.22
+CUST-0746,58,Male,Surat,West,Champions,47,15,37432.51
+CUST-1347,56,Male,Chennai,South,Occasional Shoppers,150,6,25550.59
+CUST-1290,33,Male,Bengaluru,South,Occasional Shoppers,526,2,27121.76
+CUST-0953,40,Female,Bengaluru,South,At-Risk / Dormant,549,3,5563.22
+CUST-0406,61,Male,Jaipur,North,Occasional Shoppers,164,8,26433.78
+CUST-2071,52,Female,Pune,West,Champions,8,14,58046.65
+CUST-2218,67,Male,Kolkata,East,Occasional Shoppers,48,8,19452.58
+CUST-0377,51,Female,Hyderabad,South,At-Risk / Dormant,231,2,1536.12
+CUST-0199,24,Female,Surat,West,Occasional Shoppers,69,8,32318.530000000002
+CUST-0029,22,Male,Jaipur,North,Occasional Shoppers,68,7,33184.369999999995
+CUST-1449,66,Male,Hyderabad,South,Occasional Shoppers,81,8,17393.34
+CUST-1242,33,Female,Hyderabad,South,At-Risk / Dormant,393,3,8728.689999999999
+CUST-0113,27,Female,Jaipur,North,At-Risk / Dormant,618,1,1753.77
+CUST-0908,49,Female,Pune,West,Loyal Regulars,9,6,12911.310000000001
+CUST-0772,38,Male,Kolkata,East,Champions,27,15,76839.53
+CUST-0705,32,Male,Pune,West,At-Risk / Dormant,617,1,6642.84
+CUST-1447,19,Female,Kolkata,East,At-Risk / Dormant,432,2,2025.0100000000002
+CUST-0826,57,Male,Mumbai,West,At-Risk / Dormant,70,2,1182.84
+CUST-0407,49,Male,Delhi,North,At-Risk / Dormant,617,1,411.87
+CUST-1609,43,Male,Ahmedabad,West,At-Risk / Dormant,247,2,2739.06
+CUST-0904,67,Male,Chennai,South,Champions,46,11,27171.84
+CUST-2036,43,Female,Chennai,South,Occasional Shoppers,61,7,21471.600000000002
+CUST-0434,39,Male,Pune,West,Occasional Shoppers,211,6,26336.5
+CUST-0517,44,Male,Chennai,South,Champions,16,11,19187.100000000002
+CUST-1100,49,Female,Delhi,North,At-Risk / Dormant,615,1,928.27
+CUST-1287,26,Male,Kolkata,East,Occasional Shoppers,58,6,18402.64
+CUST-1402,65,Male,Ahmedabad,West,At-Risk / Dormant,523,2,1560.69
+CUST-0154,36,Male,Ahmedabad,West,At-Risk / Dormant,504,3,8824.86
+CUST-1510,23,Male,Bengaluru,South,Champions,4,9,41758.32
+CUST-1385,26,Male,Surat,West,At-Risk / Dormant,614,1,3288.83
+CUST-0344,42,Female,Jaipur,North,At-Risk / Dormant,613,1,1769.99
+CUST-0601,36,Male,Bengaluru,South,Loyal Regulars,13,5,13441.76
+CUST-1556,36,Male,Pune,West,Loyal Regulars,32,5,10769.3
+CUST-2245,52,Female,Hyderabad,South,Loyal Regulars,21,4,7602.32
+CUST-1957,47,Female,Jaipur,North,At-Risk / Dormant,179,3,5575.65
+CUST-0153,67,Male,Kolkata,East,Loyal Regulars,18,7,14737.880000000001
+CUST-2292,67,Female,Surat,West,At-Risk / Dormant,612,1,1991.5
+CUST-2395,42,Male,Delhi,North,Champions,25,14,71093.45
+CUST-1291,23,Female,Ahmedabad,West,Occasional Shoppers,82,7,25661.190000000002
+CUST-1143,64,Male,Kolkata,East,Occasional Shoppers,189,7,12131.86
+CUST-1361,45,Female,Mumbai,West,Loyal Regulars,5,5,6441.0599999999995
+CUST-0570,21,Female,Jaipur,North,Occasional Shoppers,42,5,39199.97
+CUST-0341,39,Male,Bengaluru,South,Occasional Shoppers,80,7,16198.73
+CUST-1939,35,Female,Kolkata,East,Champions,9,8,28652.84
+CUST-1769,20,Male,Mumbai,West,Champions,31,12,59311.47
+CUST-0974,62,Female,Delhi,North,Loyal Regulars,25,7,19111.17
+CUST-1408,66,Male,Chennai,South,Loyal Regulars,95,4,3123.44
+CUST-1199,32,Female,Chennai,South,At-Risk / Dormant,490,2,4269.43
+CUST-1484,51,Female,Pune,West,Occasional Shoppers,58,10,18277.46
+CUST-0190,67,Female,Surat,West,Champions,9,9,43620.96
+CUST-1205,65,Female,Bengaluru,South,At-Risk / Dormant,199,3,4884.4400000000005
+CUST-0542,32,Male,Mumbai,West,Occasional Shoppers,481,4,12874.11
+CUST-1321,24,Male,Pune,West,Occasional Shoppers,76,7,10230.49
+CUST-2090,32,Male,Mumbai,West,Loyal Regulars,4,4,5901.92
+CUST-1661,38,Male,Bengaluru,South,Champions,37,10,18451.989999999998
+CUST-0637,47,Male,Ahmedabad,West,At-Risk / Dormant,610,1,165.28
+CUST-1427,43,Male,Bengaluru,South,Occasional Shoppers,110,5,8780.83
+CUST-0814,29,Male,Ahmedabad,West,Loyal Regulars,1,5,12293.43
+CUST-0298,46,Female,Delhi,North,Champions,1,14,33641.13
+CUST-0680,26,Female,Kolkata,East,Occasional Shoppers,58,7,21617.079999999998
+CUST-1030,24,Female,Surat,West,Occasional Shoppers,387,4,13733.95
+CUST-0105,55,Female,Hyderabad,South,At-Risk / Dormant,526,2,3319.1499999999996
+CUST-0420,36,Male,Jaipur,North,At-Risk / Dormant,609,1,677.18
+CUST-0769,24,Male,Pune,West,Occasional Shoppers,351,6,8371.31
+CUST-1563,49,Female,Ahmedabad,West,At-Risk / Dormant,479,3,9613.220000000001
+CUST-1468,30,Female,Surat,West,At-Risk / Dormant,309,2,6930.14
+CUST-1568,39,Male,Bengaluru,South,Champions,8,10,43377.98
+CUST-0789,26,Female,Jaipur,North,Occasional Shoppers,402,4,14162.710000000001
+CUST-0465,54,Female,Mumbai,West,Occasional Shoppers,184,3,11038.26
+CUST-0121,60,Male,Delhi,North,At-Risk / Dormant,255,2,7169.86
+CUST-0088,34,Female,Surat,West,Occasional Shoppers,247,6,12263.0
+CUST-0380,66,Female,Ahmedabad,West,Occasional Shoppers,265,5,20139.940000000002
+CUST-0099,66,Male,Bengaluru,South,Occasional Shoppers,207,15,72981.39
+CUST-1444,66,Male,Delhi,North,At-Risk / Dormant,550,2,2846.45
+CUST-1028,22,Female,Ahmedabad,West,Loyal Regulars,22,9,10675.82
+CUST-1031,37,Female,Delhi,North,At-Risk / Dormant,379,3,8894.77
+CUST-2481,63,Male,Bengaluru,South,Occasional Shoppers,92,6,20318.89
+CUST-1226,67,Male,Kolkata,East,At-Risk / Dormant,604,1,1835.35
+CUST-2268,18,Male,Hyderabad,South,Loyal Regulars,26,6,11692.55
+CUST-1864,66,Male,Surat,West,Occasional Shoppers,107,9,14367.98
+CUST-0541,37,Female,Hyderabad,South,Champions,41,13,57126.95
+CUST-1094,46,Female,Surat,West,Loyal Regulars,30,6,25291.4
+CUST-1450,26,Female,Pune,West,Occasional Shoppers,104,5,17880.73
+CUST-2193,67,Male,Ahmedabad,West,At-Risk / Dormant,602,1,804.31
+CUST-0413,41,Male,Ahmedabad,West,Occasional Shoppers,364,3,15070.81
+CUST-1221,49,Male,Bengaluru,South,Occasional Shoppers,81,5,14690.6
+CUST-1390,59,Female,Kolkata,East,Loyal Regulars,27,7,17204.28
+CUST-0581,39,Female,Mumbai,West,Champions,6,15,44630.619999999995
+CUST-1633,54,Female,Mumbai,West,Occasional Shoppers,128,8,24939.47
+CUST-2126,37,Male,Ahmedabad,West,Occasional Shoppers,77,7,19488.23
+CUST-2062,39,Female,Jaipur,North,Loyal Regulars,46,2,6097.25
+CUST-0996,44,Male,Bengaluru,South,Loyal Regulars,43,6,11233.1
+CUST-0463,66,Female,Hyderabad,South,At-Risk / Dormant,600,1,2144.13
+CUST-0220,26,Male,Kolkata,East,Loyal Regulars,13,5,14605.96
+CUST-0763,55,Female,Kolkata,East,Occasional Shoppers,89,6,13632.05
+CUST-0276,33,Female,Delhi,North,Occasional Shoppers,392,3,13928.99
+CUST-0142,42,Male,Ahmedabad,West,Occasional Shoppers,236,2,14808.68
+CUST-2189,18,Male,Delhi,North,At-Risk / Dormant,352,2,11385.71
+CUST-0386,25,Female,Pune,West,Occasional Shoppers,93,3,13672.48
+CUST-0526,49,Female,Surat,West,Champions,13,14,65145.5
+CUST-2209,56,Female,Ahmedabad,West,At-Risk / Dormant,123,2,4447.29
+CUST-0392,46,Male,Pune,West,Occasional Shoppers,59,10,23296.32
+CUST-0038,42,Female,Chennai,South,At-Risk / Dormant,598,1,2190.78
+CUST-0765,44,Female,Surat,West,Loyal Regulars,62,3,7805.16
+CUST-2230,51,Female,Kolkata,East,Champions,91,12,79349.42
+CUST-1035,22,Male,Mumbai,West,Champions,35,10,74912.66
+CUST-1726,26,Male,Hyderabad,South,At-Risk / Dormant,211,3,7031.55
+CUST-1900,51,Male,Surat,West,At-Risk / Dormant,596,2,14313.39
+CUST-0109,44,Male,Delhi,North,Champions,32,9,20796.87
+CUST-0844,48,Female,Mumbai,West,Champions,9,9,32875.77
+CUST-1046,49,Female,Pune,West,At-Risk / Dormant,217,4,5336.03
+CUST-0610,29,Male,Chennai,South,Champions,14,13,49885.62
+CUST-1377,52,Female,Kolkata,East,Occasional Shoppers,225,3,8751.970000000001
+CUST-0391,25,Female,Hyderabad,South,Occasional Shoppers,76,7,11113.04
+CUST-0393,36,Male,Surat,West,Occasional Shoppers,104,5,7756.23
+CUST-1852,46,Female,Ahmedabad,West,At-Risk / Dormant,470,3,6723.74
+CUST-0333,33,Female,Surat,West,Occasional Shoppers,98,8,11390.53
+CUST-1821,50,Male,Surat,West,Loyal Regulars,44,4,15008.359999999999
+CUST-1208,55,Male,Hyderabad,South,Champions,14,11,27760.57
+CUST-1067,39,Male,Kolkata,East,Occasional Shoppers,430,3,11877.4
+CUST-1354,35,Female,Kolkata,East,At-Risk / Dormant,594,1,1007.83
+CUST-1036,21,Male,Hyderabad,South,Occasional Shoppers,72,8,88376.12
+CUST-0080,46,Male,Bengaluru,South,Champions,18,18,44754.47
+CUST-0008,48,Male,Bengaluru,South,Occasional Shoppers,64,7,43486.3
+CUST-1103,25,Female,Kolkata,East,Occasional Shoppers,39,6,51139.83
+CUST-1248,67,Male,Delhi,North,At-Risk / Dormant,436,3,5876.87
+CUST-1831,27,Female,Surat,West,Occasional Shoppers,139,7,18763.489999999998
+CUST-2266,25,Female,Mumbai,West,At-Risk / Dormant,593,1,783.1
+CUST-0326,60,Male,Ahmedabad,West,Occasional Shoppers,181,6,22993.83
+CUST-0018,44,Female,Pune,West,At-Risk / Dormant,593,1,2144.91
+CUST-0158,31,Male,Jaipur,North,Champions,25,18,48670.32
+CUST-1292,26,Female,Chennai,South,At-Risk / Dormant,150,2,10885.79
+CUST-1162,41,Male,Delhi,North,Occasional Shoppers,99,10,42950.23
+CUST-2453,57,Female,Mumbai,West,Occasional Shoppers,53,10,26281.59
+CUST-1086,28,Male,Chennai,South,At-Risk / Dormant,377,2,2823.6099999999997
+CUST-0563,37,Female,Delhi,North,At-Risk / Dormant,592,1,1777.06
+CUST-0621,49,Female,Delhi,North,Champions,13,21,103050.79000000001
+CUST-1088,52,Female,Kolkata,East,At-Risk / Dormant,592,1,503.61
+CUST-1893,18,Female,Chennai,South,At-Risk / Dormant,356,2,1667.32
+CUST-0256,61,Male,Pune,West,Occasional Shoppers,125,4,40057.21
+CUST-0289,18,Male,Jaipur,North,At-Risk / Dormant,591,1,811.87
+CUST-0225,57,Female,Hyderabad,South,Occasional Shoppers,116,8,20571.54
+CUST-2188,32,Female,Ahmedabad,West,Occasional Shoppers,212,4,6304.51
+CUST-0382,29,Female,Kolkata,East,Loyal Regulars,49,3,7310.41
+CUST-1342,42,Male,Pune,West,Occasional Shoppers,99,8,36318.47
+CUST-1344,33,Male,Jaipur,North,Occasional Shoppers,170,6,18765.89
+CUST-1566,35,Male,Delhi,North,Occasional Shoppers,66,5,21289.7
+CUST-1772,44,Female,Surat,West,Occasional Shoppers,74,5,23423.07
+CUST-1283,23,Male,Surat,West,Loyal Regulars,28,3,2480.7
+CUST-1337,27,Male,Bengaluru,South,At-Risk / Dormant,587,1,663.87
+CUST-0884,63,Male,Pune,West,Champions,36,26,174106.34
+CUST-2019,53,Male,Hyderabad,South,At-Risk / Dormant,339,3,3368.8
+CUST-2271,32,Male,Surat,West,Occasional Shoppers,418,4,21255.35
+CUST-1442,33,Female,Jaipur,North,Loyal Regulars,9,4,17868.940000000002
+CUST-1736,19,Female,Hyderabad,South,Champions,55,13,76611.64
+CUST-0538,25,Female,Pune,West,At-Risk / Dormant,559,2,3550.14
+CUST-2159,39,Male,Chennai,South,At-Risk / Dormant,341,2,2229.44
+CUST-2237,21,Male,Ahmedabad,West,Occasional Shoppers,74,7,13942.18
+CUST-2431,18,Male,Pune,West,Occasional Shoppers,59,8,56516.94
+CUST-0433,26,Male,Chennai,South,At-Risk / Dormant,586,1,2920.08
+CUST-0295,21,Male,Jaipur,North,Occasional Shoppers,161,7,15147.35
+CUST-0416,39,Female,Bengaluru,South,Occasional Shoppers,178,5,15736.85
+CUST-2178,46,Female,Delhi,North,Occasional Shoppers,221,7,26014.87
+CUST-0171,57,Male,Pune,West,Champions,27,10,53440.770000000004
+CUST-0569,25,Male,Bengaluru,South,Occasional Shoppers,147,10,19716.96
+CUST-0273,28,Male,Pune,West,Occasional Shoppers,245,10,76195.81
+CUST-2301,48,Female,Ahmedabad,West,Occasional Shoppers,343,5,16912.83
+CUST-0467,30,Female,Pune,West,Loyal Regulars,75,5,7859.6
+CUST-2492,44,Male,Ahmedabad,West,Occasional Shoppers,197,8,67850.39
+CUST-2441,54,Male,Surat,West,Occasional Shoppers,208,5,16989.29
+CUST-0106,55,Female,Hyderabad,South,Occasional Shoppers,200,8,29468.260000000002
+CUST-2494,45,Female,Bengaluru,South,Loyal Regulars,56,4,17360.420000000002
+CUST-1483,51,Male,Ahmedabad,West,At-Risk / Dormant,335,3,6917.93
+CUST-2455,36,Female,Chennai,South,Occasional Shoppers,103,3,28605.879999999997
+CUST-0711,66,Female,Bengaluru,South,At-Risk / Dormant,312,2,2860.44
+CUST-1668,27,Female,Bengaluru,South,Occasional Shoppers,200,5,15861.6
+CUST-0726,56,Male,Pune,West,Champions,9,9,70644.27
+CUST-0191,54,Male,Bengaluru,South,At-Risk / Dormant,323,2,1179.15
+CUST-2042,49,Female,Chennai,South,At-Risk / Dormant,182,3,6145.87
+CUST-1274,24,Male,Bengaluru,South,At-Risk / Dormant,71,2,2710.84
+CUST-0791,38,Female,Mumbai,West,Champions,1,14,59730.61
+CUST-0876,43,Female,Jaipur,North,Occasional Shoppers,95,9,41771.19
+CUST-0439,63,Female,Mumbai,West,At-Risk / Dormant,332,2,4084.54
+CUST-1849,56,Female,Jaipur,North,At-Risk / Dormant,496,3,7196.99
+CUST-0603,18,Male,Hyderabad,South,Champions,11,7,57692.97
+CUST-0148,57,Male,Ahmedabad,West,Loyal Regulars,74,2,10575.82
+CUST-0508,39,Female,Ahmedabad,West,Loyal Regulars,1,3,6241.539999999999
+CUST-1754,34,Male,Surat,West,Occasional Shoppers,168,5,71408.40000000001
+CUST-1933,62,Male,Chennai,South,Loyal Regulars,71,4,8793.82
+CUST-0681,29,Male,Hyderabad,South,Champions,10,10,41392.58
+CUST-2367,41,Female,Surat,West,Champions,15,11,26195.5
+CUST-1222,47,Female,Jaipur,North,Occasional Shoppers,89,5,16381.560000000001
+CUST-1804,19,Female,Ahmedabad,West,Loyal Regulars,14,4,10527.630000000001
+CUST-2223,65,Female,Mumbai,West,At-Risk / Dormant,505,2,10676.949999999999
+CUST-0950,42,Male,Ahmedabad,West,Occasional Shoppers,329,6,26066.079999999998
+CUST-1628,22,Female,Jaipur,North,Occasional Shoppers,72,7,24780.02
+CUST-2068,53,Female,Kolkata,East,Occasional Shoppers,164,3,22723.010000000002
+CUST-2215,19,Male,Pune,West,At-Risk / Dormant,336,2,15113.72
+CUST-0398,49,Female,Pune,West,Loyal Regulars,44,4,11359.02
+CUST-0811,43,Male,Mumbai,West,At-Risk / Dormant,564,3,4779.65
+CUST-1454,41,Male,Ahmedabad,West,Loyal Regulars,80,2,8158.09
+CUST-0094,22,Female,Surat,West,Loyal Regulars,33,5,9413.81
+CUST-0979,38,Male,Surat,West,At-Risk / Dormant,210,4,5306.93
+CUST-2200,19,Male,Pune,West,Occasional Shoppers,235,4,14690.33
+CUST-0780,54,Female,Chennai,South,Occasional Shoppers,101,4,7734.33
+CUST-0673,39,Male,Bengaluru,South,At-Risk / Dormant,264,3,4080.38
+CUST-1992,27,Male,Delhi,North,At-Risk / Dormant,92,2,5302.46
+CUST-2112,34,Female,Bengaluru,South,At-Risk / Dormant,449,2,4311.1
+CUST-2133,31,Female,Jaipur,North,Occasional Shoppers,95,5,10319.9
+CUST-1350,29,Female,Jaipur,North,Occasional Shoppers,100,15,40300.49
+CUST-1951,60,Male,Kolkata,East,Champions,23,15,53273.58
+CUST-0818,37,Female,Pune,West,At-Risk / Dormant,531,2,3007.2
+CUST-0510,58,Male,Ahmedabad,West,At-Risk / Dormant,385,4,4846.75
+CUST-2137,59,Female,Jaipur,North,Champions,33,10,16752.34
+CUST-1927,30,Female,Surat,West,Occasional Shoppers,118,5,9114.26
+CUST-1391,46,Female,Surat,West,At-Risk / Dormant,426,4,6065.03
+CUST-0334,45,Male,Chennai,South,Champions,4,9,23747.440000000002
+CUST-1310,48,Male,Chennai,South,Occasional Shoppers,112,7,34946.46
+CUST-1720,26,Male,Jaipur,North,Loyal Regulars,66,3,7540.460000000001
+CUST-1516,25,Male,Kolkata,East,Champions,1,32,90790.45
+CUST-1057,53,Female,Delhi,North,Occasional Shoppers,123,6,6984.139999999999
+CUST-1554,58,Female,Bengaluru,South,Loyal Regulars,6,3,5874.17
+CUST-2426,22,Female,Jaipur,North,At-Risk / Dormant,440,2,1317.04
+CUST-2296,27,Female,Chennai,South,Champions,34,11,94945.98
+CUST-1979,61,Male,Mumbai,West,Occasional Shoppers,198,10,47474.56
+CUST-1972,61,Female,Kolkata,East,Occasional Shoppers,40,9,16011.02
+CUST-0338,62,Female,Surat,West,Champions,32,10,25704.18
+CUST-0411,23,Male,Pune,West,At-Risk / Dormant,575,1,1124.6
+CUST-1709,29,Female,Ahmedabad,West,Champions,26,10,22279.65
+CUST-1948,27,Female,Kolkata,East,Occasional Shoppers,219,5,28609.719999999998
+CUST-2378,39,Male,Pune,West,Champions,5,19,144902.72
+CUST-0873,33,Male,Pune,West,At-Risk / Dormant,360,2,6120.41
+CUST-0163,25,Female,Delhi,North,Occasional Shoppers,309,5,8365.79
+CUST-0543,34,Male,Pune,West,Occasional Shoppers,353,3,12353.87
+CUST-0102,28,Male,Pune,West,At-Risk / Dormant,573,1,1014.46
+CUST-0431,26,Male,Mumbai,West,At-Risk / Dormant,382,3,7683.129999999999
+CUST-1316,21,Female,Ahmedabad,West,Occasional Shoppers,137,4,19328.839999999997
+CUST-1109,48,Female,Kolkata,East,Occasional Shoppers,285,9,29434.109999999997
+CUST-0881,59,Female,Mumbai,West,At-Risk / Dormant,572,1,894.37
+CUST-0294,44,Male,Surat,West,At-Risk / Dormant,265,2,7877.44
+CUST-2234,31,Female,Pune,West,At-Risk / Dormant,357,2,3185.39
+CUST-2031,19,Male,Jaipur,North,Champions,1,9,20892.18
+CUST-0445,59,Female,Jaipur,North,Occasional Shoppers,184,9,60577.11
+CUST-0939,64,Female,Delhi,North,Occasional Shoppers,192,9,41874.58
+CUST-1532,44,Female,Mumbai,West,Champions,3,21,97584.05
+CUST-0473,47,Female,Delhi,North,Occasional Shoppers,306,9,48402.28
+CUST-1256,34,Female,Mumbai,West,Occasional Shoppers,72,7,29465.2
+CUST-1081,62,Male,Kolkata,East,At-Risk / Dormant,570,1,524.66
+CUST-1625,57,Male,Jaipur,North,Loyal Regulars,37,7,16762.29
+CUST-2351,64,Female,Jaipur,North,At-Risk / Dormant,207,2,1593.81
+CUST-1313,51,Male,Hyderabad,South,Champions,1,13,73483.84
+CUST-2123,59,Male,Jaipur,North,Occasional Shoppers,75,10,60271.51
+CUST-0186,42,Male,Delhi,North,Occasional Shoppers,218,6,23468.02
+CUST-1660,19,Female,Ahmedabad,West,Champions,41,13,29066.47
+CUST-1156,42,Female,Jaipur,North,At-Risk / Dormant,244,3,6425.87
+CUST-0240,35,Male,Bengaluru,South,Loyal Regulars,42,5,9732.89
+CUST-0201,62,Male,Surat,West,Loyal Regulars,35,5,9863.75
+CUST-0031,63,Male,Delhi,North,Occasional Shoppers,199,9,20123.48
+CUST-1111,45,Male,Bengaluru,South,Loyal Regulars,37,8,14826.81
+CUST-1767,35,Female,Jaipur,North,Champions,13,18,87352.81
+CUST-0040,42,Female,Bengaluru,South,Occasional Shoppers,51,5,21711.850000000002
+CUST-1075,65,Female,Delhi,North,Loyal Regulars,42,4,10064.82
+CUST-1448,36,Female,Kolkata,East,Loyal Regulars,61,4,7015.26
+CUST-1925,33,Male,Surat,West,At-Risk / Dormant,80,2,3364.53
+CUST-2493,67,Male,Kolkata,East,Champions,4,26,58733.08
+CUST-0373,58,Female,Delhi,North,At-Risk / Dormant,566,1,1948.18
+CUST-1129,60,Male,Jaipur,North,Loyal Regulars,38,5,8092.79
+CUST-2468,34,Female,Bengaluru,South,Loyal Regulars,44,6,7999.509999999999
+CUST-1102,48,Female,Delhi,North,Loyal Regulars,109,5,4105.2
+CUST-1406,56,Male,Pune,West,Loyal Regulars,22,8,12591.679999999998
+CUST-0867,49,Male,Chennai,South,Loyal Regulars,14,5,35034.6
+CUST-2150,31,Female,Chennai,South,Occasional Shoppers,207,4,8856.279999999999
+CUST-0408,65,Female,Pune,West,Champions,40,12,20376.51
+CUST-1445,24,Female,Pune,West,At-Risk / Dormant,564,1,251.56
+CUST-0852,64,Female,Chennai,South,Champions,5,19,149357.53
+CUST-0805,23,Male,Hyderabad,South,Champions,57,13,53229.76
+CUST-1677,33,Male,Pune,West,At-Risk / Dormant,379,2,5840.96
+CUST-2462,43,Female,Ahmedabad,West,At-Risk / Dormant,562,1,757.75
+CUST-0161,39,Male,Kolkata,East,Champions,10,9,51898.88
+CUST-0021,40,Female,Jaipur,North,Loyal Regulars,6,5,17159.19
+CUST-0792,41,Male,Delhi,North,At-Risk / Dormant,562,1,551.79
+CUST-0696,26,Female,Ahmedabad,West,Occasional Shoppers,201,6,8137.09
+CUST-1355,42,Male,Ahmedabad,West,At-Risk / Dormant,121,4,3547.12
+CUST-2190,54,Male,Jaipur,North,Occasional Shoppers,320,7,9462.89
+CUST-1268,55,Female,Surat,West,Champions,20,20,69900.07
+CUST-2357,60,Female,Delhi,North,At-Risk / Dormant,561,1,3701.83
+CUST-1196,50,Female,Bengaluru,South,Occasional Shoppers,66,11,24486.31
+CUST-0400,28,Female,Surat,West,Occasional Shoppers,311,6,9963.15
+CUST-2304,57,Female,Chennai,South,Champions,61,17,52001.11
+CUST-0210,61,Male,Hyderabad,South,Loyal Regulars,39,3,4102.96
+CUST-1048,62,Male,Bengaluru,South,At-Risk / Dormant,375,3,4524.3099999999995
+CUST-0051,50,Male,Hyderabad,South,At-Risk / Dormant,248,2,1613.2399999999998
+CUST-1002,50,Male,Hyderabad,South,At-Risk / Dormant,560,1,6421.53
+CUST-0832,60,Female,Ahmedabad,West,Loyal Regulars,36,4,15683.05
+CUST-1574,65,Female,Chennai,South,At-Risk / Dormant,186,3,6128.34
+CUST-0370,28,Female,Hyderabad,South,Loyal Regulars,17,7,6766.34
+CUST-0919,22,Female,Ahmedabad,West,Champions,19,11,75453.34
+CUST-0742,28,Male,Hyderabad,South,At-Risk / Dormant,559,1,2328.89
+CUST-1658,33,Female,Chennai,South,At-Risk / Dormant,559,1,1979.12
+CUST-1605,21,Male,Pune,West,Occasional Shoppers,202,7,15615.830000000002
+CUST-1857,66,Male,Surat,West,Occasional Shoppers,67,5,13028.87
+CUST-2181,34,Male,Bengaluru,South,Champions,28,9,29966.800000000003
+CUST-2321,44,Male,Mumbai,West,At-Risk / Dormant,559,1,914.96
+CUST-1308,25,Male,Ahmedabad,West,Occasional Shoppers,448,4,10576.3
+CUST-0032,58,Male,Ahmedabad,West,Occasional Shoppers,454,2,21235.21
+CUST-0662,62,Male,Hyderabad,South,At-Risk / Dormant,347,2,1799.83
+CUST-0239,42,Male,Surat,West,Occasional Shoppers,254,4,8822.84
+CUST-0078,40,Male,Ahmedabad,West,At-Risk / Dormant,557,1,2323.43
+CUST-0026,34,Female,Bengaluru,South,Occasional Shoppers,175,4,17791.59
+CUST-1106,24,Female,Pune,West,Occasional Shoppers,106,10,55725.62
+CUST-1840,43,Male,Jaipur,North,Champions,24,10,45914.73
+CUST-1026,28,Female,Mumbai,West,Champions,13,6,44720.270000000004
+CUST-0059,19,Female,Hyderabad,South,Occasional Shoppers,77,11,32651.48
+CUST-0550,53,Female,Bengaluru,South,Loyal Regulars,12,3,10530.939999999999
+CUST-0456,67,Female,Jaipur,North,At-Risk / Dormant,298,2,6340.0
+CUST-1180,54,Female,Mumbai,West,Loyal Regulars,91,4,8312.79
+CUST-0452,43,Male,Kolkata,East,Occasional Shoppers,214,5,18671.78
+CUST-1476,52,Female,Surat,West,Loyal Regulars,79,4,5957.89
+CUST-1964,50,Male,Chennai,South,At-Risk / Dormant,554,1,683.4
+CUST-1123,34,Female,Ahmedabad,West,Occasional Shoppers,141,9,33723.93
+CUST-0929,56,Male,Delhi,North,Champions,5,11,51858.46
+CUST-1773,64,Male,Surat,West,Champions,22,12,46294.91
+CUST-1383,46,Male,Surat,West,Occasional Shoppers,106,9,32436.59
+CUST-0965,35,Male,Kolkata,East,Occasional Shoppers,101,4,8457.15
+CUST-0457,22,Female,Pune,West,Loyal Regulars,39,5,11577.78
+CUST-1267,51,Female,Mumbai,West,Occasional Shoppers,311,3,12854.57
+CUST-1780,60,Male,Bengaluru,South,Loyal Regulars,43,2,8208.5
+CUST-1795,64,Male,Delhi,North,Occasional Shoppers,140,6,17527.71
+CUST-1322,18,Male,Ahmedabad,West,Loyal Regulars,16,2,1833.3600000000001
+CUST-1425,49,Female,Ahmedabad,West,At-Risk / Dormant,374,3,5642.56
+CUST-1097,34,Male,Chennai,South,Occasional Shoppers,121,6,10840.73
+CUST-0305,26,Female,Jaipur,North,At-Risk / Dormant,332,3,3602.7200000000003
+CUST-0951,41,Male,Mumbai,West,Loyal Regulars,7,5,6319.66
+CUST-1231,54,Male,Chennai,South,Occasional Shoppers,58,5,15223.869999999999
+CUST-0936,48,Male,Kolkata,East,At-Risk / Dormant,548,1,2341.05
+CUST-0558,25,Female,Chennai,South,Loyal Regulars,41,3,10676.6
+CUST-1949,45,Male,Mumbai,West,Occasional Shoppers,205,5,11959.17
+CUST-1699,65,Female,Surat,West,At-Risk / Dormant,400,2,7583.08
+CUST-1336,54,Female,Kolkata,East,Occasional Shoppers,122,4,9068.73
+CUST-1187,23,Female,Pune,West,At-Risk / Dormant,356,2,5984.4
+CUST-1781,41,Female,Mumbai,West,At-Risk / Dormant,546,1,559.06
+CUST-2382,67,Male,Delhi,North,At-Risk / Dormant,546,1,1706.75
+CUST-1518,25,Female,Mumbai,West,Champions,21,9,31226.86
+CUST-2124,21,Male,Bengaluru,South,Champions,8,12,63569.12
+CUST-2485,27,Female,Surat,West,At-Risk / Dormant,515,2,3285.53
+CUST-1252,57,Female,Delhi,North,Occasional Shoppers,80,4,11634.3
+CUST-1216,32,Male,Pune,West,At-Risk / Dormant,545,1,3383.98
+CUST-0803,48,Female,Jaipur,North,Champions,5,19,58987.76
+CUST-0417,49,Female,Kolkata,East,Loyal Regulars,2,5,22359.579999999998
+CUST-0039,44,Female,Ahmedabad,West,Champions,15,31,203033.75
+CUST-0216,41,Female,Ahmedabad,West,Occasional Shoppers,212,6,11846.85
+CUST-2352,54,Male,Hyderabad,South,At-Risk / Dormant,405,3,7634.330000000001
+CUST-0783,66,Female,Pune,West,At-Risk / Dormant,543,1,1607.07
+CUST-1569,54,Male,Kolkata,East,At-Risk / Dormant,305,2,8977.24
+CUST-2255,28,Male,Ahmedabad,West,Occasional Shoppers,318,5,13221.56
+CUST-2072,22,Male,Bengaluru,South,Champions,3,10,21018.09
+CUST-1787,53,Male,Pune,West,Occasional Shoppers,93,7,22761.320000000003
+CUST-1384,40,Female,Chennai,South,At-Risk / Dormant,543,1,1274.84
+CUST-0718,39,Female,Delhi,North,Loyal Regulars,37,5,19810.23
+CUST-0906,35,Male,Hyderabad,South,Occasional Shoppers,120,4,19163.66
+CUST-0978,44,Male,Jaipur,North,At-Risk / Dormant,538,2,1448.3200000000002
+CUST-1412,66,Female,Jaipur,North,Loyal Regulars,2,3,18192.07
+CUST-1721,23,Female,Mumbai,West,Champions,35,9,20738.66
+CUST-1909,31,Male,Mumbai,West,Occasional Shoppers,69,8,30080.79
+CUST-0628,63,Female,Surat,West,At-Risk / Dormant,541,1,6852.44
+CUST-0970,61,Male,Mumbai,West,Loyal Regulars,29,4,29854.959999999995
+CUST-0278,63,Female,Hyderabad,South,Champions,5,10,26996.41
+CUST-1507,30,Female,Kolkata,East,Occasional Shoppers,323,4,27513.85
+CUST-2061,42,Male,Chennai,South,Loyal Regulars,45,4,4841.31
+CUST-1936,64,Male,Pune,West,At-Risk / Dormant,282,2,5244.24
+CUST-0260,39,Male,Jaipur,North,At-Risk / Dormant,416,2,3607.3900000000003
+CUST-0659,51,Male,Mumbai,West,Occasional Shoppers,102,4,18444.84
+CUST-1830,61,Male,Kolkata,East,Champions,4,11,37160.479999999996
+CUST-0037,34,Male,Chennai,South,Champions,23,16,94974.39
+CUST-1486,34,Female,Chennai,South,At-Risk / Dormant,519,2,7097.8
+CUST-0181,23,Male,Kolkata,East,Occasional Shoppers,205,14,71397.86
+CUST-0877,43,Female,Jaipur,North,Occasional Shoppers,202,5,10546.77
+CUST-1730,18,Female,Pune,West,Occasional Shoppers,187,5,20806.59
+CUST-1612,41,Male,Pune,West,Loyal Regulars,57,3,2828.29
+CUST-2247,56,Female,Jaipur,North,Occasional Shoppers,55,6,43061.869999999995
+CUST-1108,52,Female,Kolkata,East,Loyal Regulars,8,5,8908.47
+CUST-1732,64,Female,Kolkata,East,Loyal Regulars,51,4,9083.6
+CUST-0530,62,Female,Kolkata,East,Occasional Shoppers,124,5,13182.4
+CUST-1029,27,Male,Jaipur,North,Loyal Regulars,29,4,6035.57
+CUST-1311,29,Male,Jaipur,North,Occasional Shoppers,106,5,10702.83
+CUST-1751,38,Female,Kolkata,East,At-Risk / Dormant,533,1,3491.0
+CUST-0258,49,Male,Pune,West,Loyal Regulars,81,3,10928.09
+CUST-1788,58,Female,Mumbai,West,Occasional Shoppers,267,6,25199.76
+CUST-0375,37,Female,Chennai,South,Occasional Shoppers,284,9,26095.27
+CUST-2308,62,Male,Pune,West,Occasional Shoppers,64,6,14376.29
+CUST-0103,57,Female,Chennai,South,Loyal Regulars,6,3,6932.34
+CUST-0847,48,Male,Pune,West,Loyal Regulars,29,7,25967.28
+CUST-1460,28,Female,Jaipur,North,Loyal Regulars,47,5,10301.02
+CUST-1093,67,Male,Chennai,South,At-Risk / Dormant,531,1,1592.04
+CUST-1478,67,Female,Surat,West,At-Risk / Dormant,531,1,8021.75
+CUST-1826,37,Male,Kolkata,East,Loyal Regulars,5,5,10041.17
+CUST-1432,21,Male,Pune,West,Champions,21,9,22744.08
+CUST-1420,48,Female,Delhi,North,Champions,25,8,21849.62
+CUST-1502,60,Female,Ahmedabad,West,Occasional Shoppers,75,6,15461.25
+CUST-2083,26,Male,Surat,West,Occasional Shoppers,60,4,18620.47
+CUST-1757,34,Female,Surat,West,Loyal Regulars,28,3,21118.83
+CUST-0218,52,Male,Mumbai,West,Occasional Shoppers,181,5,7169.030000000001
+CUST-2001,52,Female,Chennai,South,Occasional Shoppers,102,5,24431.62
+CUST-1847,20,Male,Delhi,North,Occasional Shoppers,110,5,11319.96
+CUST-0069,36,Male,Mumbai,West,Occasional Shoppers,95,9,17680.739999999998
+CUST-2079,31,Female,Ahmedabad,West,Occasional Shoppers,52,7,34469.89
+CUST-0060,47,Female,Bengaluru,South,Loyal Regulars,4,7,10275.71
+CUST-0576,55,Male,Surat,West,At-Risk / Dormant,527,1,1692.33
+CUST-1135,66,Male,Bengaluru,South,At-Risk / Dormant,299,2,7154.6
+CUST-2075,53,Male,Bengaluru,South,At-Risk / Dormant,373,3,5291.469999999999
+CUST-0816,60,Female,Chennai,South,At-Risk / Dormant,168,2,3195.3500000000004
+CUST-2463,67,Female,Delhi,North,Occasional Shoppers,384,5,12974.77
+CUST-1475,22,Female,Kolkata,East,At-Risk / Dormant,422,2,3795.0200000000004
+CUST-1157,43,Female,Pune,West,Occasional Shoppers,258,2,21632.69
+CUST-0348,37,Female,Kolkata,East,At-Risk / Dormant,446,2,4551.6900000000005
+CUST-2484,38,Female,Surat,West,Occasional Shoppers,241,4,18046.25
+CUST-1464,36,Female,Mumbai,West,At-Risk / Dormant,524,1,3584.44
+CUST-2478,23,Female,Pune,West,At-Risk / Dormant,86,2,940.54
+CUST-2405,27,Male,Surat,West,Occasional Shoppers,96,3,11747.739999999998
+CUST-0888,54,Male,Pune,West,At-Risk / Dormant,332,2,1996.1
+CUST-0667,55,Female,Jaipur,North,At-Risk / Dormant,523,1,3328.83
+CUST-2459,63,Female,Delhi,North,At-Risk / Dormant,522,1,960.86
+CUST-0451,19,Female,Kolkata,East,At-Risk / Dormant,380,4,4223.27
+CUST-0180,36,Female,Jaipur,North,At-Risk / Dormant,522,1,3909.12
+CUST-0952,20,Male,Surat,West,Loyal Regulars,24,4,9394.99
+CUST-0644,46,Female,Delhi,North,Loyal Regulars,29,6,8615.72
+CUST-1213,58,Male,Delhi,North,At-Risk / Dormant,277,3,3989.05
+CUST-0745,54,Female,Hyderabad,South,Champions,23,13,70387.05
+CUST-0025,21,Male,Hyderabad,South,Loyal Regulars,13,7,17646.03
+CUST-1603,27,Male,Chennai,South,Occasional Shoppers,53,7,15529.61
+CUST-0627,59,Male,Surat,West,At-Risk / Dormant,331,3,7009.39
+CUST-2088,33,Male,Bengaluru,South,Champions,29,10,17842.39
+CUST-2144,21,Female,Bengaluru,South,Loyal Regulars,18,7,18708.67
+CUST-2335,66,Female,Jaipur,North,Loyal Regulars,72,4,9295.9
+CUST-1755,35,Male,Bengaluru,South,Loyal Regulars,61,2,4863.09
+CUST-1680,41,Male,Jaipur,North,Loyal Regulars,11,5,6945.4
+CUST-2167,33,Male,Surat,West,Occasional Shoppers,329,4,7628.5599999999995
+CUST-0786,41,Male,Jaipur,North,At-Risk / Dormant,518,1,1178.89
+CUST-2450,36,Male,Pune,West,Occasional Shoppers,32,5,50605.59
+CUST-1776,56,Female,Pune,West,Loyal Regulars,8,5,10796.19
+CUST-1998,37,Female,Kolkata,East,At-Risk / Dormant,111,2,4843.88
+CUST-0892,44,Male,Hyderabad,South,Occasional Shoppers,247,4,11492.51
+CUST-0799,44,Female,Surat,West,At-Risk / Dormant,419,3,8882.48
+CUST-1480,25,Male,Delhi,North,At-Risk / Dormant,421,2,5440.86
+CUST-1090,63,Female,Pune,West,Occasional Shoppers,84,5,9975.39
+CUST-0152,61,Female,Ahmedabad,West,Occasional Shoppers,263,5,8657.64
+CUST-0864,59,Male,Hyderabad,South,Champions,4,9,28905.01
+CUST-1848,25,Male,Jaipur,North,At-Risk / Dormant,439,2,5880.46
+CUST-2422,61,Female,Hyderabad,South,At-Risk / Dormant,516,1,2209.57
+CUST-2267,46,Male,Bengaluru,South,At-Risk / Dormant,515,1,1078.81
+CUST-0421,34,Male,Kolkata,East,At-Risk / Dormant,515,1,9634.42
+CUST-1398,18,Female,Bengaluru,South,Occasional Shoppers,208,3,12766.5
+CUST-0061,46,Male,Kolkata,East,Loyal Regulars,80,4,5262.12
+CUST-1249,63,Female,Surat,West,At-Risk / Dormant,514,1,3449.31
+CUST-1562,19,Male,Ahmedabad,West,Occasional Shoppers,121,4,7804.62
+CUST-0312,32,Male,Bengaluru,South,Champions,23,9,25285.579999999998
+CUST-0738,67,Female,Surat,West,At-Risk / Dormant,420,2,9712.650000000001
+CUST-2044,48,Female,Hyderabad,South,Champions,49,12,23680.3
+CUST-1637,66,Female,Pune,West,Occasional Shoppers,95,6,9028.619999999999
+CUST-2458,36,Female,Kolkata,East,At-Risk / Dormant,510,2,3945.82
+CUST-2340,64,Female,Mumbai,West,Occasional Shoppers,354,8,57223.56
+CUST-2469,19,Female,Mumbai,West,At-Risk / Dormant,512,1,6852.0
+CUST-1602,67,Male,Hyderabad,South,At-Risk / Dormant,511,1,571.21
+CUST-2457,26,Male,Chennai,South,Occasional Shoppers,43,7,17581.7
+CUST-1043,22,Male,Delhi,North,Loyal Regulars,97,3,6409.129999999999
+CUST-1935,47,Male,Pune,West,Occasional Shoppers,139,3,10458.9
+CUST-1474,30,Female,Ahmedabad,West,Champions,25,7,37625.16
+CUST-0668,31,Female,Chennai,South,Loyal Regulars,84,3,13382.7
+CUST-2094,54,Female,Pune,West,Champions,18,7,26562.56
+CUST-1012,46,Male,Hyderabad,South,Occasional Shoppers,53,9,31837.76
+CUST-2000,35,Male,Ahmedabad,West,At-Risk / Dormant,509,1,13347.91
+CUST-2372,65,Female,Chennai,South,Occasional Shoppers,256,6,37936.68
+CUST-2417,23,Male,Bengaluru,South,Loyal Regulars,61,3,2690.7700000000004
+CUST-0277,44,Male,Delhi,North,Occasional Shoppers,137,3,10835.74
+CUST-2303,29,Female,Jaipur,North,At-Risk / Dormant,312,2,7604.7
+CUST-0227,24,Male,Chennai,South,At-Risk / Dormant,509,1,2519.32
+CUST-2130,35,Female,Surat,West,At-Risk / Dormant,508,1,3939.0
+CUST-1314,40,Female,Chennai,South,Champions,2,8,17814.6
+CUST-2147,55,Male,Pune,West,Loyal Regulars,89,4,6875.780000000001
+CUST-2238,36,Female,Ahmedabad,West,At-Risk / Dormant,508,1,1292.22
+CUST-0166,44,Male,Chennai,South,Occasional Shoppers,91,5,21629.29
+CUST-1414,45,Female,Hyderabad,South,Loyal Regulars,26,4,28547.2
+CUST-0675,67,Male,Bengaluru,South,Loyal Regulars,2,4,6592.8
+CUST-0261,24,Male,Hyderabad,South,Champions,4,12,30787.760000000002
+CUST-1469,47,Female,Hyderabad,South,Champions,18,8,32498.28
+CUST-1270,34,Male,Mumbai,West,Loyal Regulars,55,4,11513.920000000002
+CUST-1899,21,Female,Hyderabad,South,At-Risk / Dormant,505,1,550.22
+CUST-1359,34,Male,Pune,West,At-Risk / Dormant,373,2,6814.4
+CUST-2397,60,Female,Kolkata,East,Occasional Shoppers,200,5,6137.39
+CUST-1065,57,Male,Hyderabad,South,Occasional Shoppers,164,4,7359.860000000001
+CUST-0134,46,Male,Jaipur,North,Occasional Shoppers,103,4,8437.2
+CUST-1301,64,Female,Hyderabad,South,At-Risk / Dormant,504,1,442.06
+CUST-0479,32,Male,Bengaluru,South,Loyal Regulars,78,2,5533.72
+CUST-2402,50,Female,Jaipur,North,Occasional Shoppers,249,5,16276.51
+CUST-1401,43,Female,Chennai,South,At-Risk / Dormant,504,1,8054.54
+CUST-1704,24,Male,Pune,West,Loyal Regulars,13,3,3693.35
+CUST-0114,47,Male,Delhi,North,Occasional Shoppers,165,5,23627.989999999998
+CUST-2142,19,Female,Chennai,South,At-Risk / Dormant,451,2,5068.04
+CUST-0528,55,Male,Pune,West,At-Risk / Dormant,503,1,422.78
+CUST-0027,41,Male,Delhi,North,At-Risk / Dormant,503,1,1165.18
+CUST-1078,60,Female,Pune,West,Loyal Regulars,47,2,3503.6600000000003
+CUST-0678,32,Female,Mumbai,West,At-Risk / Dormant,502,1,507.73
+CUST-0565,53,Female,Chennai,South,Occasional Shoppers,258,10,70020.47
+CUST-1114,21,Male,Ahmedabad,West,Occasional Shoppers,476,2,23735.61
+CUST-2454,25,Male,Delhi,North,At-Risk / Dormant,313,2,9898.6
+CUST-1168,27,Female,Surat,West,At-Risk / Dormant,163,2,3693.63
+CUST-0228,20,Female,Jaipur,North,Occasional Shoppers,107,4,9717.08
+CUST-0450,43,Male,Ahmedabad,West,At-Risk / Dormant,447,3,7525.780000000001
+CUST-0869,39,Female,Delhi,North,At-Risk / Dormant,143,2,5472.5
+CUST-2026,40,Male,Delhi,North,Occasional Shoppers,160,4,15094.27
+CUST-2005,18,Female,Hyderabad,South,Champions,4,8,68340.27
+CUST-1873,29,Female,Bengaluru,South,At-Risk / Dormant,399,3,7872.2699999999995
+CUST-1785,24,Male,Hyderabad,South,At-Risk / Dormant,496,1,3784.4
+CUST-0125,64,Male,Chennai,South,Champions,39,9,28561.98
+CUST-2164,36,Female,Kolkata,East,At-Risk / Dormant,496,1,1154.46
+CUST-2187,65,Female,Surat,West,At-Risk / Dormant,457,2,8430.23
+CUST-2330,42,Male,Pune,West,Occasional Shoppers,158,4,15120.689999999999
+CUST-1235,34,Female,Bengaluru,South,At-Risk / Dormant,492,1,3560.52
+CUST-0249,38,Female,Hyderabad,South,At-Risk / Dormant,162,2,3796.2799999999997
+CUST-0982,30,Male,Hyderabad,South,At-Risk / Dormant,491,1,1339.62
+CUST-0354,22,Female,Delhi,North,Loyal Regulars,7,3,5537.41
+CUST-1254,31,Male,Hyderabad,South,At-Risk / Dormant,352,3,1745.32
+CUST-1762,28,Male,Delhi,North,At-Risk / Dormant,353,3,5555.15
+CUST-2155,24,Female,Hyderabad,South,Occasional Shoppers,73,5,17825.97
+CUST-1652,44,Male,Mumbai,West,Champions,7,9,55513.240000000005
+CUST-1851,48,Female,Mumbai,West,Champions,22,8,68299.44
+CUST-0015,23,Female,Hyderabad,South,At-Risk / Dormant,488,1,5852.79
+CUST-1706,58,Male,Chennai,South,Occasional Shoppers,57,6,13673.77
+CUST-0304,21,Male,Chennai,South,Champions,5,19,41194.479999999996
+CUST-1329,52,Male,Bengaluru,South,Occasional Shoppers,54,4,32417.58
+CUST-1892,58,Male,Ahmedabad,West,Occasional Shoppers,57,6,12469.630000000001
+CUST-1611,18,Female,Hyderabad,South,At-Risk / Dormant,487,1,2196.33
+CUST-2024,67,Male,Jaipur,North,Occasional Shoppers,112,4,7419.17
+CUST-0946,53,Female,Pune,West,At-Risk / Dormant,221,2,2536.76
+CUST-2173,28,Female,Kolkata,East,Occasional Shoppers,162,4,7439.41
+CUST-1560,47,Male,Chennai,South,At-Risk / Dormant,486,1,2141.22
+CUST-1739,55,Male,Mumbai,West,At-Risk / Dormant,189,2,10224.779999999999
+CUST-1975,60,Female,Jaipur,North,At-Risk / Dormant,486,1,13873.1
+CUST-2320,64,Male,Hyderabad,South,Occasional Shoppers,78,5,10033.79
+CUST-1926,61,Female,Pune,West,Champions,25,10,18673.54
+CUST-1923,56,Male,Chennai,South,Occasional Shoppers,134,4,17038.82
+CUST-0975,32,Male,Pune,West,Occasional Shoppers,233,4,45858.590000000004
+CUST-0003,55,Male,Bengaluru,South,At-Risk / Dormant,289,2,9257.95
+CUST-0750,37,Female,Pune,West,At-Risk / Dormant,484,1,8876.33
+CUST-0352,37,Female,Mumbai,West,Loyal Regulars,41,3,12659.55
+CUST-0226,48,Male,Surat,West,Occasional Shoppers,97,4,12161.13
+CUST-1674,35,Female,Hyderabad,South,Occasional Shoppers,200,6,16518.23
+CUST-1737,65,Female,Jaipur,North,At-Risk / Dormant,482,1,1576.93
+CUST-0573,30,Male,Ahmedabad,West,Champions,5,7,39669.880000000005
+CUST-2294,30,Male,Hyderabad,South,Occasional Shoppers,133,4,6158.38
+CUST-1871,45,Female,Mumbai,West,Loyal Regulars,44,4,7525.44
+CUST-2066,34,Male,Jaipur,North,At-Risk / Dormant,480,1,5669.86
+CUST-0495,56,Male,Ahmedabad,West,At-Risk / Dormant,409,2,15810.619999999999
+CUST-1366,56,Female,Mumbai,West,At-Risk / Dormant,297,2,2755.84
+CUST-1881,65,Male,Surat,West,Occasional Shoppers,53,8,14070.82
+CUST-0845,44,Female,Mumbai,West,Occasional Shoppers,107,4,15433.52
+CUST-0968,30,Female,Surat,West,Occasional Shoppers,68,5,11214.17
+CUST-2136,56,Female,Bengaluru,South,Loyal Regulars,22,3,11380.380000000001
+CUST-1824,31,Female,Chennai,South,At-Risk / Dormant,164,2,11200.42
+CUST-0376,43,Female,Mumbai,West,At-Risk / Dormant,177,3,7097.31
+CUST-2323,63,Male,Surat,West,At-Risk / Dormant,405,2,3644.38
+CUST-1072,60,Female,Ahmedabad,West,At-Risk / Dormant,478,1,2421.07
+CUST-1716,67,Female,Chennai,South,Occasional Shoppers,188,7,37631.75
+CUST-1288,19,Female,Ahmedabad,West,Champions,6,8,42293.87
+CUST-0842,33,Male,Bengaluru,South,At-Risk / Dormant,242,3,3452.48
+CUST-1963,47,Female,Pune,West,Occasional Shoppers,33,7,26939.26
+CUST-1352,20,Female,Surat,West,Occasional Shoppers,56,7,44539.32
+CUST-2479,64,Male,Mumbai,West,Occasional Shoppers,315,3,19718.739999999998
+CUST-0151,62,Male,Chennai,South,At-Risk / Dormant,477,1,840.35
+CUST-0013,66,Female,Hyderabad,South,Occasional Shoppers,250,5,18218.84
+CUST-1032,21,Female,Pune,West,Occasional Shoppers,290,3,17350.9
+CUST-1198,38,Female,Kolkata,East,Occasional Shoppers,157,5,4050.87
+CUST-0184,58,Male,Bengaluru,South,Champions,28,9,36428.35
+CUST-0656,60,Female,Jaipur,North,At-Risk / Dormant,474,1,8283.69
+CUST-1728,48,Female,Jaipur,North,At-Risk / Dormant,346,2,5475.45
+CUST-0836,29,Female,Hyderabad,South,At-Risk / Dormant,474,1,782.12
+CUST-0404,48,Male,Kolkata,East,Loyal Regulars,19,3,5591.77
+CUST-2129,56,Female,Mumbai,West,At-Risk / Dormant,473,1,15333.87
+CUST-1733,48,Male,Bengaluru,South,At-Risk / Dormant,343,2,7242.0599999999995
+CUST-1517,31,Female,Delhi,North,Loyal Regulars,13,4,11592.54
+CUST-2229,23,Male,Ahmedabad,West,At-Risk / Dormant,472,1,698.25
+CUST-0074,37,Male,Pune,West,Champions,2,5,29812.739999999998
+CUST-2018,20,Female,Hyderabad,South,Loyal Regulars,60,3,7021.65
+CUST-0817,49,Male,Mumbai,West,Loyal Regulars,64,4,8478.439999999999
+CUST-0582,59,Female,Chennai,South,At-Risk / Dormant,470,1,3806.37
+CUST-1634,43,Female,Chennai,South,At-Risk / Dormant,277,2,2597.79
+CUST-0111,66,Male,Ahmedabad,West,Occasional Shoppers,231,4,10419.11
+CUST-0310,27,Female,Pune,West,At-Risk / Dormant,270,2,4535.82
+CUST-1239,51,Male,Ahmedabad,West,Occasional Shoppers,109,5,17691.61
+CUST-1126,55,Male,Chennai,South,Loyal Regulars,35,7,8306.29
+CUST-0068,49,Female,Surat,West,Loyal Regulars,12,2,1970.4499999999998
+CUST-2095,48,Female,Pune,West,At-Risk / Dormant,466,1,2320.34
+CUST-2456,27,Female,Delhi,North,Champions,6,9,51354.57
+CUST-0704,25,Male,Pune,West,Occasional Shoppers,230,3,11139.66
+CUST-1501,33,Male,Jaipur,North,Occasional Shoppers,379,3,26483.9
+CUST-0488,57,Male,Jaipur,North,At-Risk / Dormant,367,2,1400.93
+CUST-0028,65,Male,Chennai,South,Loyal Regulars,10,6,8503.41
+CUST-2387,52,Female,Kolkata,East,Loyal Regulars,38,4,7447.139999999999
+CUST-1456,65,Male,Mumbai,West,Occasional Shoppers,80,4,12941.99
+CUST-0828,28,Male,Chennai,South,Loyal Regulars,6,3,4744.1
+CUST-1505,58,Male,Jaipur,North,Occasional Shoppers,339,3,11308.630000000001
+CUST-1817,66,Male,Ahmedabad,West,Champions,4,8,22678.02
+CUST-2046,55,Female,Kolkata,East,Occasional Shoppers,135,7,26967.09
+CUST-1015,31,Male,Jaipur,North,Champions,2,10,16144.56
+CUST-0771,26,Male,Bengaluru,South,At-Risk / Dormant,460,1,629.96
+CUST-1351,54,Female,Mumbai,West,At-Risk / Dormant,459,1,1034.22
+CUST-1937,50,Male,Surat,West,Loyal Regulars,20,3,18737.920000000002
+CUST-0173,60,Female,Hyderabad,South,Occasional Shoppers,102,8,37699.39
+CUST-1037,19,Female,Kolkata,East,Loyal Regulars,23,7,14920.92
+CUST-0602,24,Female,Hyderabad,South,At-Risk / Dormant,132,3,5222.7
+CUST-0751,34,Male,Kolkata,East,At-Risk / Dormant,161,2,5885.06
+CUST-0236,24,Female,Hyderabad,South,Loyal Regulars,62,2,4314.61
+CUST-0165,28,Female,Delhi,North,Occasional Shoppers,176,3,14925.449999999999
+CUST-2089,48,Male,Surat,West,Champions,34,10,19519.239999999998
+CUST-1868,25,Male,Hyderabad,South,Occasional Shoppers,151,4,10123.14
+CUST-1906,62,Male,Ahmedabad,West,At-Risk / Dormant,411,2,3009.59
+CUST-1209,42,Female,Ahmedabad,West,At-Risk / Dormant,457,1,1020.35
+CUST-1137,45,Male,Hyderabad,South,Occasional Shoppers,91,4,13274.710000000001
+CUST-1392,64,Male,Jaipur,North,Loyal Regulars,44,5,6966.99
+CUST-1771,57,Male,Surat,West,At-Risk / Dormant,450,2,1264.31
+CUST-1500,44,Female,Chennai,South,Loyal Regulars,11,3,6125.58
+CUST-1734,31,Male,Chennai,South,Champions,17,11,25587.18
+CUST-0642,38,Female,Kolkata,East,Occasional Shoppers,132,4,10671.47
+CUST-1685,20,Male,Surat,West,At-Risk / Dormant,314,2,1727.9299999999998
+CUST-1296,31,Male,Jaipur,North,Champions,22,13,51845.03
+CUST-2314,45,Male,Mumbai,West,Loyal Regulars,8,3,13497.16
+CUST-2497,55,Female,Chennai,South,At-Risk / Dormant,367,2,3714.61
+CUST-0865,26,Female,Chennai,South,At-Risk / Dormant,455,1,10391.76
+CUST-2389,34,Female,Kolkata,East,Loyal Regulars,75,2,6008.24
+CUST-1969,62,Male,Chennai,South,Loyal Regulars,9,4,7902.67
+CUST-0531,54,Male,Jaipur,North,Champions,23,10,14950.01
+CUST-1880,64,Female,Pune,West,At-Risk / Dormant,455,1,4121.58
+CUST-0664,33,Male,Ahmedabad,West,At-Risk / Dormant,129,4,4428.17
+CUST-2337,24,Female,Delhi,North,At-Risk / Dormant,264,2,4874.81
+CUST-0014,55,Female,Hyderabad,South,Loyal Regulars,16,4,17690.739999999998
+CUST-0459,43,Female,Chennai,South,At-Risk / Dormant,200,2,5950.48
+CUST-0949,48,Female,Kolkata,East,At-Risk / Dormant,280,4,3801.7
+CUST-1481,40,Female,Pune,West,At-Risk / Dormant,118,2,5713.23
+CUST-2360,55,Female,Ahmedabad,West,At-Risk / Dormant,452,1,2186.31
+CUST-0097,43,Female,Ahmedabad,West,Loyal Regulars,87,3,6413.790000000001
+CUST-1013,24,Male,Ahmedabad,West,At-Risk / Dormant,451,1,1757.24
+CUST-1978,36,Female,Surat,West,At-Risk / Dormant,200,2,3990.5499999999997
+CUST-0017,52,Female,Jaipur,North,Loyal Regulars,15,8,13526.94
+CUST-2222,59,Male,Pune,West,At-Risk / Dormant,254,3,7725.53
+CUST-0611,44,Female,Chennai,South,At-Risk / Dormant,450,1,3332.68
+CUST-1007,59,Female,Chennai,South,At-Risk / Dormant,386,3,7102.4800000000005
+CUST-1027,24,Female,Mumbai,West,Loyal Regulars,43,3,13048.44
+CUST-1146,44,Male,Delhi,North,Loyal Regulars,24,4,14929.619999999999
+CUST-0987,35,Male,Bengaluru,South,At-Risk / Dormant,357,2,2968.05
+CUST-0498,35,Female,Surat,West,Loyal Regulars,47,6,8740.39
+CUST-0507,47,Male,Jaipur,North,At-Risk / Dormant,325,2,1280.48
+CUST-2121,48,Female,Hyderabad,South,At-Risk / Dormant,285,3,3579.74
+CUST-0087,36,Female,Mumbai,West,Occasional Shoppers,121,4,14768.25
+CUST-0631,35,Female,Hyderabad,South,At-Risk / Dormant,447,1,2359.5
+CUST-0633,56,Female,Delhi,North,Loyal Regulars,6,4,10928.810000000001
+CUST-1988,30,Female,Ahmedabad,West,At-Risk / Dormant,349,2,3976.7700000000004
+CUST-2127,18,Male,Surat,West,Occasional Shoppers,113,4,7569.88
+CUST-1262,43,Female,Kolkata,East,Champions,54,14,26280.579999999998
+CUST-0938,50,Female,Pune,West,Loyal Regulars,58,5,8114.53
+CUST-0347,61,Female,Kolkata,East,Occasional Shoppers,264,4,16575.670000000002
+CUST-0491,40,Male,Kolkata,East,At-Risk / Dormant,446,1,417.66
+CUST-2448,43,Male,Bengaluru,South,Loyal Regulars,29,8,19194.49
+CUST-1334,50,Female,Chennai,South,Loyal Regulars,38,2,7222.8099999999995
+CUST-2073,42,Female,Delhi,North,Loyal Regulars,2,4,12942.38
+CUST-1306,60,Female,Bengaluru,South,Loyal Regulars,2,6,5649.12
+CUST-1775,19,Female,Hyderabad,South,Occasional Shoppers,128,6,16052.98
+CUST-2101,67,Male,Kolkata,East,Occasional Shoppers,161,4,5856.9
+CUST-0203,29,Female,Delhi,North,At-Risk / Dormant,445,1,3409.65
+CUST-2248,30,Male,Pune,West,At-Risk / Dormant,326,2,1162.9
+CUST-0709,39,Female,Delhi,North,Loyal Regulars,19,3,5452.889999999999
+CUST-0262,39,Male,Pune,West,Loyal Regulars,64,3,4850.96
+CUST-0575,47,Male,Mumbai,West,At-Risk / Dormant,80,3,3082.39
+CUST-1457,44,Male,Kolkata,East,At-Risk / Dormant,444,1,721.15
+CUST-0773,50,Male,Mumbai,West,Occasional Shoppers,80,7,13173.41
+CUST-2099,65,Female,Hyderabad,South,Occasional Shoppers,85,5,7626.219999999999
+CUST-2219,38,Female,Ahmedabad,West,At-Risk / Dormant,367,2,1994.4
+CUST-1862,57,Male,Ahmedabad,West,Occasional Shoppers,337,4,28137.45
+CUST-1901,36,Male,Jaipur,North,At-Risk / Dormant,333,2,4411.46
+CUST-0198,38,Female,Pune,West,At-Risk / Dormant,431,2,4943.709999999999
+CUST-1393,39,Female,Kolkata,East,At-Risk / Dormant,189,2,3509.44
+CUST-1655,29,Male,Pune,West,Champions,4,8,26806.309999999998
+CUST-0775,30,Male,Chennai,South,At-Risk / Dormant,442,1,1727.22
+CUST-0616,42,Male,Bengaluru,South,Loyal Regulars,11,3,3983.3599999999997
+CUST-0511,36,Female,Kolkata,East,At-Risk / Dormant,258,2,2515.4300000000003
+CUST-0618,50,Male,Ahmedabad,West,Occasional Shoppers,44,5,25588.03
+CUST-1823,41,Male,Surat,West,Loyal Regulars,19,3,4658.16
+CUST-0172,60,Female,Mumbai,West,Occasional Shoppers,82,7,40597.15
+CUST-0251,30,Female,Pune,West,At-Risk / Dormant,196,3,5745.99
+CUST-0140,60,Female,Delhi,North,Loyal Regulars,9,4,8720.880000000001
+CUST-0608,36,Male,Jaipur,North,At-Risk / Dormant,439,1,8814.74
+CUST-1452,28,Male,Mumbai,West,Loyal Regulars,4,6,14681.41
+CUST-2048,60,Female,Jaipur,North,Occasional Shoppers,285,5,29283.8
+CUST-2076,56,Female,Delhi,North,At-Risk / Dormant,110,2,6694.69
+CUST-0732,28,Female,Delhi,North,Occasional Shoppers,195,5,16693.45
+CUST-1934,23,Female,Kolkata,East,Occasional Shoppers,80,5,17785.03
+CUST-0913,29,Female,Surat,West,At-Risk / Dormant,438,1,1602.21
+CUST-1876,47,Female,Pune,West,Loyal Regulars,40,2,5713.89
+CUST-0855,66,Female,Ahmedabad,West,Occasional Shoppers,392,4,9983.480000000001
+CUST-2050,61,Female,Bengaluru,South,At-Risk / Dormant,437,1,3436.95
+CUST-1842,38,Female,Mumbai,West,Loyal Regulars,81,3,9039.35
+CUST-1679,41,Male,Kolkata,East,At-Risk / Dormant,400,2,4660.33
+CUST-1228,44,Female,Kolkata,East,At-Risk / Dormant,436,1,1483.69
+CUST-2366,47,Female,Mumbai,West,Occasional Shoppers,125,4,9961.44
+CUST-1875,33,Male,Delhi,North,Occasional Shoppers,124,6,14369.92
+CUST-2192,21,Female,Delhi,North,At-Risk / Dormant,434,2,2001.24
+CUST-2288,18,Male,Chennai,South,At-Risk / Dormant,435,1,2594.33
+CUST-1260,46,Female,Chennai,South,At-Risk / Dormant,421,2,2244.75
+CUST-0584,30,Male,Mumbai,West,At-Risk / Dormant,374,3,7802.4400000000005
+CUST-0767,54,Female,Bengaluru,South,At-Risk / Dormant,102,3,3309.83
+CUST-0944,29,Female,Delhi,North,Loyal Regulars,5,3,9348.42
+CUST-2433,62,Male,Pune,West,Loyal Regulars,33,6,30069.719999999998
+CUST-1960,50,Male,Pune,West,Loyal Regulars,75,2,10392.45
+CUST-1281,20,Female,Hyderabad,South,At-Risk / Dormant,433,1,602.7
+CUST-1424,38,Male,Bengaluru,South,At-Risk / Dormant,160,3,3514.24
+CUST-0954,35,Female,Delhi,North,At-Risk / Dormant,307,2,5408.34
+CUST-1812,60,Male,Bengaluru,South,Occasional Shoppers,114,4,8675.82
+CUST-0246,38,Male,Mumbai,West,At-Risk / Dormant,306,2,13337.060000000001
+CUST-1152,21,Female,Jaipur,North,At-Risk / Dormant,432,1,3844.84
+CUST-0359,54,Male,Mumbai,West,Loyal Regulars,30,2,8251.26
+CUST-2464,29,Female,Jaipur,North,Occasional Shoppers,294,3,24502.82
+CUST-0470,49,Female,Kolkata,East,At-Risk / Dormant,235,3,6770.75
+CUST-0366,19,Female,Jaipur,North,Occasional Shoppers,325,5,22456.440000000002
+CUST-1759,48,Male,Jaipur,North,At-Risk / Dormant,431,1,6342.02
+CUST-1813,35,Female,Bengaluru,South,At-Risk / Dormant,430,1,2303.57
+CUST-1203,30,Male,Kolkata,East,At-Risk / Dormant,430,1,2869.67
+CUST-0534,23,Female,Ahmedabad,West,Loyal Regulars,11,3,1863.9
+CUST-1883,35,Female,Pune,West,At-Risk / Dormant,249,2,4767.64
+CUST-0993,36,Male,Pune,West,Champions,16,6,37710.4
+CUST-0423,24,Female,Hyderabad,South,At-Risk / Dormant,109,2,2656.36
+CUST-0371,32,Male,Surat,West,Loyal Regulars,21,4,4182.5599999999995
+CUST-0367,33,Female,Delhi,North,At-Risk / Dormant,429,1,1347.77
+CUST-0484,59,Male,Hyderabad,South,At-Risk / Dormant,338,2,3127.8599999999997
+CUST-1619,28,Female,Pune,West,At-Risk / Dormant,267,3,7022.22
+CUST-0870,23,Female,Mumbai,West,At-Risk / Dormant,193,2,1760.87
+CUST-0921,43,Male,Chennai,South,Occasional Shoppers,156,4,25233.23
+CUST-2452,20,Male,Chennai,South,At-Risk / Dormant,427,1,2259.96
+CUST-2434,59,Female,Surat,West,At-Risk / Dormant,412,2,4429.74
+CUST-1042,47,Male,Chennai,South,At-Risk / Dormant,427,1,1400.43
+CUST-1672,31,Male,Jaipur,North,Occasional Shoppers,110,3,10094.9
+CUST-1887,31,Female,Bengaluru,South,Champions,36,7,38962.1
+CUST-0657,56,Female,Hyderabad,South,Occasional Shoppers,116,3,17927.730000000003
+CUST-1183,28,Female,Bengaluru,South,At-Risk / Dormant,349,2,5673.96
+CUST-0217,39,Female,Mumbai,West,At-Risk / Dormant,424,1,1991.01
+CUST-0801,49,Male,Mumbai,West,At-Risk / Dormant,424,1,2318.01
+CUST-0238,27,Male,Delhi,North,At-Risk / Dormant,117,2,5521.71
+CUST-0546,62,Male,Mumbai,West,At-Risk / Dormant,156,2,3496.36
+CUST-2310,58,Male,Jaipur,North,At-Risk / Dormant,424,1,2432.74
+CUST-1055,38,Female,Mumbai,West,At-Risk / Dormant,424,1,1127.32
+CUST-1528,40,Male,Pune,West,Loyal Regulars,51,4,4375.55
+CUST-0195,64,Male,Kolkata,East,Occasional Shoppers,321,3,16733.53
+CUST-0700,31,Male,Mumbai,West,At-Risk / Dormant,162,3,4665.8
+CUST-0956,61,Male,Bengaluru,South,Loyal Regulars,39,4,24899.260000000002
+CUST-1426,46,Male,Chennai,South,At-Risk / Dormant,389,2,3259.9300000000003
+CUST-2033,53,Male,Mumbai,West,At-Risk / Dormant,123,2,5211.51
+CUST-1178,56,Male,Pune,West,At-Risk / Dormant,312,3,4956.52
+CUST-2224,20,Male,Delhi,North,Occasional Shoppers,45,7,18545.82
+CUST-2184,21,Male,Bengaluru,South,At-Risk / Dormant,397,2,5504.8
+CUST-1895,43,Female,Pune,West,Occasional Shoppers,82,7,13575.539999999999
+CUST-1175,50,Male,Mumbai,West,Occasional Shoppers,54,5,17808.54
+CUST-1724,44,Female,Hyderabad,South,Champions,31,9,36113.270000000004
+CUST-2327,27,Female,Surat,West,Champions,11,9,90575.74
+CUST-1700,29,Female,Kolkata,East,At-Risk / Dormant,391,3,6116.26
+CUST-0086,45,Female,Hyderabad,South,At-Risk / Dormant,418,1,9116.97
+CUST-1122,29,Female,Mumbai,West,Occasional Shoppers,162,3,11006.130000000001
+CUST-0871,67,Male,Delhi,North,Loyal Regulars,100,3,7789.79
+CUST-1635,67,Female,Delhi,North,At-Risk / Dormant,332,2,4527.21
+CUST-0492,49,Male,Chennai,South,At-Risk / Dormant,311,2,7471.030000000001
+CUST-1165,43,Female,Jaipur,North,Occasional Shoppers,202,5,46226.03
+CUST-0776,64,Male,Kolkata,East,Loyal Regulars,56,3,5235.45
+CUST-1038,24,Male,Mumbai,West,At-Risk / Dormant,318,2,3213.5
+CUST-1538,48,Male,Pune,West,At-Risk / Dormant,416,1,4785.44
+CUST-0058,61,Female,Pune,West,At-Risk / Dormant,205,3,4005.6099999999997
+CUST-1570,23,Female,Kolkata,East,At-Risk / Dormant,415,1,26119.43
+CUST-1504,40,Female,Surat,West,Occasional Shoppers,349,2,16286.55
+CUST-0317,51,Female,Hyderabad,South,At-Risk / Dormant,144,2,2827.4300000000003
+CUST-1977,64,Male,Kolkata,East,Loyal Regulars,30,5,15329.29
+CUST-2326,38,Female,Chennai,South,At-Risk / Dormant,413,1,698.26
+CUST-1263,46,Female,Delhi,North,Loyal Regulars,5,4,8493.16
+CUST-0502,51,Male,Bengaluru,South,At-Risk / Dormant,413,1,2422.35
+CUST-1701,51,Female,Ahmedabad,West,At-Risk / Dormant,156,2,7359.389999999999
+CUST-0945,63,Male,Pune,West,Loyal Regulars,33,6,16606.85
+CUST-1019,51,Male,Mumbai,West,At-Risk / Dormant,181,2,2875.7799999999997
+CUST-1362,50,Female,Mumbai,West,Loyal Regulars,26,2,18145.48
+CUST-1850,35,Male,Pune,West,At-Risk / Dormant,411,1,15680.26
+CUST-1218,30,Male,Hyderabad,South,At-Risk / Dormant,368,2,1621.3500000000001
+CUST-2331,35,Male,Mumbai,West,Loyal Regulars,51,4,10440.460000000001
+CUST-2258,24,Male,Bengaluru,South,Champions,15,10,35615.48
+CUST-1950,62,Female,Surat,West,At-Risk / Dormant,410,1,8250.91
+CUST-0104,46,Male,Mumbai,West,Loyal Regulars,21,2,3867.75
+CUST-2162,47,Male,Ahmedabad,West,At-Risk / Dormant,311,2,12225.4
+CUST-0283,56,Male,Bengaluru,South,Occasional Shoppers,85,4,22401.32
+CUST-0547,54,Female,Delhi,North,Loyal Regulars,47,2,3303.06
+CUST-1223,55,Male,Kolkata,East,Champions,21,9,37172.369999999995
+CUST-1855,42,Male,Pune,West,At-Risk / Dormant,409,1,3923.0
+CUST-0580,40,Female,Pune,West,At-Risk / Dormant,408,1,1128.39
+CUST-0958,19,Male,Bengaluru,South,At-Risk / Dormant,408,1,563.02
+CUST-0476,41,Male,Hyderabad,South,Occasional Shoppers,64,5,13820.25
+CUST-1403,43,Male,Ahmedabad,West,At-Risk / Dormant,252,2,4633.17
+CUST-2409,57,Male,Delhi,North,Loyal Regulars,12,4,12869.15
+CUST-1429,51,Female,Ahmedabad,West,At-Risk / Dormant,268,2,5062.05
+CUST-2300,45,Male,Chennai,South,Loyal Regulars,27,3,5045.75
+CUST-0177,66,Female,Hyderabad,South,Champions,3,8,15827.189999999999
+CUST-1509,27,Female,Chennai,South,Occasional Shoppers,71,4,15702.24
+CUST-1996,49,Female,Mumbai,West,Occasional Shoppers,83,5,9700.59
+CUST-0321,45,Female,Surat,West,At-Risk / Dormant,406,1,3239.91
+CUST-0519,47,Female,Delhi,North,Loyal Regulars,77,4,5983.66
+CUST-1282,29,Male,Hyderabad,South,At-Risk / Dormant,382,2,4152.389999999999
+CUST-1995,33,Female,Hyderabad,South,Loyal Regulars,1,5,9839.68
+CUST-1330,25,Male,Surat,West,At-Risk / Dormant,405,1,357.02
+CUST-2151,37,Male,Surat,West,At-Risk / Dormant,175,2,7454.19
+CUST-0632,41,Male,Surat,West,Loyal Regulars,36,6,8396.37
+CUST-0207,53,Male,Hyderabad,South,At-Risk / Dormant,291,3,4491.5
+CUST-1289,66,Female,Pune,West,At-Risk / Dormant,404,1,797.04
+CUST-0489,63,Female,Hyderabad,South,At-Risk / Dormant,382,2,3504.46
+CUST-2110,39,Male,Ahmedabad,West,At-Risk / Dormant,166,2,4903.76
+CUST-1696,42,Female,Bengaluru,South,Loyal Regulars,26,5,8775.57
+CUST-1399,33,Female,Mumbai,West,Loyal Regulars,21,5,33210.39
+CUST-2055,53,Female,Hyderabad,South,Occasional Shoppers,186,4,15573.18
+CUST-1087,40,Female,Chennai,South,At-Risk / Dormant,401,1,2700.3
+CUST-1595,65,Female,Hyderabad,South,At-Risk / Dormant,400,1,7489.3
+CUST-1232,60,Male,Hyderabad,South,At-Risk / Dormant,400,1,1095.11
+CUST-1041,54,Male,Hyderabad,South,Occasional Shoppers,186,5,8016.93
+CUST-1930,64,Female,Kolkata,East,At-Risk / Dormant,400,1,2387.97
+CUST-1980,44,Male,Hyderabad,South,Loyal Regulars,40,5,10345.03
+CUST-0649,67,Male,Kolkata,East,Occasional Shoppers,52,7,26243.55
+CUST-2384,26,Female,Surat,West,At-Risk / Dormant,127,2,1379.3
+CUST-2086,48,Male,Bengaluru,South,At-Risk / Dormant,232,2,9387.189999999999
+CUST-1970,55,Female,Pune,West,Loyal Regulars,7,6,19039.14
+CUST-1861,18,Female,Hyderabad,South,At-Risk / Dormant,227,2,2837.57
+CUST-1924,40,Female,Delhi,North,At-Risk / Dormant,102,2,6780.43
+CUST-1859,51,Female,Jaipur,North,At-Risk / Dormant,363,2,4929.1900000000005
+CUST-0287,32,Male,Pune,West,At-Risk / Dormant,397,1,2788.89
+CUST-2295,37,Female,Hyderabad,South,Loyal Regulars,33,6,31145.559999999998
+CUST-1487,33,Female,Pune,West,At-Risk / Dormant,241,2,3626.6800000000003
+CUST-2472,37,Female,Mumbai,West,Loyal Regulars,21,4,11328.85
+CUST-1545,38,Female,Ahmedabad,West,Loyal Regulars,27,5,16559.32
+CUST-0788,28,Female,Bengaluru,South,Loyal Regulars,70,4,3836.49
+CUST-1719,44,Male,Delhi,North,At-Risk / Dormant,393,1,2336.31
+CUST-2202,20,Female,Mumbai,West,Occasional Shoppers,105,7,14458.869999999999
+CUST-0149,64,Male,Chennai,South,At-Risk / Dormant,393,1,5400.24
+CUST-1904,64,Female,Ahmedabad,West,At-Risk / Dormant,256,2,2768.95
+CUST-2447,36,Male,Hyderabad,South,At-Risk / Dormant,392,1,8941.98
+CUST-1879,26,Male,Hyderabad,South,At-Risk / Dormant,392,1,1987.92
+CUST-2082,66,Male,Mumbai,West,Loyal Regulars,28,5,17076.09
+CUST-1833,61,Female,Jaipur,North,At-Risk / Dormant,178,3,3316.27
+CUST-1465,27,Female,Chennai,South,At-Risk / Dormant,391,1,10589.36
+CUST-0902,63,Male,Mumbai,West,Loyal Regulars,50,2,7437.04
+CUST-1394,28,Male,Hyderabad,South,Occasional Shoppers,139,3,8631.83
+CUST-1430,54,Male,Hyderabad,South,At-Risk / Dormant,189,2,1813.41
+CUST-1750,36,Male,Hyderabad,South,At-Risk / Dormant,390,1,5419.74
+CUST-2442,40,Female,Mumbai,West,Loyal Regulars,1,3,4687.1
+CUST-0641,42,Female,Bengaluru,South,At-Risk / Dormant,370,2,5545.200000000001
+CUST-0723,56,Male,Chennai,South,Loyal Regulars,32,5,13195.74
+CUST-0868,32,Male,Chennai,South,Occasional Shoppers,66,9,23944.44
+CUST-0525,36,Female,Surat,West,At-Risk / Dormant,388,1,3324.02
+CUST-2235,59,Male,Jaipur,North,Loyal Regulars,69,3,6901.57
+CUST-1539,33,Female,Hyderabad,South,At-Risk / Dormant,387,1,4695.76
+CUST-1888,20,Female,Delhi,North,Loyal Regulars,32,2,1521.3000000000002
+CUST-2483,27,Female,Pune,West,At-Risk / Dormant,326,2,6122.1
+CUST-0422,56,Female,Bengaluru,South,Loyal Regulars,50,2,5220.9
+CUST-0759,46,Male,Pune,West,At-Risk / Dormant,385,1,1018.94
+CUST-0063,51,Male,Surat,West,Occasional Shoppers,102,6,12555.16
+CUST-0561,30,Male,Jaipur,North,Occasional Shoppers,209,3,13073.07
+CUST-1317,40,Female,Hyderabad,South,At-Risk / Dormant,382,1,2406.48
+CUST-0399,57,Male,Ahmedabad,West,Occasional Shoppers,105,6,13059.75
+CUST-1941,34,Female,Pune,West,Occasional Shoppers,91,6,27519.32
+CUST-1531,45,Female,Mumbai,West,Loyal Regulars,36,2,5135.51
+CUST-2169,54,Male,Kolkata,East,At-Risk / Dormant,382,1,797.93
+CUST-0424,45,Male,Jaipur,North,At-Risk / Dormant,216,3,6304.7699999999995
+CUST-2056,28,Male,Surat,West,Loyal Regulars,73,3,8633.59
+CUST-0247,29,Female,Hyderabad,South,At-Risk / Dormant,380,1,8362.36
+CUST-1224,67,Female,Bengaluru,South,Loyal Regulars,39,8,10664.35
+CUST-1809,58,Male,Mumbai,West,At-Risk / Dormant,352,2,4148.65
+CUST-2414,48,Male,Bengaluru,South,Champions,1,6,20166.94
+CUST-1550,40,Male,Mumbai,West,At-Risk / Dormant,379,1,7350.72
+CUST-0800,58,Female,Delhi,North,Loyal Regulars,31,4,11022.430000000002
+CUST-1315,37,Female,Kolkata,East,At-Risk / Dormant,378,1,2387.42
+CUST-0766,50,Female,Hyderabad,South,At-Risk / Dormant,377,1,580.28
+CUST-1238,44,Male,Pune,West,At-Risk / Dormant,377,1,452.51
+CUST-1752,37,Female,Chennai,South,Occasional Shoppers,89,4,15536.51
+CUST-1552,37,Male,Chennai,South,Loyal Regulars,22,7,13702.220000000001
+CUST-1506,65,Female,Ahmedabad,West,At-Risk / Dormant,371,1,2746.53
+CUST-0067,58,Female,Kolkata,East,Loyal Regulars,76,4,8540.39
+CUST-2411,65,Female,Jaipur,North,At-Risk / Dormant,369,1,205.81
+CUST-1690,63,Female,Mumbai,West,Loyal Regulars,15,4,8935.97
+CUST-0830,63,Female,Mumbai,West,At-Risk / Dormant,213,2,8454.960000000001
+CUST-0879,60,Female,Jaipur,North,Occasional Shoppers,197,5,14732.15
+CUST-0622,67,Female,Delhi,North,Loyal Regulars,32,4,23081.27
+CUST-2231,63,Female,Bengaluru,South,Loyal Regulars,21,8,18521.48
+CUST-1675,38,Male,Hyderabad,South,At-Risk / Dormant,368,1,3915.08
+CUST-0566,45,Female,Ahmedabad,West,At-Risk / Dormant,367,1,1871.72
+CUST-1596,45,Female,Pune,West,At-Risk / Dormant,279,2,2307.96
+CUST-0794,32,Female,Chennai,South,Occasional Shoppers,177,3,9487.18
+CUST-1099,32,Male,Mumbai,West,Occasional Shoppers,102,8,34338.69
+CUST-1797,40,Female,Kolkata,East,At-Risk / Dormant,103,2,6626.28
+CUST-1796,67,Female,Ahmedabad,West,At-Risk / Dormant,364,1,3922.39
+CUST-2197,21,Female,Ahmedabad,West,Loyal Regulars,39,6,17447.079999999998
+CUST-0219,46,Female,Delhi,North,At-Risk / Dormant,364,1,4742.24
+CUST-0313,27,Male,Pune,West,Occasional Shoppers,134,5,9696.41
+CUST-1136,41,Female,Mumbai,West,At-Risk / Dormant,363,1,1278.78
+CUST-0599,27,Female,Bengaluru,South,At-Risk / Dormant,252,3,4816.69
+CUST-0468,29,Female,Jaipur,North,At-Risk / Dormant,362,1,771.92
+CUST-1207,25,Female,Jaipur,North,At-Risk / Dormant,361,1,3415.34
+CUST-0740,19,Female,Chennai,South,At-Risk / Dormant,360,1,741.09
+CUST-2154,28,Female,Jaipur,North,At-Risk / Dormant,360,1,1882.17
+CUST-0533,46,Female,Pune,West,At-Risk / Dormant,269,3,6818.82
+CUST-0539,32,Female,Jaipur,North,Loyal Regulars,47,3,4949.73
+CUST-2228,62,Female,Kolkata,East,At-Risk / Dormant,252,2,1000.99
+CUST-1124,40,Male,Ahmedabad,West,At-Risk / Dormant,327,2,1862.8500000000001
+CUST-1608,60,Male,Jaipur,North,Loyal Regulars,45,3,2721.18
+CUST-1793,42,Female,Surat,West,Loyal Regulars,17,3,7885.46
+CUST-2421,66,Female,Ahmedabad,West,At-Risk / Dormant,241,2,1387.09
+CUST-0760,38,Female,Hyderabad,South,At-Risk / Dormant,150,3,4772.31
+CUST-0688,38,Male,Jaipur,North,At-Risk / Dormant,353,1,1670.5
+CUST-2239,35,Female,Delhi,North,Occasional Shoppers,59,6,22685.5
+CUST-0409,24,Male,Kolkata,East,At-Risk / Dormant,350,1,2813.6
+CUST-1293,30,Female,Delhi,North,At-Risk / Dormant,348,1,8500.14
+CUST-1976,34,Male,Mumbai,West,Occasional Shoppers,221,5,20464.0
+CUST-1044,56,Female,Surat,West,Champions,2,4,55923.83
+CUST-0905,37,Male,Delhi,North,Loyal Regulars,44,3,7408.72
+CUST-0920,32,Male,Bengaluru,South,At-Risk / Dormant,345,1,1091.61
+CUST-1271,39,Male,Surat,West,At-Risk / Dormant,335,2,6239.0
+CUST-0237,46,Female,Bengaluru,South,At-Risk / Dormant,344,1,704.64
+CUST-0167,30,Male,Surat,West,At-Risk / Dormant,195,3,5681.97
+CUST-1177,36,Female,Surat,West,Loyal Regulars,79,3,7938.25
+CUST-0472,20,Male,Chennai,South,At-Risk / Dormant,316,2,1636.35
+CUST-0318,61,Male,Hyderabad,South,Loyal Regulars,84,2,8301.1
+CUST-0093,44,Male,Chennai,South,At-Risk / Dormant,341,1,8321.44
+CUST-1695,46,Female,Pune,West,Occasional Shoppers,308,3,16590.64
+CUST-1598,25,Male,Hyderabad,South,At-Risk / Dormant,307,2,5445.68
+CUST-2446,54,Male,Chennai,South,Occasional Shoppers,128,4,5200.84
+CUST-1185,66,Female,Delhi,North,At-Risk / Dormant,285,2,4286.88
+CUST-0967,44,Male,Bengaluru,South,At-Risk / Dormant,339,1,558.11
+CUST-1547,40,Female,Bengaluru,South,At-Risk / Dormant,339,1,487.84
+CUST-0757,26,Female,Hyderabad,South,Loyal Regulars,37,3,6500.24
+CUST-2125,37,Female,Hyderabad,South,At-Risk / Dormant,283,2,4035.71
+CUST-1250,63,Female,Kolkata,East,At-Risk / Dormant,233,2,3113.99
+CUST-0999,24,Female,Kolkata,East,At-Risk / Dormant,336,1,23729.1
+CUST-2233,56,Female,Kolkata,East,Loyal Regulars,39,4,11962.83
+CUST-1219,52,Male,Chennai,South,At-Risk / Dormant,336,1,3055.48
+CUST-0126,46,Female,Jaipur,North,At-Risk / Dormant,336,1,2870.2
+CUST-2028,22,Male,Kolkata,East,At-Risk / Dormant,336,1,922.03
+CUST-0205,21,Male,Delhi,North,Loyal Regulars,58,4,7137.49
+CUST-1877,33,Male,Ahmedabad,West,At-Risk / Dormant,335,1,2788.44
+CUST-0466,47,Male,Kolkata,East,Occasional Shoppers,141,4,22900.37
+CUST-1586,49,Male,Surat,West,Loyal Regulars,50,3,4517.75
+CUST-0966,55,Male,Jaipur,North,At-Risk / Dormant,242,2,1630.27
+CUST-1345,64,Male,Pune,West,At-Risk / Dormant,149,3,5774.0599999999995
+CUST-0363,59,Female,Ahmedabad,West,At-Risk / Dormant,333,1,1825.31
+CUST-1080,21,Female,Chennai,South,Loyal Regulars,16,5,21480.4
+CUST-1159,34,Male,Surat,West,At-Risk / Dormant,331,1,423.55
+CUST-0964,20,Female,Ahmedabad,West,At-Risk / Dormant,331,1,296.58
+CUST-0927,42,Female,Jaipur,North,At-Risk / Dormant,330,1,7795.38
+CUST-2498,58,Female,Chennai,South,At-Risk / Dormant,330,1,3689.42
+CUST-1741,34,Male,Delhi,North,Loyal Regulars,61,3,13606.96
+CUST-1527,28,Male,Surat,West,Loyal Regulars,30,5,7854.1
+CUST-0155,60,Female,Delhi,North,Loyal Regulars,37,4,3613.7
+CUST-1215,54,Male,Mumbai,West,At-Risk / Dormant,329,1,293.36
+CUST-1749,63,Female,Chennai,South,At-Risk / Dormant,328,1,4257.41
+CUST-0861,67,Female,Kolkata,East,Loyal Regulars,10,3,8559.19
+CUST-0553,55,Male,Chennai,South,At-Risk / Dormant,325,1,1885.69
+CUST-1023,59,Female,Chennai,South,Loyal Regulars,46,4,7861.68
+CUST-1577,66,Male,Jaipur,North,At-Risk / Dormant,212,2,3089.2799999999997
+CUST-1764,55,Male,Bengaluru,South,Loyal Regulars,32,8,19793.07
+CUST-2207,41,Female,Pune,West,At-Risk / Dormant,146,2,4178.6
+CUST-1477,50,Female,Delhi,North,Occasional Shoppers,73,4,13655.71
+CUST-1641,54,Female,Hyderabad,South,At-Risk / Dormant,129,3,4793.37
+CUST-1117,20,Female,Kolkata,East,Loyal Regulars,23,3,2585.33
+CUST-0120,65,Male,Pune,West,Loyal Regulars,22,2,3776.8199999999997
+CUST-2065,62,Female,Jaipur,North,At-Risk / Dormant,319,1,3416.74
+CUST-2196,59,Male,Chennai,South,Loyal Regulars,2,5,24545.02
+CUST-0684,20,Female,Kolkata,East,Loyal Regulars,45,2,10005.79
+CUST-0212,19,Female,Hyderabad,South,Loyal Regulars,56,3,4112.889999999999
+CUST-0535,22,Male,Jaipur,North,Loyal Regulars,23,4,10279.58
+CUST-0540,27,Male,Mumbai,West,At-Risk / Dormant,317,1,4028.28
+CUST-1074,34,Female,Jaipur,North,At-Risk / Dormant,316,1,6518.41
+CUST-1870,44,Female,Hyderabad,South,Occasional Shoppers,207,5,22720.440000000002
+CUST-0943,40,Female,Kolkata,East,At-Risk / Dormant,315,1,3513.28
+CUST-0589,29,Male,Chennai,South,At-Risk / Dormant,315,1,3110.75
+CUST-0514,54,Male,Chennai,South,At-Risk / Dormant,215,2,2435.75
+CUST-0948,46,Male,Pune,West,Occasional Shoppers,75,8,17830.76
+CUST-0549,26,Male,Jaipur,North,At-Risk / Dormant,314,1,554.8
+CUST-0308,33,Male,Jaipur,North,At-Risk / Dormant,313,1,627.74
+CUST-1069,55,Male,Surat,West,At-Risk / Dormant,313,1,294.44
+CUST-0972,55,Female,Delhi,North,At-Risk / Dormant,312,1,1419.04
+CUST-1498,60,Female,Hyderabad,South,At-Risk / Dormant,312,1,4251.47
+CUST-0043,65,Female,Hyderabad,South,At-Risk / Dormant,312,1,2897.68
+CUST-2034,55,Female,Bengaluru,South,Loyal Regulars,28,2,1883.54
+CUST-1428,25,Male,Kolkata,East,Loyal Regulars,27,3,1484.62
+CUST-2257,46,Female,Hyderabad,South,At-Risk / Dormant,310,1,1176.25
+CUST-2429,27,Male,Hyderabad,South,At-Risk / Dormant,287,2,5292.14
+CUST-1713,38,Female,Chennai,South,At-Risk / Dormant,309,1,8266.44
+CUST-1145,65,Female,Surat,West,At-Risk / Dormant,309,1,1980.28
+CUST-1756,34,Female,Surat,West,Loyal Regulars,14,2,2996.12
+CUST-1298,21,Male,Bengaluru,South,At-Risk / Dormant,308,1,1845.86
+CUST-1683,23,Male,Mumbai,West,At-Risk / Dormant,181,2,12715.86
+CUST-1691,39,Female,Hyderabad,South,Loyal Regulars,58,2,31278.510000000002
+CUST-0360,40,Female,Hyderabad,South,Loyal Regulars,58,3,15603.550000000001
+CUST-1309,43,Male,Delhi,North,At-Risk / Dormant,170,3,5403.969999999999
+CUST-1858,30,Female,Jaipur,North,At-Risk / Dormant,305,1,694.38
+CUST-1544,23,Male,Jaipur,North,Occasional Shoppers,130,3,7694.5
+CUST-0752,55,Male,Pune,West,Occasional Shoppers,282,3,11569.490000000002
+CUST-2403,49,Female,Hyderabad,South,Loyal Regulars,15,6,16901.27
+CUST-1665,53,Male,Jaipur,North,At-Risk / Dormant,302,1,2196.0
+CUST-1627,20,Female,Jaipur,North,At-Risk / Dormant,301,1,1816.36
+CUST-1622,65,Male,Mumbai,West,Loyal Regulars,25,3,7345.709999999999
+CUST-2416,23,Male,Delhi,North,At-Risk / Dormant,297,2,7907.26
+CUST-0012,60,Female,Kolkata,East,Loyal Regulars,17,4,24284.51
+CUST-0886,30,Male,Hyderabad,South,Loyal Regulars,76,3,4053.4
+CUST-2115,46,Female,Hyderabad,South,Loyal Regulars,69,3,8353.380000000001
+CUST-0928,62,Male,Surat,West,At-Risk / Dormant,227,2,4812.53
+CUST-1105,64,Male,Surat,West,At-Risk / Dormant,296,1,11027.45
+CUST-0440,26,Female,Surat,West,At-Risk / Dormant,237,2,4404.67
+CUST-1669,43,Male,Jaipur,North,At-Risk / Dormant,280,2,2853.59
+CUST-1681,50,Male,Kolkata,East,At-Risk / Dormant,218,3,5748.9
+CUST-1436,60,Female,Pune,West,At-Risk / Dormant,204,2,7905.73
+CUST-1698,24,Male,Pune,West,At-Risk / Dormant,291,1,3747.64
+CUST-2345,55,Female,Jaipur,North,Loyal Regulars,16,2,1209.9
+CUST-1133,19,Male,Hyderabad,South,At-Risk / Dormant,288,1,3409.76
+CUST-1673,43,Male,Ahmedabad,West,At-Risk / Dormant,285,1,10356.93
+CUST-1047,38,Female,Ahmedabad,West,Loyal Regulars,16,2,3410.95
+CUST-0327,36,Female,Ahmedabad,West,Loyal Regulars,30,5,20433.93
+CUST-1991,27,Male,Jaipur,North,At-Risk / Dormant,285,1,389.11
+CUST-1217,35,Male,Jaipur,North,Occasional Shoppers,140,4,9860.41
+CUST-0035,58,Male,Chennai,South,At-Risk / Dormant,284,1,2854.12
+CUST-0858,61,Female,Mumbai,West,Loyal Regulars,33,2,4161.0
+CUST-0379,61,Male,Surat,West,At-Risk / Dormant,110,3,3362.51
+CUST-2490,62,Female,Surat,West,Loyal Regulars,67,3,3898.6
+CUST-1662,37,Female,Bengaluru,South,At-Risk / Dormant,120,2,2740.1000000000004
+CUST-0383,46,Male,Kolkata,East,At-Risk / Dormant,282,1,1473.62
+CUST-1835,63,Male,Delhi,North,Occasional Shoppers,40,7,25452.93
+CUST-1768,64,Male,Delhi,North,Loyal Regulars,5,3,14920.970000000001
+CUST-1760,19,Female,Jaipur,North,At-Risk / Dormant,280,1,1015.02
+CUST-0402,58,Male,Hyderabad,South,At-Risk / Dormant,279,1,3343.25
+CUST-1782,62,Female,Surat,West,At-Risk / Dormant,279,1,665.01
+CUST-0926,66,Male,Kolkata,East,Loyal Regulars,90,3,7635.9299999999985
+CUST-0812,38,Male,Chennai,South,At-Risk / Dormant,278,1,590.18
+CUST-0143,28,Male,Ahmedabad,West,Loyal Regulars,14,4,6057.469999999999
+CUST-1085,55,Male,Ahmedabad,West,Loyal Regulars,1,4,4461.8
+CUST-1142,64,Female,Surat,West,At-Risk / Dormant,123,2,2457.37
+CUST-0090,35,Female,Chennai,South,At-Risk / Dormant,270,1,3511.41
+CUST-1819,60,Male,Pune,West,At-Risk / Dormant,258,3,4270.15
+CUST-1259,22,Male,Jaipur,North,At-Risk / Dormant,270,1,431.08
+CUST-0309,57,Female,Surat,West,Loyal Regulars,19,7,11337.220000000001
+CUST-0497,33,Male,Pune,West,At-Risk / Dormant,267,1,10513.65
+CUST-2203,45,Female,Mumbai,West,Loyal Regulars,36,2,3811.99
+CUST-0188,46,Male,Surat,West,At-Risk / Dormant,265,1,1238.12
+CUST-2386,28,Male,Chennai,South,Loyal Regulars,28,3,4981.74
+CUST-1894,21,Male,Hyderabad,South,At-Risk / Dormant,265,1,316.32
+CUST-1387,22,Male,Jaipur,North,At-Risk / Dormant,140,2,5747.37
+CUST-2149,32,Female,Chennai,South,Loyal Regulars,23,4,7830.77
+CUST-1119,39,Female,Hyderabad,South,Loyal Regulars,30,4,10770.94
+CUST-0703,56,Male,Pune,West,At-Risk / Dormant,263,1,1264.66
+CUST-2186,54,Female,Ahmedabad,West,Loyal Regulars,21,2,3574.8999999999996
+CUST-1761,29,Male,Surat,West,At-Risk / Dormant,208,2,2299.54
+CUST-2077,22,Male,Delhi,North,At-Risk / Dormant,259,1,1004.93
+CUST-2344,27,Female,Hyderabad,South,Loyal Regulars,9,4,10354.65
+CUST-2495,50,Male,Delhi,North,Occasional Shoppers,99,3,33360.29
+CUST-0857,20,Male,Ahmedabad,West,At-Risk / Dormant,247,2,3008.9300000000003
+CUST-0527,23,Female,Kolkata,East,At-Risk / Dormant,232,2,3103.09
+CUST-0412,22,Female,Ahmedabad,West,At-Risk / Dormant,249,1,1830.65
+CUST-1522,20,Female,Hyderabad,South,Loyal Regulars,29,3,9133.77
+CUST-1201,25,Male,Chennai,South,Loyal Regulars,103,3,6633.12
+CUST-1614,66,Female,Bengaluru,South,At-Risk / Dormant,247,1,604.6
+CUST-1640,43,Male,Ahmedabad,West,Loyal Regulars,2,2,4767.7
+CUST-1415,57,Female,Jaipur,North,Loyal Regulars,52,3,9044.310000000001
+CUST-0988,65,Male,Surat,West,Loyal Regulars,21,3,13488.5
+CUST-0427,48,Male,Chennai,South,Loyal Regulars,78,2,6152.03
+CUST-1299,18,Female,Jaipur,North,At-Risk / Dormant,240,1,3060.58
+CUST-0259,35,Male,Pune,West,At-Risk / Dormant,240,1,7301.4
+CUST-1513,52,Male,Hyderabad,South,At-Risk / Dormant,240,1,4768.71
+CUST-1973,42,Male,Bengaluru,South,Loyal Regulars,36,2,6638.15
+CUST-1054,53,Female,Kolkata,East,At-Risk / Dormant,237,1,7242.4
+CUST-2306,55,Male,Mumbai,West,Loyal Regulars,27,4,7224.52
+CUST-0669,59,Female,Kolkata,East,Loyal Regulars,24,5,11866.45
+CUST-0147,46,Male,Mumbai,West,At-Risk / Dormant,235,1,3997.91
+CUST-0971,29,Female,Ahmedabad,West,Occasional Shoppers,109,4,7935.299999999999
+CUST-1572,57,Male,Surat,West,At-Risk / Dormant,233,1,2229.06
+CUST-0719,67,Female,Ahmedabad,West,Loyal Regulars,70,3,4161.52
+CUST-0122,37,Male,Bengaluru,South,At-Risk / Dormant,233,1,566.31
+CUST-2140,63,Female,Delhi,North,Loyal Regulars,5,2,7886.530000000001
+CUST-1989,51,Female,Ahmedabad,West,At-Risk / Dormant,232,1,4939.42
+CUST-1838,34,Female,Surat,West,At-Risk / Dormant,148,2,3435.79
+CUST-0625,40,Female,Bengaluru,South,At-Risk / Dormant,231,1,873.1
+CUST-1014,25,Male,Surat,West,Loyal Regulars,14,4,7876.01
+CUST-0756,27,Male,Delhi,North,At-Risk / Dormant,229,1,2993.36
+CUST-1845,36,Male,Hyderabad,South,At-Risk / Dormant,229,1,6370.62
+CUST-0959,60,Female,Kolkata,East,At-Risk / Dormant,222,2,5114.44
+CUST-0564,24,Male,Pune,West,At-Risk / Dormant,228,1,728.86
+CUST-1746,31,Female,Kolkata,East,At-Risk / Dormant,228,1,6063.57
+CUST-1302,47,Female,Delhi,North,Occasional Shoppers,72,3,19768.489999999998
+CUST-1800,22,Male,Jaipur,North,At-Risk / Dormant,175,2,2997.69
+CUST-1671,36,Male,Hyderabad,South,At-Risk / Dormant,226,1,1536.52
+CUST-2369,64,Female,Pune,West,At-Risk / Dormant,225,1,15003.39
+CUST-1346,41,Female,Kolkata,East,Loyal Regulars,29,2,7423.98
+CUST-1651,34,Female,Pune,West,At-Risk / Dormant,222,1,1309.05
+CUST-1529,52,Female,Mumbai,West,Loyal Regulars,49,2,10727.9
+CUST-2047,47,Male,Delhi,North,At-Risk / Dormant,219,1,1652.8
+CUST-1025,32,Female,Chennai,South,Loyal Regulars,57,3,10824.84
+CUST-1370,53,Female,Bengaluru,South,At-Risk / Dormant,215,1,5333.86
+CUST-1994,31,Female,Bengaluru,South,Occasional Shoppers,203,2,18564.76
+CUST-0296,63,Male,Jaipur,North,At-Risk / Dormant,155,2,1113.97
+CUST-0127,66,Male,Mumbai,West,Loyal Regulars,2,3,7077.969999999999
+CUST-1411,29,Female,Mumbai,West,Loyal Regulars,20,6,30252.149999999998
+CUST-1264,49,Female,Chennai,South,At-Risk / Dormant,210,1,1197.42
+CUST-0702,63,Male,Bengaluru,South,At-Risk / Dormant,210,1,1550.87
+CUST-1083,28,Female,Kolkata,East,At-Risk / Dormant,110,2,9372.41
+CUST-0389,25,Female,Chennai,South,At-Risk / Dormant,208,1,5175.07
+CUST-0647,50,Male,Delhi,North,At-Risk / Dormant,206,1,12810.15
+CUST-0730,59,Female,Bengaluru,South,At-Risk / Dormant,158,2,6372.26
+CUST-1467,57,Female,Bengaluru,South,Loyal Regulars,24,2,18134.89
+CUST-2194,61,Male,Ahmedabad,West,At-Risk / Dormant,82,2,3187.54
+CUST-2043,64,Male,Hyderabad,South,At-Risk / Dormant,92,2,2042.35
+CUST-0245,27,Female,Bengaluru,South,Occasional Shoppers,102,3,18473.65
+CUST-1846,43,Male,Bengaluru,South,At-Risk / Dormant,196,1,794.02
+CUST-0415,38,Female,Mumbai,West,At-Risk / Dormant,101,2,4350.56
+CUST-2461,37,Female,Surat,West,Loyal Regulars,42,4,4508.16
+CUST-1022,34,Male,Mumbai,West,At-Risk / Dormant,194,1,5590.28
+CUST-1435,27,Female,Surat,West,At-Risk / Dormant,191,1,1282.29
+CUST-0243,43,Female,Mumbai,West,Loyal Regulars,71,2,9855.3
+CUST-2436,47,Female,Jaipur,North,At-Risk / Dormant,188,1,748.71
+CUST-0984,29,Male,Bengaluru,South,At-Risk / Dormant,80,2,1319.51
+CUST-1631,18,Male,Jaipur,North,Occasional Shoppers,50,5,23856.39
+CUST-1620,20,Female,Kolkata,East,Loyal Regulars,53,3,7534.82
+CUST-0562,33,Female,Mumbai,West,At-Risk / Dormant,137,2,4941.22
+CUST-1959,23,Female,Bengaluru,South,At-Risk / Dormant,178,1,771.69
+CUST-0266,44,Male,Jaipur,North,At-Risk / Dormant,178,1,7381.14
+CUST-1966,22,Female,Hyderabad,South,At-Risk / Dormant,70,2,3102.42
+CUST-1197,33,Female,Hyderabad,South,At-Risk / Dormant,175,1,15647.34
+CUST-2146,38,Male,Delhi,North,Loyal Regulars,32,3,15853.11
+CUST-1783,26,Male,Mumbai,West,Loyal Regulars,25,2,2762.87
+CUST-0052,34,Female,Pune,West,At-Risk / Dormant,171,1,728.5
+CUST-0713,35,Male,Hyderabad,South,Occasional Shoppers,56,3,36816.29
+CUST-1694,19,Male,Surat,West,Loyal Regulars,30,6,18662.260000000002
+CUST-2336,44,Male,Jaipur,North,At-Risk / Dormant,168,1,4756.28
+CUST-0907,35,Female,Delhi,North,Loyal Regulars,39,3,12328.78
+CUST-1816,31,Male,Pune,West,At-Risk / Dormant,166,1,698.05
+CUST-0385,35,Male,Mumbai,West,Loyal Regulars,61,4,5033.0
+CUST-1421,64,Female,Kolkata,East,At-Risk / Dormant,71,2,2887.2200000000003
+CUST-1829,20,Male,Bengaluru,South,Loyal Regulars,33,2,5547.05
+CUST-0350,36,Female,Pune,West,Loyal Regulars,20,3,5824.2
+CUST-2081,27,Male,Chennai,South,At-Risk / Dormant,159,1,939.17
+CUST-2039,59,Female,Kolkata,East,At-Risk / Dormant,159,1,18036.46
+CUST-0880,37,Male,Bengaluru,South,At-Risk / Dormant,155,1,248.0
+CUST-1588,64,Male,Mumbai,West,At-Risk / Dormant,116,2,10290.8
+CUST-1604,18,Female,Surat,West,At-Risk / Dormant,154,1,1944.27
+CUST-1896,43,Female,Chennai,South,At-Risk / Dormant,154,1,565.59
+CUST-2214,42,Male,Pune,West,Loyal Regulars,65,3,15210.64
+CUST-1902,23,Male,Jaipur,North,Loyal Regulars,19,2,5866.98
+CUST-1089,50,Male,Bengaluru,South,At-Risk / Dormant,152,1,810.53
+CUST-1920,23,Female,Jaipur,North,At-Risk / Dormant,94,2,5029.17
+CUST-1243,64,Male,Kolkata,East,At-Risk / Dormant,147,1,3415.82
+CUST-0175,64,Male,Bengaluru,South,At-Risk / Dormant,147,1,1428.18
+CUST-2260,52,Male,Kolkata,East,Loyal Regulars,26,2,744.94
+CUST-2092,19,Female,Surat,West,At-Risk / Dormant,144,1,1552.0
+CUST-1865,46,Male,Chennai,South,Loyal Regulars,25,2,18159.66
+CUST-1418,60,Male,Delhi,North,At-Risk / Dormant,143,1,9903.07
+CUST-0863,20,Male,Pune,West,At-Risk / Dormant,90,2,2462.3199999999997
+CUST-2347,59,Female,Surat,West,At-Risk / Dormant,140,1,3413.4
+CUST-2356,52,Male,Surat,West,At-Risk / Dormant,136,1,3887.22
+CUST-0862,55,Female,Kolkata,East,At-Risk / Dormant,134,1,2774.02
+CUST-2283,35,Male,Surat,West,At-Risk / Dormant,129,1,1019.31
+CUST-1116,40,Male,Delhi,North,At-Risk / Dormant,129,1,2152.87
+CUST-1616,41,Female,Pune,West,At-Risk / Dormant,128,1,2371.07
+CUST-0648,59,Male,Jaipur,North,At-Risk / Dormant,54,2,2568.11
+CUST-0054,27,Male,Delhi,North,Loyal Regulars,19,3,14763.69
+CUST-2176,36,Female,Hyderabad,South,At-Risk / Dormant,72,2,3973.7200000000003
+CUST-0056,23,Male,Mumbai,West,At-Risk / Dormant,122,1,656.04
+CUST-2168,24,Female,Chennai,South,Loyal Regulars,32,3,7950.82
+CUST-0170,66,Female,Mumbai,West,At-Risk / Dormant,119,1,1343.23
+CUST-2096,20,Male,Hyderabad,South,At-Risk / Dormant,117,1,2124.81
+CUST-1374,41,Female,Delhi,North,At-Risk / Dormant,116,1,3629.19
+CUST-0118,20,Male,Pune,West,At-Risk / Dormant,79,2,4907.16
+CUST-1174,18,Female,Pune,West,At-Risk / Dormant,114,1,3975.97
+CUST-1784,39,Female,Kolkata,East,At-Risk / Dormant,113,1,1281.56
+CUST-1555,18,Male,Delhi,North,At-Risk / Dormant,112,1,6152.64
+CUST-1798,56,Male,Pune,West,At-Risk / Dormant,112,1,809.79
+CUST-0414,29,Male,Pune,West,At-Risk / Dormant,109,1,5824.8
+CUST-0503,64,Female,Kolkata,East,At-Risk / Dormant,66,2,1996.46
+CUST-1446,54,Male,Mumbai,West,At-Risk / Dormant,106,1,450.87
+CUST-1753,67,Female,Bengaluru,South,Loyal Regulars,41,2,5670.02
+CUST-0311,43,Female,Bengaluru,South,Loyal Regulars,67,3,4594.03
+CUST-0290,59,Female,Delhi,North,At-Risk / Dormant,101,1,3120.93
+CUST-0034,26,Female,Jaipur,North,Loyal Regulars,19,2,2258.92
+CUST-1455,47,Female,Jaipur,North,Loyal Regulars,60,2,5826.79
+CUST-1225,18,Male,Delhi,North,Loyal Regulars,49,2,3259.8
+CUST-1789,56,Male,Delhi,North,Loyal Regulars,87,2,6903.49
+CUST-1714,53,Female,Hyderabad,South,At-Risk / Dormant,97,1,1057.73
+CUST-0119,50,Male,Ahmedabad,West,At-Risk / Dormant,94,1,4044.83
+CUST-0571,39,Female,Kolkata,East,At-Risk / Dormant,94,1,614.8
+CUST-2232,52,Male,Mumbai,West,At-Risk / Dormant,90,1,2613.14
+CUST-0706,51,Female,Jaipur,North,At-Risk / Dormant,81,2,2084.34
+CUST-1130,59,Female,Bengaluru,South,At-Risk / Dormant,89,1,1400.58
+CUST-1120,22,Male,Delhi,North,At-Risk / Dormant,88,1,263.61
+CUST-0635,53,Male,Pune,West,At-Risk / Dormant,86,1,2788.91
+CUST-1940,33,Female,Ahmedabad,West,Loyal Regulars,41,2,1958.39
+CUST-2425,34,Female,Surat,West,Loyal Regulars,14,2,8279.61
+CUST-2116,39,Female,Ahmedabad,West,At-Risk / Dormant,79,1,5458.7
+CUST-0033,64,Male,Mumbai,West,Loyal Regulars,55,2,8986.609999999999
+CUST-1594,40,Female,Mumbai,West,At-Risk / Dormant,75,1,3573.78
+CUST-1715,52,Male,Bengaluru,South,At-Risk / Dormant,75,1,2719.57
+CUST-0482,21,Female,Chennai,South,At-Risk / Dormant,75,1,5549.5
+CUST-1304,19,Female,Chennai,South,At-Risk / Dormant,74,1,1243.69
+CUST-1508,50,Female,Delhi,North,Loyal Regulars,66,2,17391.010000000002
+CUST-1176,39,Male,Surat,West,At-Risk / Dormant,72,1,2137.82
+CUST-1343,45,Male,Pune,West,Loyal Regulars,29,5,18864.29
+CUST-0825,39,Male,Bengaluru,South,At-Risk / Dormant,70,1,3479.22
+CUST-2377,38,Female,Chennai,South,At-Risk / Dormant,58,2,2397.1
+CUST-0460,41,Male,Pune,West,At-Risk / Dormant,69,1,377.77
+CUST-0241,27,Female,Pune,West,At-Risk / Dormant,69,1,530.37
+CUST-1357,35,Male,Surat,West,Loyal Regulars,60,2,6940.56
+CUST-0446,23,Female,Bengaluru,South,Loyal Regulars,39,2,4484.33
+CUST-0442,64,Female,Surat,West,At-Risk / Dormant,63,1,2915.1
+CUST-0909,50,Female,Surat,West,At-Risk / Dormant,62,1,1542.49
+CUST-0252,22,Male,Delhi,North,At-Risk / Dormant,60,1,1313.53
+CUST-2106,41,Female,Ahmedabad,West,Loyal Regulars,9,3,5315.4
+CUST-2020,39,Female,Delhi,North,Loyal Regulars,58,1,14723.36
+CUST-0660,61,Female,Ahmedabad,West,Loyal Regulars,19,3,4154.2699999999995
+CUST-1961,23,Female,Chennai,South,Loyal Regulars,56,1,9106.16
+CUST-0785,38,Female,Delhi,North,At-Risk / Dormant,54,1,5255.72
+CUST-0903,25,Male,Ahmedabad,West,Loyal Regulars,42,2,5121.45
+CUST-0683,55,Female,Kolkata,East,At-Risk / Dormant,50,1,467.63
+CUST-2287,46,Female,Kolkata,East,Loyal Regulars,37,2,5316.2699999999995
+CUST-0743,62,Male,Bengaluru,South,At-Risk / Dormant,48,1,1578.24
+CUST-0891,30,Female,Mumbai,West,Loyal Regulars,43,2,15157.0
+CUST-0275,45,Male,Delhi,North,Loyal Regulars,43,2,14230.33
+CUST-0128,18,Female,Hyderabad,South,At-Risk / Dormant,42,1,190.66
+CUST-2074,62,Female,Surat,West,Loyal Regulars,7,2,3060.2700000000004
+CUST-1929,56,Female,Pune,West,At-Risk / Dormant,38,1,647.43
+CUST-1697,45,Female,Delhi,North,At-Risk / Dormant,38,1,1440.33
+CUST-1245,30,Female,Chennai,South,Loyal Regulars,36,1,4109.58
+CUST-2035,19,Female,Kolkata,East,At-Risk / Dormant,30,1,1037.22
+CUST-1917,41,Male,Ahmedabad,West,Loyal Regulars,11,3,8079.87
+CUST-0639,41,Male,Hyderabad,South,Loyal Regulars,23,1,1992.0
+CUST-0138,55,Female,Mumbai,West,Loyal Regulars,20,2,4099.12
+CUST-1121,67,Male,Mumbai,West,Loyal Regulars,20,1,2346.19
+CUST-0179,46,Male,Kolkata,East,Loyal Regulars,17,1,1107.7
+CUST-1731,21,Male,Hyderabad,South,Loyal Regulars,14,2,14628.77
+CUST-1962,34,Female,Kolkata,East,Loyal Regulars,16,1,741.08
+CUST-1553,56,Male,Jaipur,North,Loyal Regulars,15,1,12500.1
+CUST-0899,18,Male,Mumbai,West,Loyal Regulars,15,1,2715.3
+CUST-0809,19,Male,Surat,West,Loyal Regulars,5,1,819.73
