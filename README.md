@@ -2,6 +2,8 @@
         End-to-end data analytics capstone: **Python + SQL analysis, ML sales forecasting, RFM customer segmentation,
         churn-risk prediction, a natural-language insights feature, a cloud-hostable Streamlit live demo, and a Power BI-ready star schema.**
 
+        🚀 **Live demo:** https://nikhil-ai-retail-sales-analytics.streamlit.app/
+
         ![Dashboard](images/dashboard_preview.png)
         ![Forecast](images/sales_forecast.png)
 
